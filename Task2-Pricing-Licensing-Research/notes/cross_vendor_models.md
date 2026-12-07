@@ -1,7 +1,7 @@
 # Cross-vendor endpoint security pricing models and third-party price evidence (as of 7 Dec 2026)
 
 Scope: CrowdStrike, Trend Micro (TrendAI Vision One), Palo Alto Networks (Cortex), Microsoft Defender, SentinelOne, Quick Heal Seqrite. This note covers the cross-vendor view. Each vendor's own pricing page is covered by separate researchers.
-Source register: `research/pricing/sources_crossvendor.csv` (IDs XV-001 to XV-042). Local copies are in `research/pricing/evidence/crossvendor/`.
+Source register: `sources/sources_crossvendor.csv` (IDs XV-001 to XV-042). Local copies are in `evidence/crossvendor/`.
 Copies failed for XV-006 (HTTP 410), 020, 023, 028, 029, 033, 037, 040 and 041 (403/429). For those, the Wayback URL is recorded where one exists.
 Rule: blog and aggregator prices are SECONDARY. Government contract sheets and vendor pages are PRIMARY.
 

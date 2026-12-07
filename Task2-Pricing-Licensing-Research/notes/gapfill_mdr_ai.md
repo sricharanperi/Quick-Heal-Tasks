@@ -1,6 +1,6 @@
 # MDR and AI-assistant pricing across endpoint vendors (gap-fill, as of 7 Dec 2026)
 
-Register: `research/pricing/sources_gapfill_mdr_ai.csv` (GM-001 to GM-026). Local copies are in `research/pricing/evidence/gapfill_mdr_ai/`. Earlier rows are cited by their IDs (CS-, S1-, MS-, PA-, TM-, SQ-, XV-). Scope: CrowdStrike and Trend are the main competitors. Microsoft, Palo Alto and SentinelOne are context.
+Register: `sources/sources_gapfill_mdr_ai.csv` (GM-001 to GM-026). Local copies are in `evidence/gapfill_mdr_ai/`. Earlier rows are cited by their IDs (CS-, S1-, MS-, PA-, TM-, SQ-, XV-). Scope: CrowdStrike and Trend are the main competitors. Microsoft, Palo Alto and SentinelOne are context.
 
 ## MDR price per endpoint/user, minimums, inclusions, scaling
 

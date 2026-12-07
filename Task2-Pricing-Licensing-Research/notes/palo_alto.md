@@ -1,6 +1,6 @@
 # Palo Alto Networks Cortex: endpoint and adjacent pricing, licensing and bundling (as of 7 Dec 2026)
 
-Register: `research/pricing/sources_paloalto.csv` (PA-001 to PA-072). Local copies: `research/pricing/evidence/paloalto/`. Register IDs appear inline as [PA-xxx].
+Register: `sources/sources_paloalto.csv` (PA-001 to PA-072). Local copies: `evidence/paloalto/`. Register IDs appear inline as [PA-xxx].
 
 **Main evidence base.** Palo Alto (PANW) publishes no public price list. The best price evidence is two **UK G-Cloud catalogue price files carrying PANW USD list prices**:
 - G-Cloud 14, dated 30 Apr 2024 [PA-001 to PA-022]. Saved to Wayback by us: https://web.archive.org/web/20261206195747/https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/92220/590439938950691-pricing-document-2024-04-30-1510.pdf

@@ -1,7 +1,7 @@
 # Seqrite (Quick Heal Technologies): enterprise endpoint pricing, licensing and bundling, as of 7 Dec 2026
 
 How to read this file:
-- **Register IDs** (SQ-xxx) refer to `research/pricing/sources_seqrite.csv` (64 rows). Local copies are in `research/pricing/evidence/seqrite/`, named by ID.
+- **Register IDs** (SQ-xxx) refer to `sources/sources_seqrite.csv` (64 rows). Local copies are in `evidence/seqrite/`, named by ID.
 - **Prices are in INR** unless marked otherwise. Where the source does not say whether GST is included, the price is shown as given. GST in India is 18%.
 - **Labels.** "Our inference" marks reasoning that no source states. "Estimate" marks a number we calculated, with the arithmetic shown.
 - **Biggest new finding.** seqrite.com published a first-party per-endpoint price list (MRP plus a "website price @30% discount") and a self-serve checkout for most of 2025. Both were removed between Dec 2025 and Apr 2026 (SQ-004 to SQ-007). The baseline deep-dive said Seqrite pricing had always been opaque. That was true only from 2026.

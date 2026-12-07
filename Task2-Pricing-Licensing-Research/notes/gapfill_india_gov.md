@@ -1,6 +1,6 @@
 # Gap-fill: India INR pricing, GeM awards, and US/UK public-sector price sheets (as of 7 Dec 2026)
 
-Evidence register: `research/pricing/sources_gapfill_india_gov.csv` (GI-001 to GI-032). Local copies: `research/pricing/evidence/gapfill_india_gov/`. Earlier-round IDs (CS-, S1-, TM-, MS-, PA-, SQ-, XV-) are cited where this round agrees or conflicts with them. Currencies are kept native: INR for India, USD for the US, GBP for the UK. No FX conversion was applied.
+Evidence register: `sources/sources_gapfill_india_gov.csv` (GI-001 to GI-032). Local copies: `evidence/gapfill_india_gov/`. Earlier-round IDs (CS-, S1-, TM-, MS-, PA-, SQ-, XV-) are cited where this round agrees or conflicts with them. Currencies are kept native: INR for India, USD for the US, GBP for the UK. No FX conversion was applied.
 
 **Coverage at a glance**
 - **North Carolina 208M (Sophos, Trellix):** extracted in full. There are no SentinelOne rows to extract.

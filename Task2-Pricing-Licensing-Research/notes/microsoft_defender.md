@@ -1,6 +1,6 @@
 # Microsoft Defender: endpoint security pricing, licensing and bundling (as of 7 Dec 2026)
 
-Register: `research/pricing/sources_microsoft.csv` (IDs MS-002…MS-058; a letter suffix such as MS-012a is another fact taken from the same evidence file). Local copies: `research/pricing/evidence/microsoft/<ID>*.html|json` (data only). All prices are USD per user per month, annual commitment, list, unless stated otherwise. "Our inference" marks reasoning that no source states.
+Register: `sources/sources_microsoft.csv` (IDs MS-002…MS-058; a letter suffix such as MS-012a is another fact taken from the same evidence file). Local copies: `evidence/microsoft/<ID>*.html|json` (data only). All prices are USD per user per month, annual commitment, list, unless stated otherwise. "Our inference" marks reasoning that no source states.
 
 Licensing structure (Dec 2026):
 

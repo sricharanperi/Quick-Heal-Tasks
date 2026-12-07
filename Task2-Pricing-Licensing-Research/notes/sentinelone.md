@@ -1,6 +1,6 @@
 # SentinelOne (Singularity platform, Purple AI): endpoint pricing, licensing and bundling, 2020–Dec 2026
 
-Scope note: the user wrote "Sentinel AI"; this file treats that as SentinelOne. USD unless stated. Register: `research/pricing/sources_sentinelone.csv` (S1-001 to S1-057). Local copies: `research/pricing/evidence/sentinelone/` (named by ID; raw Wayback captures and a scan log are in `_wayback_raw/`). Live sentinelone.com returned a Vercel bot checkpoint / HTTP 429 on 2026-12-07 (S1-057), so "current" list prices come from the **2026-10-05 Wayback capture** of the pricing page (S1-001 to S1-006). Spot checks on Sep 2026 and Dec 2025 captures show the same prices.
+Scope note: the user wrote "Sentinel AI"; this file treats that as SentinelOne. USD unless stated. Register: `sources/sources_sentinelone.csv` (S1-001 to S1-057). Local copies: `evidence/sentinelone/` (named by ID; raw Wayback captures and a scan log are in `_wayback_raw/`). Live sentinelone.com returned a Vercel bot checkpoint / HTTP 429 on 2026-12-07 (S1-057), so "current" list prices come from the **2026-10-05 Wayback capture** of the pricing page (S1-001 to S1-006). Spot checks on Sep 2026 and Dec 2025 captures show the same prices.
 
 ## Licensing-structure diagram (Dec 2026)
 

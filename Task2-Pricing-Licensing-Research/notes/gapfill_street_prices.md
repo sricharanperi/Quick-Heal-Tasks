@@ -1,6 +1,6 @@
 # Endpoint street, reseller and government prices: round 2 gap-fill (December 2026)
 
-Method: Claude in Chrome (user's real browser, not signed in, read-only), 2026-12-07. Register: `research/pricing/sources_gapfill_street.csv` (GS-001 to GS-024, 43 rows). Text captures: `research/pricing/evidence/gapfill_street/`. List prices are taken from the round-1 registers (CS-, S1-, PA-, TM-, MS-, SQ-).
+Method: Claude in Chrome (user's real browser, not signed in, read-only), 2026-12-07. Register: `sources/sources_gapfill_street.csv` (GS-001 to GS-024, 43 rows). Text captures: `evidence/gapfill_street/`. List prices are taken from the round-1 registers (CS-, S1-, PA-, TM-, MS-, SQ-).
 
 ## Per-vendor price ladder (USD per endpoint or user per year unless stated)
 

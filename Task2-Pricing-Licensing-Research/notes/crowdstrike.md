@@ -1,6 +1,6 @@
 # CrowdStrike Falcon: endpoint pricing, licensing and bundling (as of 7 Dec 2026)
 
-Register: `research/pricing/sources_crowdstrike.csv` (IDs CS-001…CS-107). Local evidence: `research/pricing/evidence/crowdstrike/` (files prefixed with register ID; Wayback captures in `evidence/crowdstrike/wayback/`). Builds on `research/03_crowdstrike.md` and the deep-dive notes; it does not repeat them.
+Register: `sources/sources_crowdstrike.csv` (IDs CS-001…CS-107). Local evidence: `evidence/crowdstrike/` (files prefixed with register ID; Wayback captures in `evidence/crowdstrike/wayback/`). Builds on `research/03_crowdstrike.md` and the deep-dive notes; it does not repeat them.
 Confidence: H = primary source, or two independent secondaries that agree; M = one credible secondary; L = forum post, anecdote or aggregator. Any calculation is labelled **[calc]**. Anything not stated by a source is labelled **our inference**.
 
 ---
