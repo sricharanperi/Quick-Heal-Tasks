@@ -1,0 +1,7 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.vendr.com/marketplace/seqrite
+Title: Buy Seqrite With Vendr: Get Savings & Discounts on Contracts
+--- excerpt (verbatim) ---
+"Seqrite, Quick Heal's Enterprise Security brand, offers innovative cybersecurity solutions for businesses worldwide, including endpoint security, antivirus, and compliance tools."
+"Seqrite's 1 Product  Seqrite Endpoint Protection Cloud"
+No Avg Contract Value, deal count, savings %, or median shown -> stub listing only (no transaction data published).

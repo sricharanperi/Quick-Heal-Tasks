@@ -1,0 +1,8 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8crowdstrike%20falcon%20pro&db=0&searchType=0
+"from $" lowest GSA price, all "12 Month"
+Falcon Endpoint Protection Pro Bundle (CS.EPPPROBDL.SOLN):
+ T1 $119.22 | T2 $107.31 | T3 $96.57 | T4 $86.92 | T5 $78.24 | T6 $70.42 | T7 $63.35 | T9 $51.32 | T10 $46.20 | T11 $41.60 | T12 $37.43 | T13 $33.67 | T14 $30.31 | T15 $27.28 | T16 $24.55 | T17 $22.09
+Falcon Endpoint Protection Pro Flexible Bundle (CS.EPPPRO.SOLN):
+ T3 $55.85 | T4 $50.27 | T5 $45.25 | T8 $32.98 | T11 $24.05 | T12 $21.64 | T15 $15.77 | T16 $14.20 | T17 $12.77
+Tier endpoint ranges are NOT stated on GSA listing/detail pages (T1 = smallest band; each tier ~10% below previous).

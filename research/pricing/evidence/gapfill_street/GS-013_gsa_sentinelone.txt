@@ -1,0 +1,17 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8sentinelone%20singularity&db=0&searchType=0
+Format: Mfr part | "from $" | Description (first 25 results)
+PF-PLT-FF-T1-S|$ 1580.00|Singularity Platform. Access to the Singularity Platform, includes initial SDL Ingest...
+S1-COMB-EN-T2-C|$ 190.60|SentinelOne Singularity Commercial (per Workstation), Complete with 30 Days Retention, Endpoint...
+S1-COMB-EN-T3-C|$ 156.28|... Commercial (per Workstation), Complete with 30 Days Retention
+S1-COMB-EN-T4-S|$ 112.83|... Commercial (per Workstation), Complete with 30 Days Retention
+S1-COMB-EN-T8-C|$ 70.52|... Commercial (per Workstation), Complete with 30 Days Retention
+S1-COM-EN-T4-C|$ 148.09|... Commercial (per Workstation), Complete with 90 Days Retention, Ide...
+S1-COM-EN-T8-C|$ 74.05|... Commercial (per Workstation), Complete with 90 Days Retention
+S1-COMB-CW-T3-S|$ 167.10|... Commercial (per Server), Complete 30 Days
+S1-COMB-CW-T4-C|$ 188.50|... Commercial (per Server), Complete 30 Days
+S1-COMB-CW-T6-C|$ 140.10 ; S1-COMB-CW-T7-S|$ 93.74 ; S1-COMB-CW-T9-C|$ 84.06  (per Server, Complete 30d)
+S1-COM-CW-T2-C|$ 254.73 ; S1-COM-CW-T2-S|$ 203.78 ; S1-COM-CW-T4-C|$ 188.49 ; S1-COM-CW-T6-C|$ 140.11 ; S1-COM-CW-T6-S|$ 112.09 (per Server, Complete 90d, Threat Hunting)
+S1-COMB-CT-T9-C|$ 157.95 ; S1-COMB-CT-T6-C|$ 263.26 ; S1-COMB-CT-T4-S|$ 283.37 (per Container Host, 30d)
+S1-COM-CT-T2-S|$ 382.92 ; S1-COM-CT-T9-C|$ 157.96 (per Container Host, 90d)
+Suffix -C = commercial / -S = (likely SLED/federal variant); T# = volume tier.

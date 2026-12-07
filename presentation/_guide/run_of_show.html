@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Run of Show</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:14mm 14mm 14mm 14mm}
+:root{--red:#DA343A;--deep:#941A1D;--ink:#231F20;--g:#5A5A5A;--g2:#6D6E70;--p:#F4F4F4;--line:#E4E4E4;--blue:#1F5FA8;--bluebg:#EAF1FA}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);font-size:10pt;line-height:1.5}
+h1{font-size:28pt;line-height:1.1;margin:0 0 8px}
+h2{font-size:16pt;margin:0 0 4px}
+h3{font-size:11.5pt;margin:14px 0 6px}
+p{margin:0 0 7px}
+.page{page-break-after:always}.page:last-child{page-break-after:auto}
+.eb{font-weight:600;font-size:8pt;letter-spacing:.16em;color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.eb:before{content:"";width:8px;height:8px;background:var(--red)}
+.lead{font-size:11pt;color:var(--g);margin-bottom:12px}
+.cover{height:265mm;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#231F20 0%,#231F20 55%,#941A1D 100%);color:#fff;margin:-14mm;padding:24mm 20mm}
+.cover .eb{color:#FF8A8E}.cover .eb:before{background:#FF8A8E}
+table{width:100%;border-collapse:collapse;margin:6px 0;font-size:9.2pt}
+th{background:var(--ink);color:#fff;text-align:left;padding:5px 7px;font-weight:600}
+td{padding:5px 7px;border-bottom:1px solid var(--line);vertical-align:top}
+.box{background:var(--p);border-radius:9px;padding:10px 12px;margin:8px 0}
+.box.r{background:#FDECEC;border-left:4px solid var(--red)}
+.box.dark{background:var(--ink);color:#fff}
+/* cue blocks */
+.cue{border:1px solid var(--line);border-radius:10px;margin:8px 0;overflow:hidden;break-inside:avoid}
+.cue .hd{display:flex;align-items:center;gap:8px;padding:6px 10px;font-weight:600;font-size:9.5pt}
+.cue.deck .hd{background:var(--ink);color:#fff}
+.cue.web .hd{background:var(--blue);color:#fff}
+.cue.new .hd{background:var(--red);color:#fff}
+.cue .hd .t{margin-left:auto;font-weight:500;font-size:8.5pt;opacity:.85}
+.cue .bd{padding:8px 11px}
+.do{font-size:9pt;color:var(--g);margin-bottom:6px}
+.do b{color:var(--ink)}
+.say{font-size:10pt;line-height:1.55;border-left:3px solid var(--red);padding-left:9px;margin:4px 0}
+.say i{color:var(--g2);font-style:normal;font-size:8.5pt}
+.pt{font-size:8.8pt;color:var(--deep);font-weight:600;margin-top:5px}
+.k{display:inline-block;border:1px solid #bbb;border-bottom-width:2px;border-radius:4px;padding:0 5px;font-size:8.5pt;font-weight:600;background:#fff;color:var(--ink)}
+.tag{display:inline-block;font-size:7.5pt;font-weight:700;letter-spacing:.06em;padding:1px 6px;border-radius:4px;background:rgba(255,255,255,.18)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ul{margin:3px 0 7px 16px;padding:0}li{margin-bottom:2px}
+.small{font-size:8.5pt;color:var(--g2)}
+.act{background:var(--p);border-radius:8px;padding:6px 10px;margin:14px 0 4px;font-weight:600;font-size:10.5pt}
+.act span{color:var(--red)}
+</style></head><body>
+
+<section class="page cover">
+  <div>
+    <div class="eb">Run of show · v2 deck + live websites + redesign</div>
+    <h1>How to present it,<br><span style="color:#FF8A8E">screen by screen.</span></h1>
+    <p style="font-size:12pt;opacity:.85;max-width:150mm">Where to click, what to point at, and what to say, from the first slide to the last screen of the redesigned site. The deck makes the argument; their live website is the evidence; the redesign is the answer.</p>
+  </div>
+  <div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+      <span style="background:#231F20;border:1px solid #555;border-radius:6px;padding:4px 10px;font-size:9pt">■ DECK = your slides</span>
+      <span style="background:#1F5FA8;border-radius:6px;padding:4px 10px;font-size:9pt">■ LIVE = a real website</span>
+      <span style="background:#DA343A;border-radius:6px;padding:4px 10px;font-size:9pt">■ REDESIGN = our site</span>
+    </div>
+    <p style="opacity:.8;font-size:10pt">Total about 15 minutes: deck ~10, live visits ~2½, redesign ~3. If you only get 10 minutes, use the short version on the last page.</p>
+  </div>
+</section>
+
+<!-- SETUP -->
+<section class="page">
+  <div class="eb">Before you start</div>
+  <h2>Set up one Chrome window with nine tabs, in this order</h2>
+  <p class="lead">On a Mac, <span class="k">⌘</span>+<span class="k">1</span> to <span class="k">⌘</span>+<span class="k">8</span> jumps straight to tabs 1–8, and <span class="k">⌘</span>+<span class="k">9</span> jumps to the last tab. So you never hunt for a tab in front of the room.</p>
+  <table>
+    <tr><th style="width:10%">Key</th><th style="width:34%">Tab</th><th>Open this, and get it ready</th></tr>
+    <tr><td><span class="k">⌘1</span></td><td><b>Your deck (v2)</b></td><td>presentation/Seqrite_Endpoint_CaseStudy_v2.html. Start on slide 1.</td></tr>
+    <tr><td><span class="k">⌘2</span></td><td>Seqrite homepage</td><td>seqrite.com. Accept the cookie banner now. Leave it at the top.</td></tr>
+    <tr><td><span class="k">⌘3</span></td><td>Seqrite Endpoint Protection</td><td>seqrite.com/endpoint-protection/. Scroll once to find the tier table with the "Enquire" buttons, then scroll back up.</td></tr>
+    <tr><td><span class="k">⌘4</span></td><td>Seqrite EPP Cloud</td><td>seqrite.com/endpoint-protection-cloud/. Find the "Seqrite Universal Agent Integration" card. Know where the "Try Now" button is.</td></tr>
+    <tr><td><span class="k">⌘5</span></td><td>Seqrite MDR</td><td>seqrite.com/managed-detection-and-response-mdr/</td></tr>
+    <tr><td><span class="k">⌘6</span></td><td>CrowdStrike homepage</td><td>crowdstrike.com/en-us/. Accept cookies.</td></tr>
+    <tr><td><span class="k">⌘7</span></td><td>CrowdStrike pricing</td><td>crowdstrike.com/en-us/pricing/</td></tr>
+    <tr><td><span class="k">⌘8</span></td><td>Trend Micro India, small business</td><td>trendmicro.com/en_in/small-business/platform.html (it may redirect to TrendAI; that's fine and worth a word)</td></tr>
+    <tr><td><span class="k">⌘9</span></td><td><b>Our redesign</b> (last tab)</td><td>concept/index.html. Leave it on the home page, scrolled to the top.</td></tr>
+  </table>
+
+  <h3>Four things that will save you</h3>
+  <ul>
+    <li><b>Use Chrome's own full screen</b> (<span class="k">⌃⌘F</span>), not the deck's F key. The deck's full screen drops out when you change tabs. Chrome's stays on.</li>
+    <li><b>The deck remembers where you were.</b> When you come back with <span class="k">⌘1</span>, it's on the same slide and the same build.</li>
+    <li><b>Check every live page the morning of.</b> Websites change. If a page has moved, the deck slide already has the screenshot from 27 Nov, so just say "this is how it looked when I captured it" and stay in the deck.</li>
+    <li><b>Zoom the browser to 110–125%</b> on the live tabs (<span class="k">⌘</span>+<span class="k">+</span>) so the room can read what you point at. Use your cursor as the pointer and move it slowly.</li>
+  </ul>
+
+  <h3>The rhythm, every time you leave the deck</h3>
+  <div class="grid2">
+    <div class="box"><b>1. Say why you're leaving.</b><br>"Rather than a screenshot, let me show you the live page."</div>
+    <div class="box"><b>2. Show one thing.</b><br>Point at a single element. Say what's there, then what's missing.</div>
+    <div class="box"><b>3. Be fair.</b><br>Say what's good on the page when there's something good. It makes the criticism land.</div>
+    <div class="box"><b>4. Come back with a bridge.</b><br>"So that's the page. Back to the bigger picture." Then <span class="k">⌘1</span>.</div>
+  </div>
+  <p class="small">Never stay on a live site for more than about 40 seconds at a time. The deck is the spine; the websites are evidence.</p>
+</section>
+
+<!-- ACT 1 -->
+<section class="page">
+  <div class="act"><span>Part 1</span> · Set the scene (deck only) · about 2 minutes</div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 1 · Cover <span class="t">0:00 · 30 s</span></div><div class="bd">
+    <div class="do">Wait for the buyer's question to finish typing. Then speak.</div>
+    <div class="say">Good afternoon. I'm going to present this as Quick Heal's product manager for endpoint security.<br>
+    The question I took on is simple. Our endpoint customers buy basic protection. Why don't more of them move up to detection, response and a managed service? And what should we do about it?<br>
+    I compared us with CrowdStrike and Trend Micro, looking at it the way an Indian company of fifty to a thousand people would, one that doesn't have a security team.<br>
+    The short version: we've built the stack. We haven't packaged it, and we haven't packaged the proof.<br>
+    I'll go through the market, where we stand, the problem, what I'd build, and a ninety-day plan. And along the way I'll show you our own website, because that's where a buyer meets all of this first.</div>
+    <div class="pt">Point to land: the answer, up front, in one breath.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 2 · Market <span class="t">0:30 · 55 s</span></div><div class="bd">
+    <div class="do">Let the chevrons light up. Point at the four numbers, then the bar chart on the right.</div>
+    <div class="say">First, the market. Buyers went from antivirus, to detection and response, to someone watching for them, and now to platforms where you buy credits and switch modules on.<br>
+    The money follows that. More than half of CrowdStrike's subscription customers use six or more modules. India is Trend's fastest-growing named country.<br>
+    Now us. <i>(point at the bars)</i> Enterprise is now about half of Quick Heal, mostly because consumer shrank. And last quarter, enterprise fell four percent.<br>
+    Our CEO said it himself: protect the install base and monetise the breadth of the portfolio. So the product question is: how do we sell the next step, not just renew the first one?</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 3 · Direction <span class="t">1:25 · 45 s</span></div><div class="bd">
+    <div class="do">Let the arrows draw. Point at the pulsing corner last.</div>
+    <div class="say">Where is everyone heading? This map is my judgement. Up is a more mature platform with more proof. Right is a better fit for an Indian company of our target size.<br>
+    CrowdStrike is going up and away. It has agreed to buy Zscaler, and everything is priced in dollars. Trend is going into AI security, through partners, and its India pages still show UK content.<br>
+    Our own leadership says we're going after small and mid-sized firms, not big Gartner-led deals. So this top-right corner is open, and it's closest to us.<br>
+    So why aren't we winning it? Let's look at what a buyer actually sees.</div>
+    <div class="pt">Bridge: that last line sets up the first website visit.</div>
+  </div></div>
+</section>
+
+<!-- ACT 2 -->
+<section class="page">
+  <div class="act"><span>Part 2</span> · What a buyer sees (deck + live) · about 5 minutes</div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 4 · Story <span class="t">2:10 · 10 s</span></div><div class="bd">
+    <div class="do">Show the slide for a moment with its three homepage screenshots. Don't click yet.</div>
+    <div class="say">These are the three homepages. Rather than screenshots, let me show you two of them live.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘6</span> LIVE · CrowdStrike homepage <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Point at the hero headline. Then move the cursor to <b>"Start free trial"</b> in the top-right of the header. Scroll down once, slowly, so they see the trial button stays in the header.</div>
+    <div class="say">This is CrowdStrike. One line at the top: one platform to secure the enterprise. And here, <i>(point)</i> "Start free trial", in the header, on every page they have.<br>
+    The message is: you can start right now, without talking to us.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘2</span> LIVE · Seqrite homepage <span class="t">40 s</span></div><div class="bd">
+    <div class="do">Start at the top: the hero carousel (NOVA, DPDP). Point at <b>"Contact Sales"</b> in the header. Scroll to <b>"AI-Driven Cybersecurity on a Single, Unified Platform"</b> and the wheel. Then scroll to <b>"We Protect Your Organization Anywhere, Anytime"</b> and run the cursor down the list of 13 product tabs on the left.</div>
+    <div class="say">And this is ours. To be fair, the first thing you see is good. <i>(hero)</i> We're leading with DPDP readiness, which is exactly the moment Indian companies are in.<br>
+    But look at the header. <i>(point)</i> Contact Sales. That's the only way in.<br>
+    Then, <i>(scroll to the wheel)</i> "a single, unified platform", and a wheel with seventeen product names on it. If I'm an IT head with no security team, I don't know which of these I need.<br>
+    And further down, <i>(scroll, run the cursor down the tabs)</i> thirteen products in a list. It's a catalogue. It tells me what we sell. It doesn't tell me what to do first.</div>
+    <div class="pt">What's good: brand, DPDP hero. What's missing: a way in, a starting point, one clear name.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd"><span class="k">⌘1</span> DECK · Slide 4 · Story, then click <span class="t">30 s</span></div><div class="bd">
+    <div class="do">Come back. Click once: the story pattern appears under each screenshot.</div>
+    <div class="say">So, side by side. <i>[click]</i> CrowdStrike tells a story: the attacker, the platform, proof, and then a trial and a warranty, so you take no risk. Trend talks about risk at board level. We list what we have.<br>
+    Their homepage answers "what happens to me?" Ours answers "what do you sell?"</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 5 · Ladder <span class="t">40 s</span></div><div class="bd">
+    <div class="do">Let the three ladders build. Point at the green spines, then at our broken red rungs. Don't click yet.</div>
+    <div class="say">Next, the connection ladder: how a customer climbs from basic protection to a managed service.<br>
+    CrowdStrike has one sensor and one console, so every step up is a licence switch. Trend climbs from Worry-Free to XDR to managed, through partners.<br>
+    We have two ladders. On cloud it actually works: one agent, and moving up is a licence switch. On-prem, the top tier is called "EDR", the same name as a separate product, and the datasheet lists a sixty-four-core server for on-prem EDR. Let me show you what the buyer sees.</div>
+  </div></div>
+</section>
+
+<section class="page">
+  <div class="cue web"><div class="hd"><span class="k">⌘3</span> LIVE · Seqrite Endpoint Protection <span class="t">25 s</span></div><div class="bd">
+    <div class="do">Point at the hero: <b>"Request A Demo"</b>, no trial. Scroll to the <b>tier table</b>. Run the cursor along the bottom row: <b>Enquire, Enquire, Enquire, Enquire, Enquire</b>.</div>
+    <div class="say">This is our main endpoint page. The only button up top is "Request a demo". No trial.<br>
+    And here's the tier table. <i>(slowly along the bottom row)</i> Five tiers. Enquire, enquire, enquire, enquire, enquire. I can't see a price, and I can't see what the next step would cost me.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘4</span> LIVE · Seqrite EPP Cloud <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Scroll to the <b>"Seqrite Universal Agent Integration"</b> card. Hover on it.</div>
+    <div class="say">Now, here's the good news, and I want to be fair about it. <i>(point at the card)</i> This line says one agent deploys protection, EDR, XDR, zero trust and data privacy. That is a real platform. It's exactly what CrowdStrike sells.<br>
+    It's just sitting in one feature card, halfway down one product page. We built the ladder. We're not showing it.</div>
+    <div class="pt">This is the most important "fair" moment in the talk. Slow down here.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘7</span> LIVE · CrowdStrike pricing <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Point at the three self-serve plans and their prices.</div>
+    <div class="say">Compare that with CrowdStrike. Three plans, prices on the page, per device. In dollars, which matters for an Indian buyer, but they're there.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd"><span class="k">⌘1</span> DECK · Slide 5 · Ladder, then click <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Click once: the other two ladders fade and our tier table fades in.</div>
+    <div class="say"><i>[click]</i> So for a customer, their next step is a switch. Ours is often a project. And my guess, and it's a guess, is that's a big part of why customers renew the base and stop there.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 6 · Audit <span class="t">10 s</span></div><div class="bd">
+    <div class="do">Show the slide before the stamps land, then switch.</div>
+    <div class="say">Then I looked at what we say about ourselves. Let me show you the section first.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘2</span> LIVE · Seqrite homepage, "What Sets us Apart?" <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Scroll down to the dark-red <b>"What Sets us Apart?"</b> block. Hover over the seven cards, end on <b>"1,000+ Cybersecurity Experts"</b>.</div>
+    <div class="say">This is how we describe ourselves. Seven reasons. Cloud and on-prem, patented AI, our malware lab, support, a unified platform, thirty years, and a thousand-plus experts.<br>
+    Read them as a buyer with an audit coming. Not one of them is about my audit, my data, or my price.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd"><span class="k">⌘1</span> DECK · Slide 6 · Audit (stamps), then click <span class="t">45 s</span></div><div class="bd">
+    <div class="do">Come back. Let the stamps land one by one; say a few words per stamp. Click for the "missing" cards.</div>
+    <div class="say">So I tested each one. Cloud and on-prem: partly true, they're two separate stacks. Patented AI: built, but no measured result. The malware lab: real, and honestly our best India asset. Unified platform: no platform name, and eight separate trial forms. And a thousand-plus experts: our own annual report says nine hundred and fifty-six people in the whole company. We should fix that one first.<br>
+    <i>[click]</i> What's missing matters more. Nothing about evidence for an auditor. Nothing about a rupee price. Nothing about where our data lives, and Trend already hosts in Mumbai.</div>
+  </div></div>
+</section>
+
+<section class="page">
+  <div class="cue deck"><div class="hd">DECK · Slide 7 · The test <span class="t">40 s</span></div><div class="bd">
+    <div class="do">Let the grid fill row by row. Point at the verdict column.</div>
+    <div class="say">Before I call anything a gap, I check whether the competitors actually do it for an Indian buyer. If nobody does it, it isn't a gap. It's an opening.<br>
+    Seeing what to buy, trying it, and a managed tier: both of them are ahead. India hosting: I first had this as our opening, but Trend already runs in Mumbai, so it's catch-up.<br>
+    Two rows nobody owns. A public rupee price: CrowdStrike is dollars, Trend gives you a quote. And a report your auditor will accept for CERT-In and DPDP: nobody.<br>
+    On trials, to be fair, both CrowdStrike and we use a form. Let me show you the difference.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘6</span> LIVE · CrowdStrike, click "Start free trial" <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Click "Start free trial" in their header. Point at the promise next to the form: <b>15 days, no card</b>.</div>
+    <div class="say">Here's their form. And next to it, the promise: fifteen days, no credit card, and you're in quickly.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘4</span> LIVE · Seqrite EPP Cloud, click "Try Now" <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Click "Try Now". Point at the form fields, then at the line saying you'll be contacted. Don't submit.</div>
+    <div class="say">And ours. Same kind of form. But there's no trial length, nothing about when I get access. Just that someone will contact me. Same form, no promise.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘5</span> LIVE · Seqrite MDR <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Point at <b>"Contact Our Expert"</b>. If the "99.9%" claim is visible, point at it too.</div>
+    <div class="say">And our managed service. It exists, which is good. But there's no tier, no price, no response time. Just "contact our expert". For a company with no security team, this is the product they need most, and it's the hardest one to understand.</div>
+  </div></div>
+
+  <div class="cue web"><div class="hd"><span class="k">⌘8</span> LIVE · Trend Micro India <span class="t">10 s · optional</span></div><div class="bd">
+    <div class="do">Show the India small-business page. If it redirects to TrendAI or shows UK spellings, point at that.</div>
+    <div class="say">And just so it's fair the other way: this is Trend's India page. It's not really written for India. So the competitors aren't perfect here either. That's the opening.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd"><span class="k">⌘1</span> DECK · Slide 7, click (trial forms) <span class="t">5 s</span></div><div class="bd">
+    <div class="do">Click once to show the two forms side by side, as a recap.</div>
+    <div class="say"><i>[click]</i> Two forms. The difference is the promise.</div>
+  </div></div>
+
+  <div class="act"><span>Part 3</span> · The problem and the fix (deck only) · about 4 minutes</div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 8 · The problem <span class="t">35 s</span></div><div class="bd">
+    <div class="do">Dark slide. Let the lines fade in. Pause before you speak and after the question.</div>
+    <div class="say">So here's the problem. CrowdStrike and Trend win the first look: easy to see, easy to try, a managed tier you can understand.<br>
+    But neither of them gives an Indian company a public rupee price, or a report its auditor will accept.<br>
+    We're behind on the first part. We haven't claimed the second, and we're the company best placed to own it.<br>
+    So: how might we make Seqrite the endpoint platform an Indian firm can see, try, price and prove, in its first week?</div>
+    <div class="pt">Pause for two seconds after the question. Don't rush into the next slide.</div>
+  </div></div>
+</section>
+
+<section class="page">
+  <div class="cue deck"><div class="hd">DECK · Slide 9 · Recommendation <span class="t">70 s</span></div><div class="bd">
+    <div class="do">Let the four steps appear. Point at "Already built", the four cards, the hybrid strip, then the two boxes and "Not doing". Click for the Evidence Pack.</div>
+    <div class="say">Here's what I'd do. One named platform, four steps: Protect, Detect, Respond, Managed. Each one is a licence switch on what we've already built, the Universal Agent and the console you saw a minute ago.<br>
+    On-prem customers don't have to move. The XDR Connector becomes the official in-between step.<br>
+    The work splits in two. Where they're ahead, we catch up: a name, a visible ladder, one thirty-day trial with no card, a priced managed tier, and saying where our data lives. Where nobody is, we lead: rupee prices, and a Compliance Evidence Pack from Detect upwards.<br>
+    And just as important, what we won't do: chase big Gartner-led deals, rebuild on-prem, or undercut our partners on price.<br>
+    <i>[click]</i> This is the idea inside our own XDR console: a CERT-In report drafted inside the six-hour window, logs kept in India, and a DPDP safeguards map. Most of this is packaging. The Evidence Pack is the one real new build.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 10 · Go-to-market <span class="t">60 s</span></div><div class="bd">
+    <div class="do">Follow the red line left to right with the cursor.</div>
+    <div class="say">How we'd take it to market, left to right.<br>
+    Find: companies of fifty to a thousand people in regulated sectors with no security team. We find them where the deadline is: DPDP from May 2027, CERT-In audits, their auditors, and our own India Cyber Threat Report.<br>
+    Land: a rupee price and a thirty-day trial, with something useful inside a day: the first detection and a compliance score.<br>
+    Expand on triggers, not on the calendar: a first detection, an audit date, an incident, a renewal.<br>
+    Manage: our partners deliver Seqrite Managed through the MSSP portal we already have, billed monthly.<br>
+    Renew: we track how many customers are on two or more steps. That's our version of CrowdStrike's six-plus modules.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 11 · Plan <span class="t">60 s</span></div><div class="bd">
+    <div class="do">Point at the three phases, then the headline metric, then "Risks to watch".</div>
+    <div class="say">And the ninety-day plan.<br>
+    First thirty days, I'd check the things I couldn't see from outside: where our cloud data lives and for how long, our real attach rate, whether XDR can already export a CERT-In report, and whether the channel is fine with a public price.<br>
+    Days thirty to sixty: package it. Name the platform, publish the ladder and the prices, one trial.<br>
+    Days sixty to ninety: the Evidence Pack with ten customers, and Seqrite Managed with five partners.<br>
+    The number I'd watch most is the share of customers on two or more steps. And the risks: partners pushing back on public prices, not enough partners ready to run Managed, and buyers who still buy on a partner's quote, not a web price.</div>
+  </div></div>
+
+  <div class="cue deck"><div class="hd">DECK · Slide 12 · Close <span class="t">25 s</span></div><div class="bd">
+    <div class="do">Dark slide. Let the lines draw. Say it slowly.</div>
+    <div class="say">To sum up. CrowdStrike and Trend win the first look today, and we can catch up with packaging we mostly already own. And we can lead on the one thing neither of them gives an Indian buyer: a rupee price, and proof the auditor accepts.<br>
+    Catch up on the first look. Lead on the proof.</div>
+    <div class="pt">Don't say "thank you" yet. Go straight into the redesign.</div>
+  </div></div>
+
+  <div class="box r"><b>Bridge into the redesign (still on slide 12):</b><br>
+  "Before questions, one more thing. I wanted to see what this would actually look like for a buyer, so I redesigned our website around it, in our own design. Let me show you."<br>
+  Then <span class="k">⌘9</span>.</div>
+</section>
+
+<!-- ACT 4 -->
+<section class="page">
+  <div class="act"><span>Part 4</span> · The redesign (our site) · about 3 minutes</div>
+  <p class="small" style="margin-bottom:8px">Walk it like a buyer would. Every stop answers one thing that was missing on the live site. Keep the cursor moving slowly; let them read.</p>
+
+  <div class="cue new"><div class="hd"><span class="k">⌘9</span> REDESIGN · Home, top of page <span class="t">35 s</span></div><div class="bd">
+    <div class="do">Pause on the hero for three seconds without speaking. Then point at the headline, the two buttons, and the three small facts under them.</div>
+    <div class="say">Same company, same colours, same logo. Imagine you're that IT head and you land here.<br>
+    In five seconds you know three things. It's for you: "companies that don't have a security team". <i>(point at the facts)</i> You can see the price, from one thousand nine hundred and ninety-nine rupees a device. And you can start today: a trial, no card.<br>
+    <i>(point at the header)</i> "Start free trial" is in the header now, on every page. Contact sales is still there, it's just not the only door.</div>
+    <div class="pt">Fixes: "Contact Sales" as the only way in; no price; no starting point.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · Home, scroll to "Which of these sounds like you?" <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Scroll down one section. Hover over the three cards.</div>
+    <div class="say">Instead of thirteen products in a list, we ask one question. Which of these sounds like you? No one watching for attacks. An audit coming. Or your antivirus missed something.<br>
+    You pick your situation, and it takes you to the right page. You don't have to know what XDR means.</div>
+    <div class="pt">Fixes: the 13-tab catalogue.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · Home, the four steps <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Scroll to the four coloured step cards. Run the cursor left to right. Point at the price on each, then the "Already on Seqrite?" strip.</div>
+    <div class="say">And this is the ladder we saw broken on the slide. Four steps, one agent, and a price on every step. Protect, Detect, Respond, Managed.<br>
+    And for our on-prem customers, <i>(point at the strip)</i> keep your server, add the cloud on top. That's the Universal Agent card we found buried on the cloud page, now on the homepage.</div>
+    <div class="pt">Fixes: five "Enquire" buttons; the hidden Universal Agent.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · Home, the Evidence Pack band <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Scroll to the dark band. Point at the white Evidence Pack card: "Draft ready · 4 h 12 m left", "Where logs are stored: India", "Export PDF".</div>
+    <div class="say">This is the part nobody else has. When the auditor asks, you send one export. A CERT-In report already drafted, with the clock showing how long you've got. Where your logs are. How long they're kept. One button.<br>
+    This replaces "What sets us apart". Instead of telling people we're different, we show them something they can hand to their auditor.</div>
+    <div class="pt">Fixes: the seven claims with nothing about the audit.</div>
+  </div></div>
+</section>
+
+<section class="page">
+  <div class="cue new"><div class="hd">REDESIGN · Pricing page <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Click <b>Pricing</b> in the top menu. Point at the four prices. Click <b>Monthly</b>, then <b>Yearly</b>. Point at "Buy online up to 100 devices / through a partner".</div>
+    <div class="say">Pricing. In rupees, on the page. Yearly or monthly. <i>(toggle)</i><br>
+    And look at the bottom. Up to a hundred devices, you can buy online. Above that, a partner does it. So the partners don't lose the bigger deals. The small buyer just doesn't get stuck at "Enquire".</div>
+    <div class="pt">Fixes: no public price. Pre-empts the channel-conflict question.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · CERT-In &amp; DPDP page, the readiness check <span class="t">30 s</span></div><div class="bd">
+    <div class="do">Click <b>CERT-In &amp; DPDP</b> in the menu. Point at the four numbers at the top (6 hours, 180 days, 1 year, ₹250 crore). Scroll to the 2-minute check. Answer live: Yes, No, No, Yes, No, No. Let the score appear.</div>
+    <div class="say">This page explains the rules in plain numbers. Six hours to report. A hundred and eighty days of logs in India. A year for DPDP.<br>
+    And this, <i>(scroll to the check)</i> is a two-minute check. Let me answer it like a typical mid-sized company would. <i>(click through)</i><br>
+    Two out of six. And it tells you what to do first, and which step fits. That's a buyer who came in worried and leaves with a next step.</div>
+    <div class="pt">Fixes: compliance was a banner, not a tool. This is the "prove" test.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · Free trial page <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Click <b>Start free trial</b> in the header. Point at the four fields, then the day 0 to day 30 timeline.</div>
+    <div class="say">And the trial. Four fields. And on the right, exactly what happens: day zero you get the console, day one you install, by day seven you get your compliance score.<br>
+    Remember our form that just said someone will contact you? This is the same form, with a promise.</div>
+    <div class="pt">Fixes: the form with no promise.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · Seqrite Managed (optional if time) <span class="t">15 s</span></div><div class="bd">
+    <div class="do">Click <b>Seqrite Managed</b>. Scroll to the three response times, then the four-step incident flow.</div>
+    <div class="say">And the managed service, which was "contact our expert". Now it says what you get: we start on a critical alert within thirty minutes, we call you within two hours, and you get the CERT-In draft within four.</div>
+  </div></div>
+
+  <div class="cue new"><div class="hd">REDESIGN · Back to Home, top <span class="t">20 s</span></div><div class="bd">
+    <div class="do">Click the Seqrite logo to go home. Stop on the hero.</div>
+    <div class="say">So that's it. It's the same company, the same products, mostly the same technology. What changes is that a buyer can see it, try it, price it and prove it, in their first week.<br>
+    Thank you. I'm happy to take questions.</div>
+  </div></div>
+
+  <div class="box dark" style="margin-top:12px"><b>If they ask "are these real prices?"</b><br>
+  "No. They're my proposal. I started from the one public price we have, about twenty-five dollars a device on AWS, and kept Detect well under CrowdStrike's EDR tier. The response times are also my proposal. Our current MDR datasheet says six hours, so thirty minutes would need the analyst capacity to back it." <span class="small" style="color:#ccc">(Full reasoning: concept/COPY.md.)</span></div>
+</section>
+
+<!-- SHORT VERSION + LANGUAGE -->
+<section class="page">
+  <div class="eb">If you only get 10 minutes</div>
+  <h2>The short version: keep three live visits, cut the rest</h2>
+  <table>
+    <tr><th>Keep</th><th>Cut</th></tr>
+    <tr><td>Slide 4 → <span class="k">⌘2</span> Seqrite homepage (header + 13 tabs), 30 s</td><td>The CrowdStrike homepage visit (the slide already shows it)</td></tr>
+    <tr><td>Slide 5 → <span class="k">⌘3</span> tier table "Enquire" ×5, then <span class="k">⌘4</span> Universal Agent card, 40 s</td><td>The CrowdStrike pricing visit</td></tr>
+    <tr><td>Slide 6 → <span class="k">⌘2</span> "What Sets us Apart?", 15 s</td><td>All of Slide 7's live visits (use the slide's trial-form build instead), and Trend</td></tr>
+    <tr><td>Redesign: Home hero → four steps → Evidence Pack → Pricing, 90 s</td><td>Readiness check, trial page and Managed page (keep them for Q&amp;A)</td></tr>
+  </table>
+  <p>Also shorten slides 2, 3 and 10 by a sentence each. That brings it to about 10–11 minutes.</p>
+
+  <h3>How to sound natural</h3>
+  <div class="grid2">
+    <div class="box"><b>Do</b>
+      <ul><li>Say "we" and "our" for Seqrite, "they" for competitors.</li>
+      <li>Point first, then talk. Let the room look before you explain.</li>
+      <li>Say "to be fair" and mean it. You do it three times: the DPDP hero, the Universal Agent card, Trend's India page.</li>
+      <li>Say "my guess" or "my judgement" when it's an opinion.</li>
+      <li>Use the numbers once, plainly. Don't repeat them.</li></ul></div>
+    <div class="box"><b>Avoid</b>
+      <ul><li>Reading the slide out loud.</li>
+      <li>"As you can see…" (they can).</li>
+      <li>Big words: "leverage", "holistic", "game-changing", "unlock value".</li>
+      <li>Making fun of the website. You're Quick Heal's PM. It's our site. Talk about it like something you want to fix, not something you're mocking.</li>
+      <li>Staying on any live page for more than 40 seconds.</li></ul></div>
+  </div>
+
+  <h3>The three-line story, if you lose your place</h3>
+  <div class="box r">
+    1. The market buys platforms and someone to watch them, and our enterprise revenue just dipped.<br>
+    2. We have most of the parts, but our website sells a catalogue behind "Enquire", with nothing for the buyer's audit.<br>
+    3. So: catch up on the first look, lead on rupee prices and proof the auditor accepts. And here's what that looks like.
+  </div>
+
+  <h3>Quick map: what each live screen proves, and where the redesign fixes it</h3>
+  <table>
+    <tr><th>Live screen</th><th>What it shows</th><th>Fixed in the redesign at</th></tr>
+    <tr><td>Seqrite header</td><td>"Contact Sales" is the only way in</td><td>"Start free trial" in the header</td></tr>
+    <tr><td>Wheel + 13 tabs</td><td>A catalogue, no starting point</td><td>"Which of these sounds like you?"</td></tr>
+    <tr><td>Tier table</td><td>5 × "Enquire", no price</td><td>Four steps with rupee prices; Pricing page</td></tr>
+    <tr><td>Universal Agent card</td><td>The platform exists but is hidden <i>(good)</i></td><td>The four steps on the homepage</td></tr>
+    <tr><td>"What Sets us Apart?"</td><td>Seven claims, nothing on the audit</td><td>Evidence Pack band; CERT-In &amp; DPDP page</td></tr>
+    <tr><td>"Try Now" form</td><td>Form with no promise</td><td>Trial page: 4 fields + day 0–30 timeline</td></tr>
+    <tr><td>MDR page</td><td>"Contact our expert", no tier or times</td><td>Seqrite Managed page: price + response times</td></tr>
+    <tr><td>NOVA hero (DPDP)</td><td>Right instinct <i>(good)</i></td><td>Compliance runs through the whole site</td></tr>
+  </table>
+</section>
+
+</body></html>

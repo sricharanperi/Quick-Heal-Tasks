@@ -1,0 +1,18 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8cortex%20xdr&db=0&searchType=0
+Mfr part | from $ | Description
+PAN-XDR-ADV-EP|$65.94|Palo Alto Networks Cortex XDR Advanced Endpoint. License quantity: 1 license
+PAN-XDR-PRVT|$37.68|Palo Alto Networks Cortex XDR Private Tenant. License quantity: 1 license(s)   [NOTE: UK G-Cloud (PA-001) describes PAN-XDR-PRVT as "Cortex XDR Prevent" at $40.00]
+PAN-XDR-HOST-INST|$9.42|Cortex XDR Host Insights. License quantity: 1 license(s)
+PAN-XDR-ADV-EP-NFR|$13.96|Cortex XDR Pro per endpoint, Subscription, Not For Resale
+PAN-XDR-XTH|$18.84|Cortex XDR Extended Threat Hunting
+PAN-XDR-PRO-GB|$376.83|Cortex XDR Pro, Ingested GB
+PAN-XDR-ADV-1TB|$8808.31|Palo Alto Cortex XDR Pro, License, 1 TB Capacity
+PAN-XDR-ADV-NOCDL-1TB|$7206.80|Palo Alto Cortex XDR Pro, License, 1 TB Capacity
+PAN-XDR-FRNS-MNT|$113.05|Cortex XDR Forensics Add-on, Subscription License, 1 License, 1 M
+PAN-XDR-APPSEC|$471.03|Cortex XDR Application Security Add-on
+PAN-XDR-MTH|$942065.49|Cortex XDR Managed Threat Hunting
+PAN-XDR-PUBSEC-CLOUD / PAN-XDR-GOV-CLOUD|$942065.49|Cortex XDR environment for US / FedRAMP High
+PAN-XDR-PREMUSG-SUCCESS / PAN-XDR-PREM-SUCCESS / PAN-XDR-BKLN / PAN-XDR-BKLNUSG|$973299.75 (premium success / partner premium support - placeholder-scale unit prices)
+PAN-CONSULT-XDR-DAY|$4721.48 ; PAN-CONSULT-XDR-EP-QS-S|$32191.89 ; PAN-CONSULT-XDR-TB-QS|$36484.14 ; PAN-CONSULT-XDR-U42-QS-L|$50434.45 ; PAN-CONSULT-EE-XDR|$319885.67
+Cross-ref: G-Cloud 14 (PA-002) PAN-XDR-ADV-EP $70.00 -> GSA 5.8% lower; PAN-XDR-PRVT $40.00 -> GSA 5.8% lower; PAN-XDR-HOST-INST $10.00 (PA-008) -> GSA 5.8% lower. Consistent ~5.8% off a common list.

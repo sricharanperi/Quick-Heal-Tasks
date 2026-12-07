@@ -1,0 +1,29 @@
+Wayback scan of https://www.sentinelone.com/platform-packages/ (id_ raw captures), run 2026-12-07. Tokens extracted: $ prices, retention, tier names.
+20201221154200: $6 / $8 / $12 per agent / per month (Core/Control/Complete)
+20210621152553: $36 per VM per month; $36 per Kubernetes worker node; $4 per agent per month (Ranger); $6/$8/$12 per agent per month; "minimum quantity 100-500 for commercial accounts. Billed Annually."
+20220121041007: same as 2021
+20220227141809: same
+20220620175214: same
+20220815030913: same ($6/$8/$12)  <- last capture with public prices (2022 era)
+20220922152742: no $ prices (Core/Control/Complete; 14/90/365 day retention options)
+20221002054855: no $ prices
+20221203215014: no $ prices
+20230316102519: no $ prices
+20230607082206: no $ prices; Open XDR 10 GB/day; retention 14d default upgradable to 3 years
+20231003043229: no $ prices
+20240215211347: Core $69.99 / Control $79.99 / Complete $159.99 / Commercial $209.99 / Enterprise call for pricing; retention 14 / 30 / 30 day
+20240514235927: same as Feb 2024
+20240908121548: $69.99/$79.99/$159.99/$209.99/call; retention 14 / 90 / 90
+20241208145233: same as Sep 2024
+20250120213817: same
+20250203161402: same ($159.99 / $209.99)
+20250305173057: $69.99/$79.99/$179.99/$229.99/call; 14/90/90
+20250529011357: $69.99/$79.99/$179.99/$229.99; "AI Security Assistant (New)", "Agentic AI SOC Analyst (New)" rows
+20250616182411: "Includes Purple AI" on Complete/Commercial/Enterprise; "Add On" (Agentic AI SOC Analyst) for Complete & Commercial
+20250906002456: same as Jun 2025
+20251209164133: same
+20260202115332: same
+20260529234951: same prices; matrix Core/Control/Complete/Commercial/Enterprise
+20260905001559: $179.99 / $229.99 / Call for Pricing headline cards
+20261005104824: headline cards Complete $179.99 / Commercial $229.99 / Enterprise Contact Sales; Core $69.99 and Control $79.99 only in a dropdown under the Complete column
+Live page 2026-12-07: Vercel Security Checkpoint / HTTP 429 (not retrievable by script)

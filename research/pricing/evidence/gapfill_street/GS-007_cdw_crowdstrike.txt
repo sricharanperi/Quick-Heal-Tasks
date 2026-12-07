@@ -1,0 +1,12 @@
+Capture: javascript innerText extracts via Claude in Chrome (not signed in), 2026-12-07
+Search URL: https://www.cdw.com/search/?key=crowdstrike%20falcon  (2,352 results in Endpoint Security; first page 24 products)
+Priced rows (all others "Request Pricing"):
+CrowdStrike Falcon Enterprise - 1 Year - Cybersecurity Software Bundle | MFG# EPPENT.SOL-TDS-US-CL-ENT-1-KIT | CDW# 8232982 | $76.99 Advertised Price
+CrowdStrike Falcon Enterprise - 3 Year - Cybersecurity Software Bundle | MFG# EPPENT.SOLN-US-CLOUD-ENT-3Y | CDW# 8232985 | $366.93 Save $200.94 $165.99 Advertised Price
+Request Pricing rows incl.: Falcon Complete Subscription CS.FALCOMPS.SVC (1M/36M/60M), Falcon Complete - Flex License 6 Month FC.CS.SOLN.FLEX.6M, Falcon for Mobile Standard tiers CS.FALMOBST.SOLN.T2/T3/T4.12M, Falcon Complete with Threat Graph Standard CS.FCSD.SOLN
+Product pages:
+https://www.cdw.com/product/crowdstrike-falcon-enterprise-1-year-cybersecurity-software-bundle/8232982
+ "Includes Falcon Prevent, Falcon Intelligence, Falcon Device Control, Falcon Firewall Management, Falcon Insight XDR, Falcon OverWatch, Falcon Express Support" / "New Customers Only" / "$76.99 Advertised Price"
+https://www.cdw.com/product/crowdstrike-falcon-enterprise-3-year-cybersecurity-software-bundle/8232985
+ "Available for new customers only  $366.93  Save $200.94  $165.99  Sign in for your price  Advertised Price  In Stock"
+NOTE: page does not state the device quantity per unit. If per device: 1-yr $76.99 vs CrowdStrike list $184.99/device/yr (CS-001d) = -58%; promo $92.49 yr1 (CS-001d) - CDW below even promo. 3-yr $165.99 = $55.33/device/yr. Treat unit as UNVERIFIED.

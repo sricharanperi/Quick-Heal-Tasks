@@ -1,0 +1,23 @@
+Capture: javascript innerText via Claude in Chrome (not signed in), 2026-12-07
+URL: https://www.insight.com/en_US/search.html?qtype=all&q=sentinelone%20singularity&tabType=products  (51 cards)
+name | Mfr # | Your price USD
+Singularity Enterprise|S1-ENTB-EN-T3-C|$255.99
+Singularity - Enterprise - Subscription license|S1-ENTB-EN-T2-C|$311.99
+Singularity Enterprise - License - 1 server|S1-ENTB-CW-T3-C|$313.99
+Singularity - Commercial - License|S1-COMB-CW-T4-C|$210.99
+Singularity ND - Subscription license - Per endpoint|SP-RGR-ND-T4-F|$57.99
+Singularity Identity - license - 100-500 endpoints|S1-IDE-EN-T2-S|$66.99
+Singularity Identity - License - 100-500 endpoints - Commercial|S1-IDE-EN-T2-C|$82.99
+Singularity MDR - subscription license - 1 endpoint|SS-MDR-ND-T6-C|$69.99
+Singularity MDR - Subscription license - 1 server|S1-ENTBM-CW-T4-C|$353.99
+Singularity Cloud Workload Security - License|OPES-CTL-CW-T8-C|$83.99
+Singularity - subscription license - 1 POD / task|S1-COMB-CAAS-T4-C|$168.99
+Singularity - subscription license - 25001-50000 licenses|OPES-IDR-EN-T8-F|$64.99
+Singularity Data Lake - subscription license - 1 license|PM-XIRT1Y-GB-T5-C|$2,047.99
+Singularity Ranger Insights - Subscription license - 1 enpoint|SP-RGI-ND-T2-F|$171.99
+Singularity Vulnerability Mangement - License - 25001-50000 endpoint|SP-RGI-ND-T8-F|$53.99
+Singularity Data Lake Data - License|PM-XIRT30-GB-T2-C|$1,166.99 ; PM-XIRT90-GB-T9-C|$766.99
+Singularity Identity Detection and Response - subscription license - 1|S1ES-IDE-EN-T6-C|$74.99
+Panasonic Singularity Endpoint Detection (3 yr)|SVC-S1LEMDR3Y|$299.99 ; (5 yr) SVC-S1LEMDR5Y|$457.99
+Technical Support Enterprise for Singularity|S1ES-IDE-EN-T4-S|$59.99 ; ES-IDE-EN-T3-C|$18.99
+Cross-ref: same SKU S1-COMB-CW-T4-C = GSA $188.50 (GS-013) vs Insight $210.99 -> GSA 10.7% below Insight web price.

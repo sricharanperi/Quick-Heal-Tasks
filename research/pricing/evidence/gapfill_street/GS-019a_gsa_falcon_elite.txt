@@ -1,0 +1,7 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8falcon%20elite&db=0&searchType=0
+CS.INTELELE.SOLN.G2|$5717380.35|CrowdStrike Falcon Intelligence Elite - Premium intell...
+CS.OWELITE.SVC.T1|$14.43 ; T3 $11.69 ; T4 $10.52 ; T5 $9.47 ; T6 $8.51  (Falcon Overwatch Elite Service)
+CS.OWELITE.SVC.G2.T1|$18.75 ; T2 $16.89 ; T3 $15.19 ; T4 $13.67 ; T5 $12.31 ; T6 $11.06 (GovCloud)
+(B-CRL-02-002-E Cellebrite "Falcon Elite" $740,554.16 - unrelated product, ignore)
+No Falcon Elite endpoint bundle SKU in results.

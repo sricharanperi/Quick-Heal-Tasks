@@ -1,0 +1,1375 @@
+
+<!DOCTYPE html>
+<html  lange="en">
+
+    <head>
+
+        <!-- Standard Meta -->
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+
+<meta  http-equiv="Content-Security-Policy"
+  content="default-src 'self' data: *.iisertvm.ac.in *.google.com *.googleapis.com *.gstatic.com *.youtube.com; img-src * *.iisertvm.ac.in; script-src 'self' 'unsafe-inline' translate.google.com *.googleapis.com *.google.com *.youtube.com *.iisertvm.ac.in; style-src 'self' 'unsafe-inline' *.gstatic.com *.googleapis.com *.iisertvm.ac.in;"  >
+
+<!--google sign in meta library-->
+<meta name="google-signin-scope" content="profile email">
+<meta name="google-signin-client_id" content="620829591622-50dhk8k53v1g9jkkirgj5hr366ji35ml.apps.googleusercontent.com">
+
+<!--favicon-->
+<link rel="shortcut icon" href="https://www.iisertvm.ac.in/assets/images/favicon.png" type="image/png" />
+
+
+<!--code jquery-->
+<!--<script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>-->
+<script src="https://www.iisertvm.ac.in/assets/plugins/jquery/jquery.js" ></script>
+<script src="https://www.iisertvm.ac.in/assets/plugins/jquery/cookies.min.js" ></script>
+
+<!--uiKit-->
+<link rel="stylesheet" href="https://www.iisertvm.ac.in/assets/plugins/uikit/css/uikit.css" />
+<script src="https://www.iisertvm.ac.in/assets/plugins/uikit/js/uikit.min.js"></script>
+<script src="https://www.iisertvm.ac.in/assets/plugins/uikit/js/uikit-icons.min.js"></script>
+
+<!--datepicker-->
+<link type="text/css" href="https://www.iisertvm.ac.in/assets/plugins/datepicker/dist/datepicker.css" rel="stylesheet" />
+<script src="https://www.iisertvm.ac.in/assets/plugins/datepicker/dist/datepicker.js" ></script>
+
+<!--timepicker-->
+<link type="text/css" href="https://www.iisertvm.ac.in/assets/plugins/timepicker/jquery.timepicker.css" rel="stylesheet" />
+<script src="https://www.iisertvm.ac.in/assets/plugins/timepicker/jquery.timepicker.js" ></script>
+
+<!--jquery autocomplete plugin-->
+<link type="text/css" href="https://www.iisertvm.ac.in/assets/plugins/jquery-autocomplete-master/jquery.auto-complete.css" rel="stylesheet" />
+<script type="text/javascript" src="https://www.iisertvm.ac.in/assets/plugins/jquery-autocomplete-master/jquery.auto-complete.js"></script>
+
+<!--scrollbars-->
+<link type="text/css" href="https://www.iisertvm.ac.in/assets/plugins/OverlayScrollbars/css/OverlayScrollbars.css" rel="stylesheet"/>
+<script type="text/javascript" src="https://www.iisertvm.ac.in/assets/plugins/OverlayScrollbars/js/jquery.overlayScrollbars.js"></script>
+
+<!--fontawesome-->
+<!--<script defer src="https://use.fontawesome.com/releases/v5.8.1/js/all.js" integrity="sha384-g5uSoOSBd7KkhAMlnQILrecXvzst9TdC09/VM+pjDTCM+1il8RHz5fKANTFFb+gQ" crossorigin="anonymous"></script>-->
+<script defer src="https://www.iisertvm.ac.in/assets/plugins/fontawesome7/js/all.js" ></script>
+
+
+<!--cdac-transaction-plugin-->
+<!--<script type="text/javascript" src="https://gistlangserver.in/Content/WSLToolbar/Scripts/Snippets/js/cdac-gist-translation-snippet.min.js"></script>-->
+
+<!--video js and video-js-youtube plugins-->
+<link type="text/css" href="https://www.iisertvm.ac.in/assets/plugins/node/node_modules/video.js/dist/video-js.min.css" rel="stylesheet" />
+<script type="text/javascript" src="https://www.iisertvm.ac.in/assets/plugins/node/node_modules/video.js/dist/video.min.js" ></script>
+<script type="text/javascript" src="https://www.iisertvm.ac.in/assets/plugins/node/node_modules/videojs-youtube/dist/Youtube.min.js" ></script>
+
+
+<!--google translate element-->
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script type="text/javascript">
+
+    function googleTranslateElementInit() {
+
+        new google.translate.TranslateElement(
+            {
+                /* pageLanguage: 'en', */
+                includedLanguages: 'hi,en',
+                autoDisplay: false
+            },
+        'google_translate_element');
+    }
+
+</script>
+
+<!--link master css-->
+<link href="https://www.iisertvm.ac.in/assets/styles/master.css?20261207012612" type="text/css" rel="stylesheet" />
+<link href="https://www.iisertvm.ac.in/assets/styles/master_devices.css?20261207012612" type="text/css" rel="stylesheet" />
+<link href="https://www.iisertvm.ac.in/assets/styles/print.css?202612012612" type="text/css" rel="stylesheet" media="print" />
+
+<!--menu-->
+<script src="https://www.iisertvm.ac.in/assets/scripts/menu.js" ></script>
+<script src="https://www.iisertvm.ac.in/assets/scripts/floating-nav.js" ></script>
+<script src="https://www.iisertvm.ac.in/assets/scripts/hide_until_load.js"></script>
+<script src="https://www.iisertvm.ac.in/assets/scripts/translate.js"></script>
+
+
+<!--auto img alter tags-->
+<script type="text/javascript" src="https://www.iisertvm.ac.in/assets/scripts/add_alt_to_image.js" ></script>
+<script type="text/javascript" src="https://www.iisertvm.ac.in/assets/plugins/tabs/tabs.js" ></script>
+
+<!--accessibility-->
+<script type="text/javascript" >
+
+function save_accessibility_settings( font_size, dark_mode ) {
+
+	Cookies.set('font_size', font_size, {
+		domain: 'www.iisertvm.ac.in',
+		path: '/',
+		expires: Infinity,
+		secure: true
+	} );
+
+	Cookies.set('dark_mode', dark_mode, {
+		domain: 'www.iisertvm.ac.in',
+		path: '/',
+		expires: Infinity,
+		secure: true
+	} );
+}
+
+//------------------------------------------------------------------------------------------------------------
+
+$(document).ready(function(){
+
+    //initialization
+    var initial_font_size = parseFloat(1);
+    var font_size_counter = parseFloat(0.05);
+    var maximum_font_size = parseFloat(1.5);
+    var minimum_font_size = parseFloat(0.5);
+
+	//get current value from cookies
+	var current_font_size = Cookies.get('font_size');
+	var dark_mode_state   = Cookies.get('dark_mode');
+
+	if( current_font_size === undefined ) current_font_size = initial_font_size; else current_font_size = parseFloat(current_font_size);
+	if( dark_mode_state === undefined ) dark_mode_state = 'false';
+
+
+	//------------------------------------------------------------------------------------------------------------
+
+	//apply current state
+	$('body').css( 'font-size', current_font_size+'em' );
+	if( dark_mode_state == 'true' ) $('body').addClass('highcontrast');
+	console.log( "DarkMode: "+dark_mode_state+" Font Size: "+current_font_size );
+
+	//------------------------------------------------------------------------------------------------------------
+
+	//font resize
+
+    $('#makeFontLarger').click(function(){
+
+        if( current_font_size < maximum_font_size ) current_font_size = current_font_size + font_size_counter;
+        $('body').css( 'font-size', current_font_size+'em' );
+
+		save_accessibility_settings( current_font_size, dark_mode_state );
+    });
+
+    $('#makeFontSmaller').click(function(){
+
+        if( current_font_size > minimum_font_size ) current_font_size = current_font_size - font_size_counter;
+        $('body').css( 'font-size', current_font_size+'em' );
+
+		save_accessibility_settings( current_font_size, dark_mode_state );
+
+    });
+
+    $('#makeFontNormal').click(function(){
+
+        current_font_size = initial_font_size;
+        $('body').css( 'font-size', current_font_size+'em' );
+
+		save_accessibility_settings( current_font_size, dark_mode_state );
+
+    });
+
+    //end of font resize
+
+	//------------------------------------------------------------------------------------------------------------
+
+    // dark mode switching
+
+    $('#darkmodSwticher').click(function(){
+
+        if( $('body').hasClass('highcontrast') ) {
+
+            $('body').removeClass('highcontrast');
+            $('#logo').attr( 'src', $('#lightLogoUrl').val() );
+
+			dark_mode_state = "false";
+			save_accessibility_settings( current_font_size, dark_mode_state );
+
+            return true;
+        }
+
+        $('body').addClass('highcontrast');
+        $('#logo').attr( 'src', $('#darkLogoUrl').val() );
+
+		dark_mode_state = "true";
+		save_accessibility_settings( current_font_size, dark_mode_state );
+
+    });
+
+    // end of dark mode switching
+
+	//------------------------------------------------------------------------------------------------------------
+
+	//display dark logo on load if reaquired
+
+	if( $('body').hasClass('highcontrast') ) {
+
+		$('#logo').attr( 'src', $('#darkLogoUrl').val() );
+	}
+	else {
+
+		$('#logo').attr( 'src', $('#lightLogoUrl').val() );
+	}
+
+	//------------------------------------------------------------------------------------------------------------
+
+	//check all a tag
+
+	$('a').each(function(){
+
+		var hreflink = $(this).attr('href');
+
+		if( hreflink == 'javascript:void(0)' || hreflink == 'javascript:void(0);'  )  {
+			//do nothing
+		}
+		else if( hreflink.substring(0, 1) == '#' ) {
+			//do nothing
+		}
+		else if( hreflink.includes('iisertvm.ac.in') ) {
+
+			//do nothing
+		}
+		else if( $(this).hasClass('external_proceed_link') ) {
+
+			//do nothing
+		}
+		else {
+
+			$(this).addClass('external_link');
+			$(this).removeAttr('target');
+
+			//$(this).attr('target', '_blank');
+			//var althreflink = "https://www.iisertvm.ac.in/pages/exnavigate?exurl=" + encodeURIComponent(hreflink);
+			//$(this).attr('href', althreflink);
+		}
+
+	});
+
+	//confirm link
+	$('.external_link').click(function(event){
+
+		var link = $(this).attr('href');
+		var that = $(this);
+
+		var confirmation_message = '<h4>Leaving IISER Thiruvananthapuram website</h4>';
+		confirmation_message = confirmation_message + '<hr />';
+		confirmation_message = confirmation_message + '<p>This link shall take you to a page outside the IISER Thiruvananthapuram website(s). For any query regarding the contents of the linked page, please contact the webmaster of the concerned website.</p>';
+		confirmation_message = confirmation_message + '<p><center>' + link + '</center></p>';
+
+		UIkit.modal.confirm( confirmation_message ).then( function() {
+
+			window.location.href = link;
+
+		}, function() {
+
+			that.attr('href', link);
+			return false;
+
+		});
+
+		event.preventDefault();
+	});
+
+});
+</script>
+
+<!--general script-->
+<script type="text/javascript">
+
+    $(document).ready(function(){
+
+        //datepicker
+		$('.datepicker').datepicker({
+			format: 'dd-mm-yyyy'
+		});
+
+        //timepicker
+        $('.timepicker').timepicker({
+            'timeFormat': 'H:i'
+        });
+
+        //js scrollbar
+        //$("body").overlayScrollbars({});
+        $('.faculty_research_area').overlayScrollbars({
+            scrollbars: {
+                autoHide: "move"
+            }
+        });
+
+        $('.table_container').overlayScrollbars({
+            scrollbars: {
+                autoHide: "move"
+            }
+        });
+
+		$('.verticallyScrollable').overlayScrollbars({
+            scrollbars: {
+                autoHide: "move"
+            }
+        });
+
+
+        //search function
+        $('.main_search_box').keypress(function(e){
+            if(e.which == 13) {
+                var query = $(this).val();
+
+                if(query == '') return false;
+
+                var search_url = "https://www.iisertvm.ac.in/search?query=";
+                search_url = search_url + encodeURIComponent(query);
+                window.location.assign(search_url);
+            }
+        });
+
+
+        $('.initial_banner').hide();
+
+
+		//scrolable
+
+		$('.clickToScroll').click(function(){
+
+			//get data
+			var targetContainer = $(this).attr('data-targetContainer');
+			var targetID = $(this).attr('data-targetID');
+
+			/*  Jquery scroll not required as scroll through overlayScrollBar has been enabled */
+			/*$('#'+targetContainer).animate({
+				//scrollTop: $('#'+targetID).offset().top
+				scrollTop: $('#'+targetContainer).scrollTop() - $('#'+targetContainer).offset().top + $('#'+targetID).offset().top
+			}, 1000);*/
+
+			var overlayScrollBarInstance = $('#'+targetContainer).overlayScrollbars();
+			overlayScrollBarInstance.scroll(  $('#'+targetID) , 1000);
+
+			$('#'+targetID).focus();
+
+			//console.log($('#'+targetID).offset().top);
+
+		});
+
+        //show the app
+        //$('.app').show();
+
+        //decode email
+        $('.encoded_email').each(function(){
+
+            let encoded_email =  $(this).html();
+            let decoded_email = atob( encoded_email );
+
+            //console.log( 'Encoded Email : ' + encoded_email + ' Decoded Email : ' + decoded_email );
+            $(this).html( decoded_email );
+
+        });        
+
+
+        //show the app
+        $('.app').show();
+
+
+    });
+
+</script>
+
+<title>Renewal of existing 400 licenses of seqrite endpoint security business plus (Quickheal Enterprise antivirus) | IISER Thiruvananthapuram,   MoE, Govt. of India</title>
+
+    </head>
+
+    <body>
+        <!--app_container-->
+        <div class="app">
+
+            <!--header-->
+<header>
+
+	
+	<!--mbl_menu_btn_container-->
+<mbl_header>
+	<div class="mbl_menu_btn_container">
+
+		<!--mbl_menu_btn-->
+		<div class="mbl_menu_btn">
+			<a href="#mbl_menu_container" uk-toggle><span class="fas fa-bars"></span> Menu</a>
+		</div>
+		<!--end of mbl_menu_btn-->
+
+	</div>
+	<!--end of mbl_menu_btn_container-->
+
+	<!--mbd_menu_container-->
+	<div class="mbl_menu_container" id="mbl_menu_container" uk-offcanvas="overlay: true">
+
+		<div class="uk-offcanvas-bar">
+
+			<div class="mbl_menu_close_container">
+				<a href="#" class="uk-offcanvas-close"><span class="fas fa-arrow-circle-left"></span></a>
+			</div>
+
+			<!--navigation-->
+			<div class="navigation">
+
+				<!--main_nav-->
+				<ul class="mbl_menu_nav">
+
+					<li class="mbl_parent_menu">
+
+						<a href="javascript:void(0);">About</a>
+
+						<div class="navigation">
+							<div class="mbl_sub_nav_container">
+								<ul class="mbl_sub_nav">
+									<li><a href="https://www.iisertvm.ac.in/pages/institute">Institute</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/campus">Campus</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/leadership-organization">Leadership &amp; Organization</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/directors-message">Director’s message</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/facts-figures">Facts &amp; Figures</a></li>
+								</ul>
+							</div>
+						</div>
+
+					</li>
+					<li  class="mbl_parent_menu" >
+
+						<a href="#">People</a>
+
+						<div class="navigation">
+							<div class="mbl_sub_nav_container">
+								<ul class="mbl_sub_nav">
+									<li><a href="https://www.iisertvm.ac.in/pages/director">Director</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/deputy-director">Deputy Director</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/former_directors">Former Directors</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/deans">Deans</a></li>
+									<li><a href="https://www.iisertvm.ac.in/staffs">Administrative Staff</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/students">Students & Related</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/post_doctoral_fellows">Postdoctoral Fellows</a></li>
+									<li class="header_nav" >Faculty Members</li>
+
+									<li><a href="https://www.iisertvm.ac.in/faculty/biology">School of Biology</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/chemistry">School of Chemistry</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/datascience">School of Data Science</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/earthscience">School of Earth Environmental <br />&amp; Sustainability Sciences</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/maths">School of Mathematics</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/physics">School of Physics</a></li>
+									<li><a href="https://www.iisertvm.ac.in/faculty/humanities">Humanities</a></li>
+
+								</ul>
+							</div>
+						</div>
+
+					</li>
+					<li  class="mbl_parent_menu" >
+
+						<a href="https://academics.iisertvm.ac.in" target="_blank">Academics</a>
+
+						
+					</li>
+					<li class="mbl_parent_menu" >
+						<a href="https://www.iisertvm.ac.in/pages/information-for-students">Students Info</a>
+					</li>
+					<li class="mbl_parent_menu" >
+						<a href="javascript:void(0);">Research</a>
+
+						<div class="navigation">
+							<div class="mbl_sub_nav_container">
+								<ul class="mbl_sub_nav">
+									<li><a href="https://rdc.iisertvm.ac.in/" target="_blank">RDC Office</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/cif">Facilities</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/computing-facilities">Computing Facilities</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/research-highlights">Highlights</a></li>
+									<li><a href="https://www.iisertvm.ac.in/publications">Publications</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/undergraduate-publications">UG Publications</a></li>
+									<li><a href="https://biology.iisertvm.ac.in/" target="_blank">School of Biology</a></li>
+									<li><a href="https://chemistry.iisertvm.ac.in/" target="_blank">School of Chemistry</a></li>
+									<li><a href="https://maths.iisertvm.ac.in/" target="_blank">School of Mathematics</a></li>
+									<li><a href="https://physics.iisertvm.ac.in/" target="_blank">School of Physics</a></li>
+									<li><a href="https://datascience.iisertvm.ac.in/" target="_blank">School of Data Science</a></li>
+									<li><a href="https://eess.iisertvm.ac.in/" target="_blank">School of EESS</a></li>
+									<li class="header_nav" >Centres</li>
+									<li><a href="https://hpc.iisertvm.ac.in/" target="_blank">Centre for HPC</a></li>
+									<li><a href="https://camrie.iisertvm.ac.in/" target="_blank">CAMRIE</a></li>
+								</ul>
+							</div>
+						</div>
+
+					</li>
+					<li class="mbl_parent_menu" >
+
+						<a href="#">Opportunities</a>
+
+						<div class="navigation">
+							<div class="mbl_sub_nav_container">
+								<ul class="mbl_sub_nav">
+									<li><a href="https://www.iisertvm.ac.in/pages/recruitment-reservation-policy">Reservation Policy</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/faculty-positions">Faculty positions</a></li>
+									<li><a href="https://www.iisertvm.ac.in/openings/active_openings?post_category=Project">Other Research positions</a></li>
+									<li><a href="https://www.iisertvm.ac.in/openings/active_openings?post_category=Administration">Other Openings</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/sponsored_fellowships_procedure">Sponsored fellowships</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/outreach_activities">Visit Us (Outreach)</a></li>									
+								</ul>
+							</div>
+						</div>
+
+					</li>
+
+					<li>
+						<a href="#"><span  class="fas fa-search"></span> Search</a>
+						<div class="navigation">
+							<div class="mbl_sub_nav_container">
+								<input type="text" name="main_search" id="main_search" placeholder="search" class="main_search_box"/>
+							</div>
+						</div>
+
+					</li>
+
+
+
+				</ul>
+				<!--end of main_nav-->
+
+			</div>
+			<!--end of navigation-->
+
+			<!--navigation-->
+			<div class="navigation">
+
+				<ul class="mbl_2ndary_nav">
+
+					<li><a href="https://may2019.pmrf.in/" target="_blank">PMRF</a></li>
+
+					<li><a href="https://www.iisertvm.ac.in/news/index">News</a></li>
+
+					<li><a href="https://www.iisertvm.ac.in/events/index">Events</a></li>
+
+					<li><a href="https://www.iisertvm.ac.in/pages/contact">Contacts</a></li>
+
+					<li><a href="http://www.iisertvm.ac.in/sites/yoga/" target="_blank">IDY</a></li>
+
+					<!--<li class="mbl_2ndary_parent_menu" >
+
+						<a href="javascript:void(0);">Links</a>
+
+						<div class="navigation">
+							<div class="mbl_2ndary_sub_nav_container">
+								<ul class="mbl_sub_nav">
+									<li><a href="https://www.iisertvm.ac.in/pages/links-for-students">for Students</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/links-for-staff">for Staff</a></li>
+									<li><a href="https://www.iisertvm.ac.in/pages/alumni">for Alumni</a></li>
+								</ul>
+							</div>
+						</div>
+
+					</li>-->
+
+				</ul>
+
+			</div>
+			<!--end of navigation-->
+
+		</div>
+
+	</div>
+	<!--end of mbd_menu_container-->
+
+	<!--mbl_top_nav-->
+	<div class="mbl_top_nav">
+
+		<!--giv_button-->
+		<div class="giv_button">
+
+			<ul>
+				<li><a href="https://www.iisertvm.ac.in/pages/donate-to-iiser-thiruvananthapuram" uk-icon="chevron-double-right">Give</a></li>
+			</ul>
+
+		</div>
+		<!--end of giv_button-->
+
+		<!--language_switcher-->
+		<div class="language_switcher">
+
+			<ul>
+				<a href="javascript:void(0);" class="language_switcher_link" data-lang="hi" >
+					<span class="fas fa-globe-asia"></span>
+					<span class="notranslate language_switcher_text" >हिंदी</span>
+				</a>
+			</ul>
+
+		</div>
+		<!--end of language_switcher-->
+
+	</div>
+</mbl_header>
+<!--end of mbl_top_nav-->
+
+	<div id="google_translate_element"></div>
+
+	<div class="header">
+
+		<!--header_margin-->
+		<div class="header_margin">
+
+			<!--header_container-->
+			<div class="header_container">
+
+				<!--header_container_left-->
+				<div class="header_container_left">
+
+					<!--logo_container-->
+					<div class="logo_container">
+
+						<a href="https://www.iisertvm.ac.in/">
+							<img src="https://www.iisertvm.ac.in/assets/images/iiser_logo.png" alt="IISER Thiruvananthapuram Logo Light Varient" class="logo" id="logo" />
+						</a>
+
+						<input type="hidden" id="lightLogoUrl" value="https://www.iisertvm.ac.in/assets/images/iiser_logo.png" />
+						<input type="hidden" id="darkLogoUrl" value="https://www.iisertvm.ac.in/assets/images/iiser_logo_darkmode.png" />
+
+					</div>
+					<!--end of logo_container-->
+
+				</div>
+				<!--end of header_container_left-->
+
+				<!--header_container_right-->
+				<div class="header_container_right">
+
+					<!--header_container_right_top-->
+					<div class="header_container_right_top">
+
+						<!--site_name_holder-->
+						<div class="site_name_holder">
+
+							<!--site_name_holder_left-->
+							<div class="site_name_holder_left">
+
+								<h4 class="site_name"><a href="https://www.iisertvm.ac.in/">Indian Institute of Science Education and Research<br />Thiruvananthapuram</a></h4>
+
+							</div>
+							<!--site_name_holder_left-->
+
+							<!--site_name_holder_right-->
+							<div class="site_name_holder_right">
+
+								<!--site_name_holder_right_margin-->
+								<div class="site_name_holder_right_margin">
+
+
+									<!--giv_button-->
+									<div class="giv_button">
+
+										<ul>
+											<!--<li><a href="#">Give</a></li>-->
+											<!--<li><a href="https://www.iisertvm.ac.in/pages/donate-to-iiser-thiruvananthapuram" uk-icon="chevron-double-right">Give</a></li>-->
+											<li><a href="https://www.iisertvm.ac.in/pages/donate-to-iiser-thiruvananthapuram" uk-icon="chevron-double-right">Give</a></li>
+										</ul>
+
+									</div>
+									<!--end of giv_button-->
+
+									<!--language_switcher-->
+									<div class="language_switcher">
+
+										
+										<ul>
+											<li>
+												<a href="javascript:void(0);" class="language_switcher_link" data-lang="hi" >
+													<span class="fas fa-globe-asia"></span>
+													<span class="notranslate language_switcher_text"  >हिंदी</span>
+												</a>
+											</li>
+										</ul>
+
+									</div>
+									<!--end of language_switcher-->
+
+									<!--top_nav_container-->
+									<div class="top_nav_container">
+
+										<!--navigation-->
+										<div class="navigation">
+
+											<!--top_nav-->
+											<ul class="top_nav">
+
+												<!--<li><a href="https://may2019.pmrf.in/" target="_blank">PMRF</a></li>
+												<li><a href="https://www.iisertvm.ac.in/sites/yoga/" target="_blank">IDY</a></li>-->
+												<li class="uk-label uk-label-highlight" ><a href="https://alumni.iisertvm.ac.in/profile/" target="_blank">Alumni</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/national-institutional-ranking-framework">NIRF</a></li>
+												<li><a href="https://iisertvm.irins.org/" target="_blank">IRINS</a></li>
+												<li><a href="https://www.iisertvm.ac.in/news/index">News</a></li>
+												<li><a href="https://www.iisertvm.ac.in/events/index">Events</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/contact">Contacts</a></li>
+												<!--<li class="parent_menu" >
+													<a href="javascript:void(0);">Links</a>
+													<div class="navigation">
+														<div class="top_sub_nav_container sub_nav_container">
+															<ul class="top_sub_nav">
+																<li><a href="https://www.iisertvm.ac.in/pages/links-for-students">for Students</a></li>
+																<li><a href="https://www.iisertvm.ac.in/pages/links-for-staff">for Staff</a></li>
+																<li><a href="https://www.iisertvm.ac.in/pages/alumni">for Alumni</a></li>
+															</ul>
+														</div>
+													</div>
+												</li>-->
+
+											</ul>
+											<!--end of top_nav-->
+
+										</div>
+										<!--end of navigation-->
+
+									</div>
+									<!--end of top_nav-->
+
+								</div>
+								<!--end of site_name_holder_right_margin-->
+
+							</div>
+							<!--site_name_holder_right-->
+
+
+						</div>
+						<!--end of site_name_holder-->
+
+					</div>
+					<!--end of header_container_right_top-->
+
+					<!--header_container_right_bottom-->
+					<div class="header_container_right_bottom">
+
+						<!--main_nav_container-->
+						<div class="main_nav_container">
+
+							<!--navigation-->
+							<div class="navigation">
+
+								<!--main_nav-->
+								<ul class="main_nav">
+
+									<li class="parent_menu" >
+
+										<a href="javascript:void(0);">About</a>
+
+										<div class="navigation">
+											<div class="main_sub_nav_container sub_nav_container">
+												<ul class="main_sub_nav">
+													<li><a href="https://www.iisertvm.ac.in/pages/institute">Institute</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/campus">Campus</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/leadership-organization">Leadership &amp; Organization</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/directors-message">Director’s message</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/facts-figures">Facts &amp; Figures</a></li>
+												</ul>
+											</div>
+										</div>
+
+									</li>
+									<li  class="parent_menu" >
+
+										<a href="javascript:void(0);">People</a>
+
+										<div class="navigation">
+
+											<div class="main_sub_nav_container sub_nav_container">
+
+												<ul class="main_sub_nav">
+
+													<li><a href="https://www.iisertvm.ac.in/pages/director">Director</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/deputy-director">Deputy Director</a></li>
+													<li><a href="https://www.iisertvm.ac.in/faculty/former_directors">Former Directors</a></li>
+													<li><a href="https://www.iisertvm.ac.in/faculty/deans">Deans</a></li>
+
+													<li class="header_nav" >
+
+														<a href="javascript:void(0);">Faculty Members &nbsp;&nbsp;&nbsp;<span class="fas fa-plus"></span></a>
+
+														<div class="navigation">
+
+															<ul class="main_inner_sub_nav">
+																<li><a href="https://www.iisertvm.ac.in/faculty/biology">School of Biology</a></li>
+																<li><a href="https://www.iisertvm.ac.in/faculty/chemistry">School of Chemistry</a></li>
+																<li><a href="https://www.iisertvm.ac.in/faculty/datascience">School of Data Science</a></li>
+																<li><a href="https://www.iisertvm.ac.in/faculty/earthscience">School of Earth Environmental <br />&amp; Sustainability Sciences</a></li>
+																<li><a href="https://www.iisertvm.ac.in/faculty/maths">School of Mathematics</a></li>
+																<li><a href="https://www.iisertvm.ac.in/faculty/physics">School of Physics</a></li>
+																<li><a href="https://www.iisertvm.ac.in/faculty/humanities">Humanities</a></li>
+																<!--<li><a href="https://www.iisertvm.ac.in/faculty/?designation_type=Others">Visiting &amp; Adjunct</a></li>-->
+															</ul>
+
+														</div>
+
+													</li>
+
+													<li><a href="https://www.iisertvm.ac.in/staffs">Administrative Staff</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/students">Students & Related</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/post_doctoral_fellows">Postdoctoral Fellows</a></li>
+												</ul>
+
+											</div>
+										</div>
+
+									</li>
+									<li  class="parent_menu" >
+
+										<a href="https://academics.iisertvm.ac.in" target="_blank">Academics</a>
+
+										
+									</li>
+									<li class="parent_menu" >
+										<a href="https://www.iisertvm.ac.in/pages/information-for-students">Students Info</a>
+									</li>
+									<li class="parent_menu" >
+										<a href="javascript:void(0);">Research</a>
+
+										<div class="navigation">
+											<div class="main_sub_nav_container sub_nav_container">
+												<div class="main_sub_nav_divider">
+													<ul class="main_sub_nav">
+														<!--<li class="header_nav" >
+															<a href="https://www.iisertvm.ac.in/pages/cif">Facilities</a>
+															<div class="navigation show">
+																<ul class="main_inner_sub_nav">
+																	<li><a href="https://apps.iisertvm.ac.in/cifexternal" target="_blank">CIF</a></li>
+																</ul>
+															</div>
+														</li>-->
+														<li><a href="https://rdc.iisertvm.ac.in/" target="_blank">RDC Office</a></li>
+														<li><a href="https://www.iisertvm.ac.in/pages/cif">Facilities</a></li>
+														<li><a href="https://www.iisertvm.ac.in/pages/computing-facilities">Computing Facilities</a></li>
+														<li><a href="https://www.iisertvm.ac.in/pages/research-highlights">Highlights</a></li>
+														<li><a href="https://www.iisertvm.ac.in/publications">Publications</a></li>
+														<li><a href="https://www.iisertvm.ac.in/pages/undergraduate-publications">UG Publications</a></li>
+													</ul>
+												</div>
+												<div class="main_sub_nav_divider">
+													<ul class="main_sub_nav">
+														<li><a href="https://biology.iisertvm.ac.in/" target="_blank">School of Biology</a></li>
+														<li><a href="https://chemistry.iisertvm.ac.in/" target="_blank">School of Chemistry</a></li>
+														<li><a href="https://maths.iisertvm.ac.in/" target="_blank">School of Mathematics</a></li>
+														<li><a href="https://physics.iisertvm.ac.in/" target="_blank">School of Physics</a></li>
+														<li><a href="https://datascience.iisertvm.ac.in/" target="_blank">School of Data Science</a></li>
+														<li><a href="https://eess.iisertvm.ac.in/" target="_blank">School of EESS</a></li>
+														<li class="parent_menu" >
+															<a href="javascript:void(0)">Centres</a>
+															<div class="navigation">
+																<ul class="sub_sub_nav">
+																	<li><a href="https://hpc.iisertvm.ac.in" target="_blank" >Centre for High Performance Computing</a></li>
+																	<li><a href="https://camrie.iisertvm.ac.in" target="_blank">CAMRIE</a></li>
+																</ul>
+															</div>
+														</li>
+													</ul>
+												</div>
+											</div>
+										</div>
+
+									</li>
+									<li class="parent_menu" >
+
+										<a href="javascript:void(0);">Opportunities</a>
+
+										<div class="navigation">
+											<div class="main_sub_nav_container sub_nav_container">
+												<ul class="main_sub_nav">
+													<li><a href="https://www.iisertvm.ac.in/pages/recruitment-reservation-policy">Reservation Policy</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/faculty-positions">Faculty positions</a></li>
+													<li><a href="https://www.iisertvm.ac.in/openings/active_openings?post_category=Project">Other Research positions</a></li>
+													<li><a href="https://www.iisertvm.ac.in/openings/active_openings?post_category=Administration">Other Openings</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/sponsored_fellowships_procedure">Sponsored fellowships</a></li>
+													<li><a href="https://www.iisertvm.ac.in/pages/outreach_activities">Visit Us (Outreach)</a></li>
+													
+												</ul>
+											</div>
+										</div>
+
+									</li>
+
+									<li class="parent_menu search_nav" >
+
+										<a href="#" class="fas fa-search"></a>
+										<div class="navigation">
+											<div class="main_sub_nav_container sub_nav_container">
+												<input type="text" name="main_search" id="main_search" placeholder="search" class="main_search_box"/>
+											</div>
+										</div>
+
+									</li>
+
+								</ul>
+								<!--end of main_nav-->
+
+							</div>
+							<!--end of navigation-->
+
+						</div>
+						<!--end of main_nav_container-->
+
+					</div>
+					<!--end of header_container_right_bottom-->
+
+				</div>
+				<!--end of header_container_right-->
+
+			</div>
+			<!--end of header_container-->
+
+		</div>
+		<!--header_margin-->
+
+	</div>
+
+
+</header>
+<!--end of header-->
+
+            <!--divider-->
+            <div class="divider"></div>
+
+            <!--page_header_bar-->
+            <div class="page_header_bar">
+
+                <!--page_header_margin-->
+                <div class="page_header_margin">
+
+                    <!--page_header_container-->
+                    <div class="page_header_container">
+
+                        <h3 class="page_header">Tenders</h3>
+
+                    </div>
+                    <!--end of page_header_container-->
+
+                </div>
+                <!--end of page_header_margin-->
+
+            </div>
+            <!--end of page_header_bar-->
+
+            <!--divider-->
+            <div class="divider"></div>
+
+            <!--content_bar-->
+            <div class="content_bar" id="maincontent">
+
+                <!--content_bar_margin-->
+                <div class="content_bar_margin">
+
+                    <!--content_bar_container-->
+                    <div class="content_bar_container">
+
+                        <!--page_container-->
+                        <div class="page_container">
+
+                            <!--page_margin-->
+                            <div class="page_margin">
+
+                                <!--cms_content-->
+                                <div class="cms_content">
+
+                                    <h4 class="sub_title">Renewal of existing 400 licenses of seqrite endpoint security business plus (Quickheal Enterprise antivirus)</h4>
+
+                                    <p>We require the following items immediately:</p>
+
+<table class="data_table">
+	<tbody>
+		<tr>
+			<td>Sl.No</td>
+			<td>Description</td>
+			<td>Quantity</td>
+		</tr>
+		<tr>
+			<td>1</td>
+			<td>Renewal of existing 400 licenses of seqrite endpoint security business plus (Quickheal Enterprise Antivirus)</td>
+			<td>400</td>
+		</tr>
+	</tbody>
+</table>
+
+<p><a href="https://www.iisertvm.ac.in/files/get_file/881c6efa917cff1c97a74e03e15f43e8">Tender Notice</a></p>
+                                    <div class="vertical_space"></div>
+
+                                    <div class="divider"></div>
+
+                                    <!--additional_post_info-->
+                                    <div class="additional_post_info">
+
+                                        <!--additional_post_info_cell-->
+                                        <div class="additional_post_info_cell">
+                                            <span class="uk-label uk-label-addtional_info">Tender No</span>IISER/PUR/0961/PYS/IT/17-18                                        </div>
+                                        <!--end of additional_post_info_cell-->
+
+                                        <!--additional_post_info_cell-->
+                                        <div class="additional_post_info_cell">
+                                            <span class="uk-label uk-label-addtional_info">Published Date</span>09-10-2017                                        </div>
+                                        <!--end of additional_post_info_cell-->
+
+                                        <!--additional_post_info_cell-->
+                                        <div class="additional_post_info_cell">
+                                            <span class="uk-label uk-label-addtional_info">Last Date</span>
+											24-10-2017                                        </div>
+                                        <!--end of additional_post_info_cell-->
+
+                                    </div>
+                                    <!--end of additional_post_info-->
+
+                                </div>
+                                <!--end of cms_content-->
+
+                            </div>
+                            <!--end of page_margin-->
+
+                        </div>
+                        <!--end of page_container-->
+
+                        <!--sidebar_container-->
+<div class="sidebar_container">
+
+    <!--sidebar_margin-->
+    <div class="sidebar_margin">
+
+        
+            <!--card-->
+            <div class="card">
+
+                <!--card_header-->
+                <div class="card_header">
+                    <h4>Latest</h4>
+                </div>
+                <!--end of card_header-->
+
+                
+                    
+                        <!--card_row-->
+                        <div class="card_row">
+
+                            <p><span class="uk-label uk-label-event">Event</span><a href="https://www.iisertvm.ac.in/news/read/news-frontier-symposium-in-chemistry-2027">Frontier Symposium in Chemistry 2027</a></p>
+
+                        </div>
+                        <!--end of card_row-->
+
+                    
+                        <!--card_row-->
+                        <div class="card_row">
+
+                            <p><span class="uk-label uk-label-event">Event</span><a href="https://www.iisertvm.ac.in/news/read/news-frontier-symposium-in-physics-2027">Frontier Symposium in Physics 2027</a></p>
+
+                        </div>
+                        <!--end of card_row-->
+
+                    
+                        <!--card_row-->
+                        <div class="card_row">
+
+                            <p><span class="uk-label uk-label-event">Event</span><a href="https://www.iisertvm.ac.in/news/read/news-frontiers-symposium-in-biology-2027">Frontiers Symposium in Biology 2027</a></p>
+
+                        </div>
+                        <!--end of card_row-->
+
+                    
+                        <!--card_row-->
+                        <div class="card_row">
+
+                            <p><span class="uk-label uk-label-announcement">Announcement</span><a href="https://www.iisertvm.ac.in/news/read/news-phd-admission-january-2027-candidates-shortlisted-for-interview">Ph.D. Admission January 2027 - Candidates shortlisted for Interview</a></p>
+
+                        </div>
+                        <!--end of card_row-->
+
+                    
+                        <!--card_row-->
+                        <div class="card_row">
+
+                            <p><span class="uk-label uk-label-event">Event</span><a href="https://www.iisertvm.ac.in/news/read/news-vigilance-awareness-week-2026">Vigilance Awareness Week 2026</a></p>
+
+                        </div>
+                        <!--end of card_row-->
+
+                    
+                
+
+            </div>
+            <!--end of card-->
+
+            <!--divider-->
+            <div class="divider"></div>
+
+        
+    </div>
+    <!--end of sidebar_margin-->
+
+</div>
+<!--end of sidebar_container-->
+
+                    </div>
+                    <!--end of content_bar_container-->
+
+                </div>
+                <!--end of content_bar_margin-->
+
+            </div>
+            <!--end of content_bar-->
+
+            
+            <!--footer_bar-->
+<footer>
+
+	<div class="footer_bar">
+
+		<!--footer_bar_margin-->
+		<div class="footer_bar_margin">
+
+			<!--footer_bar_container-->
+			<div class="footer_bar_container">
+
+				<div class="iiser_grid">
+
+					<div class="row">
+
+						<div class="fourfive column">
+
+							<div class="footer_card">
+
+								<h3>Staff & Students</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="five column">
+
+											<ul>
+												<li><a href="https://www.iisertvm.ac.in/pages/prime-ministers-research-fellows-pmrf-scheme">PMRF</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/health-center">Health Centre</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/counselling-center-iiser-thiruvananthapuram">Counselling Centre</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/iiser_tvm_library">Central Library</a></li>
+												<li><a href="http://mail.iisertvm.ac.in" target="_blank">Email</a></li>
+												<li><a href="http://campusmate.iisertvm.ac.in/"  target="_blank">Campus Mate</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/anti_ragging_initiatives">Anti-ragging</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/hostels">Hostels</a></li>
+												<!--<li><a href="http://mess.iisertvm.ac.in/" target="_blank">Dining</a></li>-->
+											</ul>
+
+										</div>
+
+										<div class="seven column">
+
+											<ul>
+												<!--<li><a href="https://apps.iisertvm.ac.in/cifexternal/" target="_blank">Central Instrumentation Facility</a></li>-->
+												<li><a href="https://www.iisertvm.ac.in/pages/fit-india-program">Fit India Program</a></li>
+												<!--<li><a href="https://iisertvmsports.wixsite.com/sports"  target="_blank">Sports</a></li>-->
+												<li><a href="https://www.iisertvm.ac.in/pages/calendar_fees_payment" >Calendar &amp; Fees</a></li>
+												<li><a href="https://placement.iisertvm.ac.in/" target="_blank" >Placement Cell</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/students_corner" >Student's Corner</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/sc_st_cell" >SC/ST cell</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/obc_cell" >OBC Cell</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/internal_complaints_committee" >Internal Committee</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/guidelines-for-content-submission">Submit Content to Website</a></li>
+											</ul>
+
+										</div>
+
+									</div>
+									<!--end of row-->
+
+								</div>
+								<!--end of grid-->
+
+								<div class="vertical_space"></div>
+
+								<h3>Unnat Bharat Abhiyan</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="twelve column">
+
+											<ul>
+												<li><a href="http://uba.iisertvm.ac.in/" target="_blank">Regional Coordinating Institute</a></li>
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+							</div>
+							<!--end of footer card-->
+
+						</div>
+
+						<div class="twofive column">
+
+							<div class="footer_card">
+
+								<h3>Prospective</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="twelve column">
+
+											<ul>
+												<li><a href="https://www.iisertvm.ac.in/pages/admission">Student Admissions</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/campus">Campus &amp; Student Life</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/careers-at-iiser-tvm">Careers</a></li>
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+								<div class="vertical_space"></div>
+
+								<h3>Alumni Relations</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="twelve column">
+
+											<ul>
+												<li><a href="http://alumni.iisertvm.ac.in/profile/" target="_blank">Alumni Registration</a></li>
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+								
+							</div>
+
+						</div>
+
+						<div class="two column">
+
+							<div class="footer_card">
+
+								<h3>Miscellaneous</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="twelve column">
+
+											<ul>
+												<li><a href="https://www.iisertvm.ac.in/tenders/active_tenders">Tenders</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/rti_act">RTI Act</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/outreach_activities">Outreach</a></li>
+												<li><a href="https://www.iisertvm.ac.in/pages/environmental-monitoring">Environmental Monitoring</a></li>
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+								<div class="vertical_space"></div>
+
+								<h3>Visit Us</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="twelve column">
+
+											<ul>
+												<li><a href="https://www.iisertvm.ac.in/pages/reaching_iiser_permanent_campus">How to Reach</a></li>
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</div>
+
+						</div>
+
+						<div class="three column">
+
+							<div class="footer_card">
+
+								<h3>Contact</h3>
+
+								<div class="iiser_grid">
+
+									<div class="row">
+
+										<div class="twelve column">
+
+											<p>
+												Maruthamala PO, Vithura,<br />
+												Thiruvananthapuram - 695551,<br /> Keralam, India.<br />
+												&copy; 2026 IISER TVM, All Rights Reserved
+											</p>
+											<div class="vertical_space"></div>
+											<p>
+												<!--<span class="fas fa-phone"></span>&nbsp;0471-2778009, 8044, 8028<br />-->
+												<span class="fas fa-envelope"></span>&nbsp;<a href="https://www.iisertvm.ac.in/pages/contact">Got queries? Email us!</a><br />
+												<span class="fas fa-phone"></span>&nbsp;<a href="https://www.iisertvm.ac.in/pages/section-wise-contact-numbers">Prefer to talk? Ring us!</a>
+											</p>
+											<div class="vertical_space"></div>
+											<div class="social_media_container">
+
+												<ul class="social_media">
+													<li><a href="https://www.youtube.com/iisertvm" target="_balnk"><span class="fa-brands fa-youtube-square"></span></a></li>
+													<li><a href="https://www.facebook.com/IISERTVM-501761946824133/" target="_blank"><span class="fa-brands fa-facebook-square"></span></a></li>
+													<li><a href="https://www.instagram.com/iisertvm?igsh=bWt1OGcza2xqZjE5" target="_blank" ><span  class="fa-brands fa-instagram"></span></a></li>
+													<li><a href="https://x.com/tvmiiser" target="_blank"><span  class="fa-brands fa-square-x-twitter"></span></a></li>
+													<li><a href="https://www.linkedin.com/school/indian-institute-of-science-education-and-research/" target="_blank" ><span  class="fa-brands fa-linkedin"></span></a></li>													
+													
+												</ul>
+
+												
+
+											</div>
+
+											
+
+										</div>
+
+									</div>
+
+								</div>
+
+							</div>
+
+						</div>
+
+					</div>
+					<!--end of row-->
+
+				</div>
+				<!--end of grid-->
+
+
+				
+			</div>
+			<!--end of footer_bar_container-->
+
+		</div>
+		<!--end of footer_bar_margin-->
+
+	</div>
+	<!--end of footer_bar-->
+
+</footer>
+<!--end of footer_bar-->
+
+        </div>
+        <!--end of app_container-->
+
+    </body>
+
+</html>

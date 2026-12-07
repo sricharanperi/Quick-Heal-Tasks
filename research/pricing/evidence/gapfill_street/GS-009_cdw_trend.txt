@@ -1,0 +1,24 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.cdw.com/search/?key=trend%20micro%20vision%20one (24 results; no "Vision One credits" SKU priced)
+Format: name | MFG# | price(s) (first = struck-through/was, second = advertised) | validation period
+Trend Micro Apex One and Apex Central Full Feature - iDLP, iVP and iAC - subscription license|OSNN0060|$89.99
+Trend Micro Worry-Free Services Advanced - license - 1 user - with Trend Micro Hosted Email Sec|WBNI0014|$33.01/$31.99
+Trend Micro Worry-Free Services - subscription license (1 year) - 1 user|WFNN0070|$52.85/$49.99
+Trend Micro Worry-Free Services Advanced - license - 1 user - with Hosted Email Sec|WBNI0013|$36.41/$34.99
+Trend Micro TippingPoint TPS 8200TX - security appliance|TPRM0081|$45,539.99
+Trend Micro Worry-Free Services Advanced - license - 1 user|WBNM0011|$62.86/$59.99
+Trend Micro Worry-Free Services Advanced - license - 1 user|WBNM0013|$48.56/$45.99
+Trend Micro Worry-Free Services Advanced - license - 1 user|WBNM0014|$44.02/$41.99
+Trend Micro Worry-Free Services Advanced - license - 1 user|WBNM0012|$52.50/$49.99
+Trend Micro Worry-Free Business Security Standard - license - 1 user|CSNM0080|$34.99
+Trend Micro Worry-Free Services - subscription license (1 year) - 1 user|WFNN0043|$44.99|1 Year
+Trend Micro Worry-Free Business Security Standard - license + 1 Year Maint|CSNN0099|$39.64/$37.99
+Trend Micro Worry-Free Business Security Advanced - license + 1 Year Maint|CMNN0103|$62.29/$58.99
+Trend Micro Worry-Free Business Security Standard - license + 1 Year Maint|CSNN0101|$33.98/$31.99
+Trend Micro Worry-Free Business Security Services - subscription license|WFNA0010|$21.25/$19.99
+Trend Micro Worry-Free Business Security Advanced - license + 1 Year Maint|CMNN0102|$63.00/$59.99
+Trend Micro Worry-Free Services - subscription license (1 year) - 1 user|WFNN0040|$39.64/$37.99|1 Year
+Trend Micro Worry-Free Services - subscription license (1 year) - 1 user|WFNN0042|$30.51/$28.99|1 Year
+Trend Micro Worry-Free Services - subscription license (1 year) - 1 user|WFNN0041|$32.49/$29.99|1 Year
+Trend Micro Worry-Free XDR - subscription license (1 year) - 1 user|WFNN0166|$78.47/$73.99|1 Year
+NOTE: Different MFG# suffixes (0040/0041/0042/0043, 0011-0014) are volume bands (CDW does not show band on list view); higher price = smaller band.

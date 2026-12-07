@@ -1,0 +1,49 @@
+Source: https://www.presidio.com/wp-content/uploads/2024/12/DIR-CPO-5532_Appendix_C_Pricing_Index.pdf (fetched 2026-12-07; text via pdftotext -layout). Vendor rows only:
+                               Software that protects from cyber attacks and
+                               malware by monitoring and analyzing computer
+         CrowdStrike                                                                 15.00%     Per Endpoint
+                               activity. CrowdStrike / Falcom a type of endpoint
+                               detection and response (EDR) Software
+
+
+--
+
+                               SaaS and Software Firewalls that protect private                  Varies Depending
+         Palo Alto
+                               and public cloud deployments with segmentation           12.00%     on Customer
+         Networks
+                               and threat prevention.                                             Requirements
+--
+                               SaaS Vigilance Respond Pro takes the standard
+                               Managed Detection and Response (MDR) service
+         SentinelOne                                                                5.00%      Per Endpoint
+                               two steps further to encompass digital forensics
+                               analysis and incident response (DFIR) solutions
+
+                               SaaS Enterprise Support for Chrome with Deep                    Per Chrome
+         SentinelOne                                                                7.00%
+                               Inspection                                                       Endpoint
+
+                                                                                             Varies Depending
+         SentinelOne           SaaS Complete Cybersecurity Protection Platform      10.00%     on Customer
+                                                                                              Requirements
+
+                                                                                              Per Endpoint
+--
+
+                                                                                               Per Endpoint
+         Trend Micro           SaaS and Software Cybersecurity solutions            5.00%
+                                                                                              Per Workloads
+
+                               SaaS Customer Engagement platform for making                      Per User
+--
+                  ISI          General Professional Services                         10.00%       Per Hour
+
+              Palo Alto        Quickstart Services for Prisma Cloud Code Security
+                                                                                     10.00%       Per Unit
+              Networks         Standard
+
+              Palo Alto
+                               4-Hour Premium support 5 year term, PA-5250           10.00%      Per License
+              Networks
+

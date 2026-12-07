@@ -1,0 +1,10 @@
+Capture: javascript innerText extracts via Claude in Chrome, 2026-12-07
+URL: https://www.vendr.com/marketplace/trend-micro
+--- excerpts (verbatim) ---
+$43,276 Avg Contract Value   (no "Deals handled" / "Avg Savings" / "Based on data from N purchases" line shown on page)
+Median buyer pays $43,277 per year. Median: $43,277  $18,499 Low  $55,420 High
+"buyers with 500-2,000 endpoints purchasing Vision One with endpoint and email protection typically see total annual contract values ranging from $40,000 to $150,000"
+"buyers with 500-1,500 endpoints purchasing Apex One Advanced typically achieve per-endpoint pricing in the $25-$45 range annually, with larger deployments (2,500+ endpoints) often negotiating into the $18-$30 per-endpoint range" (tail truncated in capture)
+"Vision One platform fees (when sold as an add-on to Apex One or other modules) typically add 15-30% to base endpoint or email subscription costs."
+"MDR services ... can add 30-60% to base subscription costs"
+"buyers protecting 100-500 cloud workloads with Workload Security typically see per-workload pricing in the $15-$35 annual range"

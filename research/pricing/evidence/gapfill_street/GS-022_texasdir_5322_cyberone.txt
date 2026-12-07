@@ -1,0 +1,7 @@
+Capture: get_page_text via Claude in Chrome, 2026-12-07
+URL: https://dir.texas.gov/contracts/dir-cpo-5322
+"Contract Number DIR-CPO-5322 Contract Start Date: 03/25/24 Contract Term Date: 03/25/28 Contract Expiration Date: 03/25/30 Vendor Information CyberOne LLC ... Contract Status: Active"
+"CyberOne, LLC provides Software COTS and Related Services through this contract. CDW offers Software and SaaS Solutions for the following brands but not limited to: ... CrowdStrike, ... Palo Alto, Rapid7, ... SentinelOne ..."
+"DIR has exercised the available contract auto renewal option for DIR-CPO-5322 which extends the contract end date through 3/27/2028."
+Appendix C link not extracted (javascript extraction blocked by extension: "[BLOCKED: Cookie/query string data]"); discount % for this contract NOT captured.
+Other DIR attempts: https://dir.texas.gov/contracts?keyword=crowdstrike redirected to generic search page (keyword not applied); did not use the search form (read-only rule).

@@ -1,0 +1,26 @@
+Source: https://public.destinyhosted.com/hidaldocs/2025/CC/20250204_5155/98154_DIR-CPO-4877_Compliance.pdf (Hidalgo County agenda attachment; PDF modified 2025-01-24; fetched 2026-12-07; pdftotext):
+                          Insight Public Sector, Inc.
+                       APPENDIX C – PRICING INDEX
+                                   DIR-CPO-4877
+
+
+
+
+                                                                      Discount
+                                  PRODUCTS
+                                                                       % off
+              Crowdstrike – SaaS                                        11%
+              Lightspeed Systems                                        12%
+              Palo Alto Networks                                        28%
+              Rapid7                                                    10%
+
+
+                                                                      Discount
+                             RELATED SERVICES
+                                                                       % off
+              Crowdstrike – Training                                     5%
+              Crowdstrike – Maintenance/Support                          2%
+              Palo Alto Networks                                         5%
+              Rapid7                                                    10%
+
+

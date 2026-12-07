@@ -1,0 +1,227 @@
+crowdstrike | Microsoft Marketplace
+Skip to main content
+Marketplace
+
+Give feedback
+
+Help & support
+
+Saved items
+
+Private plans
+
+
+Just a moment, logging you in...
+
+All
+Products
+
+Categories
+
+Industries
+
+Partners
+
+Filters
+
+11 Results found
+
+Azure benefit eligible
+
+Purchasing these offers through the marketplace benefits your organization by reducing your existing Azure commitment.
+Learn more about your benefits
+
+Free trial
+
+Private offer
+
+Products
+Products
+
+Categories
+Categories
+
+Industries
+Industries
+
+Pricing Model
+Pricing Model
+
+Ratings
+Ratings
+
+Operating system
+Operating system
+
+Publisher
+Publisher
+
+Compliance
+
+Select a tier of app compliance and security.
+Ask Marketplace to discover solutions
+Enter keywords, business needs, or topics
+Find AI apps and agents
+Explore data and analytics
+Browse AI apps for healthcare
+Get agents for Microsoft 365 Copilot
+Discover apps for Teams
+Get started by
+Entering any use case, offer name, publisher name, or industry in the search bar, or clicking on a suggestion prompt.
+All results
+Sort By:
+Best match
+CrowdStrike Falcon Platform
+CrowdStrike
++1
+Applicable to:
+SaaS
+The agentic security platform. Unified and built to secure the AI revolution.
+1 out of 15
+CrowdStrike Falcon Endpoint Protection
+Microsoft Sentinel, Microsoft Corporation
++1
+Applicable to:
+Azure Applications
+Combine prevention technologies and full visibility with built-in threat intelligence and response
+2 out of 15
+CrowdStrike Falcon Platform
+CrowdStrike
++1
+Applicable to:
+Entra ID Apps
+Manage access and single sign-on for the CrowdStrike Falcon Platform. The CrowdStrike Falcon platform offers real-time protection to prevent attacks on endpoints and workloads on or off the network.
+3 out of 15
+CrowPilot - Crowdstrike Agent for Security Copilot
+Security Risk Advisors Intl, LLC
++1
+Applicable to:
+Azure Applications
+A free agent for Security Copilot that enables interaction with the Crowdstrike Falcon EDR platform
+4 out of 15
+Cyren CrowdStrike IOC Automation
+Data443
++1
+Applicable to:
+Azure Applications
+Cyren IP reputation threat intelligence for Microsoft Sentinel with CrowdStrike IOC automation.
+5 out of 15
+BloodHound Enterprise CrowdStrike RTR Collector
+Specter Ops, Inc.
++1
+Applicable to:
+Azure Applications
+Run CrowdStrike RTR in your Azure subscription and ingest results into BloodHound Enterprise.
+6 out of 15
+Vaikora AI Agent Signals for CrowdStrike
+Data443
++1
+Applicable to:
+Azure Applications
+Push Vaikora AI agent signals as Custom IOCs into CrowdStrike Falcon for endpoint protection.
+7 out of 15
+Crowdstrike-Falcon-MDR
+CAPVIRGE SOLUTIONS LLP
++1
+Applicable to:
+SaaS
+Falcon MDR delivers 24/7 threat detection and response to safeguard your organization.
+8 out of 15
+TacitRed CrowdStrike IOC Automation for Microsoft Sentinel
+Data443
++1
+Applicable to:
+Azure Applications
+Automate syncing of TacitRed compromised credential IOCs to CrowdStrike for Microsoft Sentinel.
+9 out of 15
+crowdstrike-mdr-nextgen-siem
+CAPVIRGE SOLUTIONS LLP
++1
+Applicable to:
+SaaS
+Falcon MDR provides 24/7 threat detection and expert response for advanced cybersecurity protection.
+10 out of 15
+CrowPilot
+Security Risk Advisors Intl, LLC
++1
+Applicable to:
+SaaS
+A free agent for Security Copilot that enables interaction with the Crowdstrike Falcon EDR platform
+11 out of 15
+LOX Agent
+Lockbase Cyber
++1
+Applicable to:
+SaaS
+Cross-EDR investigation coach correlating MDE alerts with CrowdStrike detections.
+12 out of 15
+MDR Renewal
+CAPVIRGE SOLUTIONS LLP
++1
+Applicable to:
+SaaS
+Falcon MDR provides 24/7 threat detection and expert response for advanced cybersecurity protection.
+13 out of 15
+Praetorian Guard Platform
+Praetorian
++1
+Applicable to:
+SaaS
+Continuous offensive security: penetration testing, ASM, AppSec, cloud security, and threat intel
+14 out of 15
+Commvault Security Investigation Agent
+Commvault
++1
+Applicable to:
+SaaS
+Enhance security with Commvault's advanced investigation tools for data protection.
+15 out of 15
+1
+2
+Next
+Why Microsoft Marketplace
+Blogs
+Customer stories
+Office hours
+Get started guide
+Technical documentation
+Private offers
+Microsoft Azure consumption commitment
+Billing and invoicing
+Become a partner
+Get listed
+Get marketing support
+Technical documentation
+Step-by-step guidance to build, publish, and sell
+Become co-sell eligible
+Marketplace Community for Partners
+Channel-led Marketplace sales
+Multiparty private offers for channel partners
+Microsoft AI
+Microsoft Security
+Dynamics 365
+Microsoft 365
+Microsoft Power Platform
+Microsoft Teams
+Microsoft Copilot
+Small Business
+Careers
+About Microsoft
+Company news
+Privacy at Microsoft
+Investors
+Diversity and inclusion
+Accessibility
+Sustainability
+English (United States)
+Your Privacy Choices Opt-Out Icon
+Your Privacy Choices
+Your Privacy Choices Opt-Out Icon
+Your Privacy Choices
+Consumer Health Privacy
+Sitemap
+Contact Us
+Privacy & Cookies
+Terms of Use
+About our ads
+Manage cookies

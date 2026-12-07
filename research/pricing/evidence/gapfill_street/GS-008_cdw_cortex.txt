@@ -1,0 +1,12 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.cdw.com/search/?key=cortex%20xdr  (7 results)
+Cortex XDR ProEP/Cloud - subscription license (1 month) - 1 license|PAN-XDR-ADV-EP-HOT-RTN|Request Pricing
+Cortex XDR Pro - subscription license (1 month) - 1 daily ingested GB|PAN-XDR-GB-HOT-RTN|Request Pricing
+Cortex XDR Pro - license - 1 endpoint|PAN-XDR-ADV-EP|Request Pricing
+Cortex XDR Cloud - license - 1 host|PAN-XDR-ADV-EP-CLOUD|Request Pricing
+Cortex XDR ProEP/Cloud of Alerts & Incidents - subscription license (1 month)|PAN-XDR-INCDT-EP-RTN|Request Pricing
+Cortex XDR Prevent - license - 1 endpoint|PAN-XDR-PRVT|Request Pricing
+Palo Alto Networks Premium Success Plan - technical support - for Cortex XDR|PAN-XDR-PREMUSG-SUCCESS|Request Pricing
+=> No public CDW US price for any PAN-XDR SKU (agrees with PA-072).
+CDW US search "sentinelone singularity": 4 results, none priced (all Request Pricing).
+CDW US search "defender for endpoint": only priced item WatchGuard Core MDR for Microsoft - 3 Year WGMDRM30103 $181.99; no Microsoft MDE SKU priced.

@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<title>Introducing Seqrite Endpoint Protection - Product Documentation</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Product Documentation &raquo; Feed" href="https://docs.seqrite.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Product Documentation &raquo; Comments Feed" href="https://docs.seqrite.com/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Product Documentation &raquo; Introducing Seqrite Endpoint Protection Comments Feed" href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/introducing-seqrite-endpoint-protection/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://docs.seqrite.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdocs.seqrite.com%2Fdocs%2Fseqrite-endpoint-protection-8-5%2Fintroducing-seqrite-endpoint-protection%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://docs.seqrite.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdocs.seqrite.com%2Fdocs%2Fseqrite-endpoint-protection-8-5%2Fintroducing-seqrite-endpoint-protection%2F&#038;format=xml" />
+		<!-- This site uses the Google Analytics by MonsterInsights plugin v11.3.0 - Using Analytics tracking - https://www.monsterinsights.com/ -->
+							<script src="//www.googletagmanager.com/gtag/js?id=G-F7J8KX6JNR"  data-cfasync="false" data-wpfc-render="false" type="text/javascript" async></script>
+			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
+				var mi_version = '11.3.0';
+				var mi_track_user = true;
+				var mi_no_track_reason = '';
+								var MonsterInsightsDefaultLocations = {"page_location":"https:\/\/docs.seqrite.com\/docs\/seqrite-endpoint-protection-8-5\/introducing-seqrite-endpoint-protection\/"};
+								if ( typeof MonsterInsightsPrivacyGuardFilter === 'function' ) {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsPrivacyGuardFilter( MonsterInsightsExcludeQuery ) : MonsterInsightsPrivacyGuardFilter( MonsterInsightsDefaultLocations );
+				} else {
+					var MonsterInsightsLocations = (typeof MonsterInsightsExcludeQuery === 'object') ? MonsterInsightsExcludeQuery : MonsterInsightsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-F7J8KX6JNR',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.MonsterInsightsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (mi_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = monsterinsights_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof MonsterInsightsDualTracker.trackers[hookName] !== 'undefined') {
+								MonsterInsightsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dZGIzZG': true,
+											});
+					if ( MonsterInsightsLocations.page_location ) {
+						__gtagTracker('set', MonsterInsightsLocations);
+					}
+										__gtagTracker('config', 'G-F7J8KX6JNR', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by MonsterInsights -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='generate-fonts-css' href='//fonts.googleapis.com/css?family=Open+Sans:300,300italic,regular,italic,600,600italic,700,700italic,800,800italic' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='docspress-css' href='https://docs.seqrite.com/wp-content/plugins/docspress/assets/css/style.min.css?ver=2.6.0' media='all' />
+<link rel='stylesheet' id='collapscore-css-css' href='https://docs.seqrite.com/wp-content/plugins/jquery-collapse-o-matic/css/core_style.css?ver=1.0' media='all' />
+<link rel='stylesheet' id='collapseomatic-css-css' href='https://docs.seqrite.com/wp-content/plugins/jquery-collapse-o-matic/css/light_style.css?ver=1.6' media='all' />
+<link rel='stylesheet' id='generate-style-grid-css' href='https://docs.seqrite.com/wp-content/themes/generatepress/css/unsemantic-grid.min.css?ver=2.4.2' media='all' />
+<link rel='stylesheet' id='generate-style-css' href='https://docs.seqrite.com/wp-content/themes/generatepress/style.min.css?ver=2.4.2' media='all' />
+<style id="generate-style-inline-css">
+body{background-color:#ffffff;color:#333333;}a, a:visited{color:#5249eb;}a:visited{color:#3c9aff;}a:hover, a:focus, a:active{color:#3c9aff;}body .grid-container{max-width:1200px;}.wp-block-group__inner-container{max-width:1200px;margin-left:auto;margin-right:auto;}body, button, input, select, textarea{font-family:"Open Sans", sans-serif;font-weight:400;font-size:15px;}body{line-height:1.7;}p{margin-bottom:1em;}.entry-content > [class*="wp-block-"]:not(:last-child){margin-bottom:1em;}.main-navigation .main-nav ul ul li a{font-size:14px;}h1{font-family:"Open Sans", sans-serif;font-weight:100;font-size:34px;line-height:1em;}h2{font-family:"Open Sans", sans-serif;font-weight:100;font-size:21px;line-height:1em;}h3{font-family:"Open Sans", sans-serif;font-weight:100;font-size:22px;line-height:1em;}@media (max-width:768px){.main-title{font-size:30px;}h1{font-size:30px;}h2{font-size:25px;}}.top-bar{background-color:#636363;color:#ffffff;}.top-bar a,.top-bar a:visited{color:#ffffff;}.top-bar a:hover{color:#303030;}.site-header{background-color:#ffffff;color:#3a3a3a;}.site-header a,.site-header a:visited{color:#3a3a3a;}.main-title a,.main-title a:hover,.main-title a:visited{color:#222222;}.site-description{color:#757575;}.main-navigation,.main-navigation ul ul{background-color:#dfe3f0;}.main-navigation .main-nav ul li a,.menu-toggle{color:#090286;}.main-navigation .main-nav ul li:hover > a,.main-navigation .main-nav ul li:focus > a, .main-navigation .main-nav ul li.sfHover > a{color:#090286;background-color:#cac9e6;}button.menu-toggle:hover,button.menu-toggle:focus,.main-navigation .mobile-bar-items a,.main-navigation .mobile-bar-items a:hover,.main-navigation .mobile-bar-items a:focus{color:#090286;}.main-navigation .main-nav ul li[class*="current-menu-"] > a{color:#090286;background-color:#ada9ef;}.main-navigation .main-nav ul li[class*="current-menu-"] > a:hover,.main-navigation .main-nav ul li[class*="current-menu-"].sfHover > a{color:#090286;background-color:#ada9ef;}.navigation-search input[type="search"],.navigation-search input[type="search"]:active, .navigation-search input[type="search"]:focus, .main-navigation .main-nav ul li.search-item.active > a{color:#090286;background-color:#cac9e6;}.main-navigation ul ul{background-color:#dfe3f0;}.main-navigation .main-nav ul ul li a{color:#090286;}.main-navigation .main-nav ul ul li:hover > a,.main-navigation .main-nav ul ul li:focus > a,.main-navigation .main-nav ul ul li.sfHover > a{color:#090286;background-color:#cac9e6;}.main-navigation .main-nav ul ul li[class*="current-menu-"] > a{color:#090286;background-color:#dfe3f0;}.main-navigation .main-nav ul ul li[class*="current-menu-"] > a:hover,.main-navigation .main-nav ul ul li[class*="current-menu-"].sfHover > a{color:#090286;background-color:#dfe3f0;}.separate-containers .inside-article, .separate-containers .comments-area, .separate-containers .page-header, .one-container .container, .separate-containers .paging-navigation, .inside-page-header{background-color:#ffffff;}.entry-title a,.entry-title a:visited{color:#333333;}.entry-title a:hover{color:#5249eb;}.entry-meta{color:#595959;}.entry-meta a,.entry-meta a:visited{color:#595959;}.entry-meta a:hover{color:#1e73be;}.sidebar .widget{background-color:#ffffff;}.sidebar .widget .widget-title{color:#000000;}.footer-widgets{background-color:#ffffff;}.footer-widgets .widget-title{color:#000000;}.site-info{color:#ffffff;background-color:#222222;}.site-info a,.site-info a:visited{color:#ffffff;}.site-info a:hover{color:#606060;}.footer-bar .widget_nav_menu .current-menu-item a{color:#606060;}input[type="text"],input[type="email"],input[type="url"],input[type="password"],input[type="search"],input[type="tel"],input[type="number"],textarea,select{color:#666666;background-color:#fafafa;border-color:#cccccc;}input[type="text"]:focus,input[type="email"]:focus,input[type="url"]:focus,input[type="password"]:focus,input[type="search"]:focus,input[type="tel"]:focus,input[type="number"]:focus,textarea:focus,select:focus{color:#666666;background-color:#ffffff;border-color:#bfbfbf;}button,html input[type="button"],input[type="reset"],input[type="submit"],a.button,a.button:visited,a.wp-block-button__link:not(.has-background){color:#ffffff;background-color:#666666;}button:hover,html input[type="button"]:hover,input[type="reset"]:hover,input[type="submit"]:hover,a.button:hover,button:focus,html input[type="button"]:focus,input[type="reset"]:focus,input[type="submit"]:focus,a.button:focus,a.wp-block-button__link:not(.has-background):active,a.wp-block-button__link:not(.has-background):focus,a.wp-block-button__link:not(.has-background):hover{color:#ffffff;background-color:#3f3f3f;}.generate-back-to-top,.generate-back-to-top:visited{background-color:rgba( 0,0,0,0.4 );color:#ffffff;}.generate-back-to-top:hover,.generate-back-to-top:focus{background-color:rgba( 0,0,0,0.6 );color:#ffffff;}.entry-content .alignwide, body:not(.no-sidebar) .entry-content .alignfull{margin-left:-40px;width:calc(100% + 80px);max-width:calc(100% + 80px);}.rtl .menu-item-has-children .dropdown-menu-toggle{padding-left:20px;}.rtl .main-navigation .main-nav ul li.menu-item-has-children > a{padding-right:20px;}@media (max-width:768px){.separate-containers .inside-article, .separate-containers .comments-area, .separate-containers .page-header, .separate-containers .paging-navigation, .one-container .site-content, .inside-page-header, .wp-block-group__inner-container{padding:30px;}.entry-content .alignwide, body:not(.no-sidebar) .entry-content .alignfull{margin-left:-30px;width:calc(100% + 60px);max-width:calc(100% + 60px);}}.one-container .sidebar .widget{padding:0px;}@media (max-width:768px){.main-navigation .menu-toggle,.main-navigation .mobile-bar-items,.sidebar-nav-mobile:not(#sticky-placeholder){display:block;}.main-navigation ul,.gen-sidebar-nav{display:none;}[class*="nav-float-"] .site-header .inside-header > *{float:none;clear:both;}}@font-face {font-family: "GeneratePress";src:  url("https://docs.seqrite.com/wp-content/themes/generatepress/fonts/generatepress.eot");src:  url("https://docs.seqrite.com/wp-content/themes/generatepress/fonts/generatepress.eot#iefix") format("embedded-opentype"),  url("https://docs.seqrite.com/wp-content/themes/generatepress/fonts/generatepress.woff2") format("woff2"),  url("https://docs.seqrite.com/wp-content/themes/generatepress/fonts/generatepress.woff") format("woff"),  url("https://docs.seqrite.com/wp-content/themes/generatepress/fonts/generatepress.ttf") format("truetype"),  url("https://docs.seqrite.com/wp-content/themes/generatepress/fonts/generatepress.svg#GeneratePress") format("svg");font-weight: normal;font-style: normal;}
+/*# sourceURL=generate-style-inline-css */
+</style>
+<link rel='stylesheet' id='generate-mobile-style-css' href='https://docs.seqrite.com/wp-content/themes/generatepress/css/mobile.min.css?ver=2.4.2' media='all' />
+<link rel='stylesheet' id='generate-style-font-css' href='https://docs.seqrite.com/wp-content/themes/generatepress/css/font-docs.css?ver=2.4.2' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='https://docs.seqrite.com/wp-content/themes/generatepress/css/font-awesome.min.css?ver=4.7' media='all' />
+<script async data-wp-strategy="async" id="monsterinsights-frontend-script-js" src="https://docs.seqrite.com/wp-content/plugins/google-analytics-for-wordpress/assets/js/frontend-gtag.min.js?ver=11.3.0"></script>
+<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id='monsterinsights-frontend-script-js-extra'>/* <![CDATA[ */
+var monsterinsights_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[{\"path\":\"\\\/go\\\/\",\"label\":\"affiliate\"},{\"path\":\"\\\/recommend\\\/\",\"label\":\"affiliate\"}]","home_url":"https:\/\/docs.seqrite.com","hash_tracking":"false","v4_id":"G-F7J8KX6JNR"};/* ]]> */
+</script>
+<script id="jquery-core-js" src="https://docs.seqrite.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://docs.seqrite.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="https://api.w.org/" href="https://docs.seqrite.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://docs.seqrite.com/wp-json/wp/v2/docs/36187" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://docs.seqrite.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.4" />
+<link rel='shortlink' href='https://docs.seqrite.com/?p=36187' />
+<meta name="generator" content="Site Kit by Google 1.191.0" />        <style type="text/css" id="pf-main-css">
+            
+				@media screen {
+					.printfriendly {
+						z-index: 1000; position: relative
+					}
+					.printfriendly a, .printfriendly a:link, .printfriendly a:visited, .printfriendly a:hover, .printfriendly a:active {
+						font-weight: 600;
+						cursor: pointer;
+						text-decoration: none;
+						border: none;
+						-webkit-box-shadow: none;
+						-moz-box-shadow: none;
+						box-shadow: none;
+						outline:none;
+						font-size: 14px !important;
+						color: #fa0536 !important;
+					}
+					.printfriendly.pf-alignleft {
+						float: left;
+					}
+					.printfriendly.pf-alignright {
+						float: right;
+					}
+					.printfriendly.pf-aligncenter {
+						justify-content: center;
+						display: flex; align-items: center;
+					}
+				}
+
+				.pf-button-img {
+					border: none;
+					-webkit-box-shadow: none;
+					-moz-box-shadow: none;
+					box-shadow: none;
+					padding: 0;
+					margin: 0;
+					display: inline;
+					vertical-align: middle;
+				}
+
+				img.pf-button-img + .pf-button-text {
+					margin-left: 6px;
+				}
+
+				@media print {
+					.printfriendly {
+						display: none;
+					}
+				}
+				        </style>
+
+            
+        <style type="text/css" id="pf-excerpt-styles">
+          .pf-button.pf-button-excerpt {
+              display: none;
+           }
+        </style>
+
+            <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/introducing-seqrite-endpoint-protection/" />
+<meta name="description" content="Seqrite Endpoint Protection (EPP) is a unified security platform designed to safeguard and centrally manage environments with more than a thousand endpoints. It simplifies security administration by bringing essential protection technologies together under a single, easy‑to‑use management console. EPP uses a si ..." /><meta name="title" content="Introducing Seqrite Endpoint Protection - Product Documentation" /><meta name="robots" content="index,follow" /><link rel="icon" href="https://docs.seqrite.com/wp-content/uploads/2024/03/cropped-favicon-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://docs.seqrite.com/wp-content/uploads/2024/03/cropped-favicon-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://docs.seqrite.com/wp-content/uploads/2024/03/cropped-favicon-180x180.png" />
+<meta name="msapplication-TileImage" content="https://docs.seqrite.com/wp-content/uploads/2024/03/cropped-favicon-270x270.png" />
+<!--WPMS Google Analytics universal tracking js code - https://wordpress.org/plugins/wp-meta-seo/ -->
+<script>
+    (function (i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r;
+        i[r] = i[r] || function () {
+            (i[r].q = i[r].q || []).push(arguments)
+        }, i[r].l = 1 * new Date();
+        a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0];
+        a.async = 1;
+        a.src = g;
+        m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+    ga('create', 'G-7L90MZGK84', 'auto');
+    ga('send', 'pageview');
+</script>
+<!--End WPMS Google Analytics universal tracking js code--><style id="wp-custom-css">
+.docspress-nav-list li a {
+ 		border-bottom: 1px solid #000
+}
+
+
+h1.entry-title{
+	font-size: 27px;
+	color:#000;
+	font-weight: 500;
+  width: none;
+	padding-bottom:0px;
+}
+
+h1 {
+	font-size: 28px;
+	color:#5249eb;
+	font-weight: 500;
+  width: none;
+	padding-bottom:10px;
+	padding-top:5px;
+}
+
+h2 {
+	font-size: 25px;
+	color: #5249eb;
+	font-weight: 500;
+  width: none;
+	padding-top:5px;
+	padding-bottom:0px;
+}
+
+h3 {
+	font-size: 18px;
+	color: #5249eb;
+	font-weight: 500;
+  width: none;
+	padding-bottom:5px;
+	padding-top:5px;
+	margin-bottom:5px;
+}
+
+h4{
+	font-weight: 300;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+	/*font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";*/
+	text-transform: none;
+	font-size: 14px;
+	line-height: 1.7;
+	color:#4E4E4E;
+}
+table {
+	border-collapse: separate;
+	align-content: justify;
+	border-spacing: 0;
+	border-width: 1px 0 0 1px;
+	margin: 0 0 1.5em;
+	width: 100%;
+}
+table,
+th,
+td {
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	align-content: justify;
+}
+
+details > summary {
+  cursor: pointer;
+  color: #3c9aff;
+  font-size: larger;
+	'font-weight:bold;
+	font-weight: 500;
+  font-family: Calibri, serif;
+}
+
+details > summary.childSummary{
+  margin-left:30px;
+	width: 770px;
+	font-weight: normal; !important;
+}
+
+.childSummaryDiv{
+	margin-left:50px;
+}
+
+details > summary.Permission {
+  cursor: pointer;
+  color: #3c9aff;
+  font-weight: 500;
+  font-family: Calibri, serif;
+}
+
+blockquote{
+	background-color:#f7f7f7;
+	font-style: normal;
+	font-size:14px;
+}
+#version-dark blockquote{
+	background-color:#333333;
+	font-style: normal;
+	font-size:14px;
+}
+
+code {
+  background-color: #f4f4f4;
+  padding: 2px 4px;
+	border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+}
+
+#version-dark code{
+	background-color:#333333;
+	font-style: normal;
+	font-size:14px;
+}
+
+.shifted-content
+{
+	margin-left:20px;
+}
+</style>
+    
+    <script>
+		jQuery('.site-logo a').html('');
+		jQuery(document).ready(function(){
+			
+			// 1Read cookie (may return null)
+			let curThm = getCookie("setTheme");
+
+			// 2Set default theme if no cookie
+			if(!curThm){
+				curThm = "light";                 // default theme
+				setCookie("setTheme", "light");
+			}
+			
+			
+			//var curThm = "";
+			var imgPath = "https://docs.seqrite.com/wp-content/themes/generatepress";
+			
+			if(curThm === "dark"){
+				jQuery(".site-logo img").attr("src", imgPath + "/images/seqrite-logo-w.png");
+				jQuery(".button-cover .checkbox").prop("checked", true);
+				jQuery("body").attr("id", "version-dark");
+			} else {
+				jQuery(".site-logo img").attr("src", imgPath + "/images/seqrite-logo-d.png");
+				jQuery(".button-cover .checkbox").prop("checked", false);
+				jQuery("body").attr("id", "version-light");
+			}
+			
+			jQuery(".button-cover .checkbox").on("click", function(){
+				if(jQuery(this).is(":checked")){
+					setCookie("setTheme", "dark");
+					jQuery("body").attr("id", "version-dark");
+					jQuery(".site-logo img").attr("src", imgPath + "/images/seqrite-logo-w.png");
+				} else {
+					setCookie("setTheme", "light");
+					jQuery("body").attr("id", "version-light");
+					jQuery(".site-logo img").attr("src", imgPath + "/images/seqrite-logo-d.png");
+				}
+			});
+			
+			/*
+			if(curThm == 'dark'){
+				jQuery('.site-logo img').attr('src', imgPath+'/images/seqrite-logo-w.png');
+			} else if(curThm == 'light'){
+				jQuery('.site-logo img').attr('src',imgPath+'/images/seqrite-logo-d.png');
+			} else {
+				jQuery('.site-logo img').attr('src',imgPath+'/images/seqrite-logo-d.png');
+			}
+			jQuery(".button-cover .checkbox").click(function(){
+				if(jQuery(this).is(':checked')) {
+					setCookie('setTheme', "dark");					
+					//$('body').addClass('version-dark');
+					//$('body').removeClass('version-light');
+				} else {
+					setCookie('setTheme', "light");
+					//$('body').addClass('version-light');
+					//$('body').removeClass('version-dark');
+				}
+				
+				//return false
+				location.reload();
+			});
+			*/
+		});
+		
+		function setCookie(key, value) {
+			var expires = new Date();
+			expires.setTime(expires.getTime() + (30*24*60*60*1000)); // 30 days
+			document.cookie = key + '=' + value + '; expires=' + expires.toUTCString() + '; path=/';
+		}
+
+		function getCookie(key) {
+			var keyValue = document.cookie.match('(^|;)\\s*' + key + '\\s*=\\s*([^;]+)');
+			return keyValue ? keyValue[2] : null;
+		}
+		
+	</script>
+    
+	<!-- Cookeis Consent -->
+		
+	<!-- Cookie Consent Launcher  -->
+	<link rel="stylesheet" href="https://qhhawkkscan.qhtpl.com/cmapi/dynamic/v1/config/css/6ae045b7d267729cc50610f8"/>
+	<script type="application/javascript" src="https://qhhawkkscan.qhtpl.com/cmapi/dynamic/v1/config/js/6ae045b7d267729cc50610f8"></script>
+
+	<!-- Cookie Preference Centre Launcher -->
+	<button type="button" class="pc-preference-btn" style="display:none;" onclick="PrivacyConsent.openPreferenceCentre()"> <i class="fa fa-cog"></i></button>
+	
+	<style>
+	.pc-preference-btn {font-size: 24px;color: #FFFFFF;background-color: #000000;width: 44px;height: 44px;border-radius: 5px;border: none;position: fixed;bottom: 20px;left: 20px;outline: none;z-index:9999; line-height: 18px; padding: 0;}
+	.pc-preference-btn:hover {background-color: #333333;}
+	</style>
+	
+</head>
+
+<body id="version-" class="wp-singular docs-template-default single single-docs postid-36187 wp-custom-logo wp-embed-responsive wp-theme-generatepress theme-generatepress no-sidebar nav-below-header contained-header one-container active-footer-widgets-0 nav-aligned-left header-aligned-left dropdown-hover" itemtype="https://schema.org/Blog" itemscope>
+	<a class="screen-reader-text skip-link" href="#content" title="Skip to content">Skip to content</a>		<header id="masthead" class="site-header grid-container grid-parent" itemtype="https://schema.org/WPHeader" itemscope>
+			<div class="inside-header grid-container grid-parent">
+							<div class="header-widget">
+				<aside id="gtranslate-2" class="widget inner-padding widget_gtranslate"><div class="gtranslate_wrapper" id="gt-wrapper-83327989"></div></aside>			</div>
+		<div class="site-logo">
+				<a href="https://docs.seqrite.com/" title="Product Documentation" rel="home">
+					<img  class="header-image" alt="Product Documentation" src="https://docs.seqrite.com/wp-content/uploads/2024/03/logo.png" title="Product Documentation" />
+				</a>
+			</div><div class="site-branding">
+					<p class="main-title" itemprop="headline">
+				<a href="https://docs.seqrite.com/" rel="home">
+					Product Documentation
+				</a>
+			</p>
+					
+				</div>			</div><!-- .inside-header -->
+		</header><!-- #masthead -->
+				<nav id="site-navigation" class="main-navigation" itemtype="https://schema.org/SiteNavigationElement" itemscope rel="aaaaaaaa">
+			<div class="inside-navigation grid-container grid-parent">
+								<button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">
+					<span class="mobile-menu">Menu</span>				</button>
+				<div id="primary-menu" class="main-nav"><ul id="menu-main-menu" class=" menu sf-menu"><li id="menu-item-43693" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43693"><a href="https://docs.seqrite.com/docs/">Home</a></li>
+<li id="menu-item-43694" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-43694"><a href="#">Product &#038; Services<span role="presentation" class="dropdown-menu-toggle"></span></a>
+<ul class="sub-menu">
+	<li id="menu-item-43695" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-43695"><a href="#">Cloud<span role="presentation" class="dropdown-menu-toggle"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-43696" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43696"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-epp-cloud/">Seqrite Endpoint Protection (EPP)</a></li>
+		<li id="menu-item-43697" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43697"><a href="https://docs.seqrite.com/docs/seqrite-edr-cloud/">Seqrite EDR Cloud</a></li>
+		<li id="menu-item-43698" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43698"><a href="https://docs.seqrite.com/docs/seqrite-enterprise-mobility-mgmt/">Seqrite Enterprise Mobility Management</a></li>
+		<li id="menu-item-43699" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43699"><a href="https://docs.seqrite.com/docs/seqrite-ztna/">Seqrite ZTNA</a></li>
+		<li id="menu-item-43700" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43700"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-3/">Seqrite Endpoint Protection 8.3</a></li>
+		<li id="menu-item-43701" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43701"><a href="https://docs.seqrite.com/docs/seqrite-xdr/">Seqrite XDR</a></li>
+		<li id="menu-item-43702" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43702"><a href="https://docs.seqrite.com/docs/seqrite-mssp-new/">Seqrite MSSP</a></li>
+		<li id="menu-item-43703" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43703"><a href="https://docs.seqrite.com/docs/seqrite-centralized-security-management/">Seqrite Centralized Security Management</a></li>
+	</ul>
+</li>
+	<li id="menu-item-43704" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-43704"><a href="#">On Prem<span role="presentation" class="dropdown-menu-toggle"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-43719" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43719"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-detection-and-response-2/">Seqrite EDR Prime</a></li>
+		<li id="menu-item-43718" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43718"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-9-0/">Seqrite Endpoint Protection 9.0</a></li>
+		<li id="menu-item-43717" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43717"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-6/">Seqrite Endpoint Protection 8.6</a></li>
+		<li id="menu-item-43716" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43716"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/">Seqrite Endpoint Protection 8.5</a></li>
+		<li id="menu-item-43705" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43705"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-4/">Seqrite Endpoint Protection 8.4</a></li>
+		<li id="menu-item-43706" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43706"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-3/">Seqrite Endpoint Protection 8.3</a></li>
+		<li id="menu-item-43707" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43707"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-security-8-2/">Seqrite Endpoint Security 8.2</a></li>
+		<li id="menu-item-43708" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43708"><a href="https://docs.seqrite.com/docs/seqrite-eps/">Seqrite Endpoint Security 7.6</a></li>
+		<li id="menu-item-43709" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43709"><a href="https://docs.seqrite.com/docs/seqrite-edr/">Seqrite EDR</a></li>
+	</ul>
+</li>
+	<li id="menu-item-43710" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-43710"><a href="#">Platform<span role="presentation" class="dropdown-menu-toggle"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-43711" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43711"><a href="https://docs.seqrite.com/docs/seqrite-malware-analysis-platform/">Seqrite Malware Analysis Platform</a></li>
+	</ul>
+</li>
+	<li id="menu-item-43713" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-43713"><a href="#">Services<span role="presentation" class="dropdown-menu-toggle"></span></a>
+	<ul class="sub-menu">
+		<li id="menu-item-43714" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43714"><a href="https://docs.seqrite.com/docs/seqrite-threat-intel/">Seqrite Threat Intel</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+</ul></div>			</div><!-- .inside-navigation -->
+		</nav><!-- #site-navigation -->
+		
+	<div id="page" class="hfeed site grid-container container grid-parent">
+				<div id="content" class="site-content">
+        	<div id="themeSwitch">
+            	<i class="icon-sun"></i>
+                <div class="button-cover">
+                    <div class="button" id="button-13">
+                      <input type="checkbox" class="checkbox"  >
+                      <div class="knobs">
+                        <span></span>
+                      </div>
+                      <div class="layer"></div>
+                    </div>
+                  </div>
+                  <i class="icon-moon"></i>
+            </div>
+			<div id="primary" class="content-area docspress-wrap">
+    <main id="main" class="site-main" role="main">
+
+    <article id="post-36187" class="docspress-single docspress-single-ajax post-36187 docs type-docs status-publish hentry">
+
+        
+<div class="docspress-single-sidebar">
+    <div class="docspress-single-sidebar-wrap">
+                    <form role="search" method="get" class="docspress-search-form" action="https://docs.seqrite.com/">
+                <input type="search" class="docspress-search-field" placeholder="Type to search" value="" name="s" autocomplete="off">
+                <input type="hidden" name="post_type" value="docs">
+                                    <input type="hidden" name="child_of" value="36186">
+                            </form>
+            <div class="docspress-search-form-result"></div>
+        
+                    <ul class="docspress-nav-list docspress-nav-list-show-childs">
+                <li class="page_item page-item-36187 current_page_item"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/introducing-seqrite-endpoint-protection/" aria-current="page">Introducing Seqrite Endpoint Protection</a></li>
+<li class="page_item page-item-36188"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/best-cyber-security-practices/">Best Cyber Security Practices</a></li>
+<li class="page_item page-item-36190 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/system-requirements/">System Requirements <sup>[3]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36191"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/system-requirements/server-requirements/">Server Requirements</a></li>
+	<li class="page_item page-item-36192"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/system-requirements/client-requirements/">Client Requirements</a></li>
+	<li class="page_item page-item-36193"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/system-requirements/network-requirements/">Network Requirements</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36189 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/downloading-and-installing-epp-server-on-windows-operating-system/">Download, Installation, and Activation <sup>[5]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36384"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/downloading-and-installing-epp-server-on-windows-operating-system/installing-epp-8-5/">Installation</a></li>
+	<li class="page_item page-item-36392"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/downloading-and-installing-epp-server-on-windows-operating-system/activating-epp-8-5/">Online Activation</a></li>
+	<li class="page_item page-item-36406"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/downloading-and-installing-epp-server-on-windows-operating-system/offline-activation-tool-for-epp-8-5/">Offline Activation</a></li>
+	<li class="page_item page-item-36804"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/downloading-and-installing-epp-server-on-windows-operating-system/custom-server-certificate/">Custom Server Certificate</a></li>
+	<li class="page_item page-item-38928"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/downloading-and-installing-epp-server-on-windows-operating-system/setting-up-help-documentation-for-epp-server/">Setting up &#8220;Help-Documentation&#8221; for EPP Server</a></li>
+</ul>
+</li>
+<li class="page_item page-item-38918"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/backup-and-restore/">EPP Server Data Backup and Restore</a></li>
+<li class="page_item page-item-36195"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/signing-in-your-seqrite-account/">Signing in your Seqrite account</a></li>
+<li class="page_item page-item-36197"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/dashboard/">Dashboard</a></li>
+<li class="page_item page-item-36198 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/user/">User <sup>[4]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36199"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/user/adding-a-user/">Adding a User</a></li>
+	<li class="page_item page-item-36200"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/user/deleting-a-user/">Deleting a User</a></li>
+	<li class="page_item page-item-36201"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/user/editing-a-user/">Editing a User</a></li>
+	<li class="page_item page-item-36202"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/user/importing-a-user/">Importing a user</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36203 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/">Groups <sup>[8]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36204"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/adding-a-group/">Adding a Group</a></li>
+	<li class="page_item page-item-36205"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/assigning-group-admin-to-the-group/">Assigning Group Admin to the Group</a></li>
+	<li class="page_item page-item-36206"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/setting-policy-to-a-group/">Setting Policy to a Group</a></li>
+	<li class="page_item page-item-36207"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/deleting-a-group/">Deleting a Group</a></li>
+	<li class="page_item page-item-36208"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/moving-group/">Moving Group</a></li>
+	<li class="page_item page-item-36209"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/renaming-a-group/">Renaming a Group</a></li>
+	<li class="page_item page-item-36210"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/changing-group-admin/">Changing Group Admin</a></li>
+	<li class="page_item page-item-38944"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/groups/exporting-group-details/">Exporting Group Details</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36211"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/site-server/">Site Server</a></li>
+<li class="page_item page-item-36212 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/">Status <sup>[27]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36213"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/patch-install/">Patch Install</a></li>
+	<li class="page_item page-item-36214"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/update-agent/">Update Agent</a></li>
+	<li class="page_item page-item-36215"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/action-log/">Action Log</a></li>
+	<li class="page_item page-item-36216"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/endpoint-status/">Endpoint Status</a></li>
+	<li class="page_item page-item-36217 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/">Client Action <sup>[21]</sup></a>
+	<ul class='children'>
+		<li class="page_item page-item-36218"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/scan/">Scan</a></li>
+		<li class="page_item page-item-36219"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/update/">Update</a></li>
+		<li class="page_item page-item-36220"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/roaming-service/">Roaming Service</a></li>
+		<li class="page_item page-item-36221"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/patch-scan/">Patch Scan</a></li>
+		<li class="page_item page-item-36222"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/tuneup/">Tuneup</a></li>
+		<li class="page_item page-item-36223"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/temporary-device-access/">Temporary Device Access</a></li>
+		<li class="page_item page-item-36224"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/enumerate-network/">Enumerate Network</a></li>
+		<li class="page_item page-item-36225"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/remote-uninstall/">Remote Uninstall</a></li>
+		<li class="page_item page-item-36226"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/dlp/">DLP</a></li>
+		<li class="page_item page-item-36227"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/update-agent-role/">Update Agent Role</a></li>
+		<li class="page_item page-item-36228"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/delete-backup-data/">Delete Backup Data</a></li>
+		<li class="page_item page-item-36229"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/assign-custom-policy/">Assign Custom Policy</a></li>
+		<li class="page_item page-item-36230"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/upgrade-clients/">Upgrade Clients</a></li>
+		<li class="page_item page-item-36231"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/application-control/">Application Control</a></li>
+		<li class="page_item page-item-36232"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/vulnerability-scan/">Vulnerability Scan</a></li>
+		<li class="page_item page-item-36233"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/move-to-group/">Move to Group</a></li>
+		<li class="page_item page-item-36234"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/eth-scan/">Enterprise File Search Scan</a></li>
+		<li class="page_item page-item-36235"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/remove-selected-endpoints/">Remove selected endpoints</a></li>
+		<li class="page_item page-item-36236"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/debug-log/">Debug Log</a></li>
+		<li class="page_item page-item-36237"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/collect-logs/">Collect Logs</a></li>
+		<li class="page_item page-item-36238"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/client-action/reapply-policy/">Reapply Policy</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-36239"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/status/group-client-action/">Group Client Action</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36240 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/">Deployment <sup>[12]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36242"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/online-installer/">Online Installer</a></li>
+	<li class="page_item page-item-36243"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/standalone-installer/">Standalone Installer</a></li>
+	<li class="page_item page-item-36244"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/email-install-link/">Email Install Link</a></li>
+	<li class="page_item page-item-36245"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/remote-installer/">Remote Installer</a></li>
+	<li class="page_item page-item-36246"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/active-directory-deployment/">Active Directory-Deployment</a></li>
+	<li class="page_item page-item-36590"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/creating-msi-packager/">Creating MSI Packager</a></li>
+	<li class="page_item page-item-36251"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/disk-imaging/">Create Disk Image</a></li>
+	<li class="page_item page-item-36247 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/installing-seqrite-client/">Installing Seqrite Client <sup>[3]</sup></a>
+	<ul class='children'>
+		<li class="page_item page-item-36248"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/installing-seqrite-client/installing-seqrite-client-on-windows/">Installing Seqrite Client on Windows</a></li>
+		<li class="page_item page-item-36249"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/installing-seqrite-client/installing-seqrite-client-on-mac/">Installing Seqrite Client on Mac</a></li>
+		<li class="page_item page-item-36250"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/installing-seqrite-client/installing-seqrite-client-on-linux/">Installing Seqrite Client on Linux</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-36252"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/deployment/eps-7-x-migration-process/">EPS 7.x Migration Process</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36265 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/">Policies <sup>[27]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36266 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/">Managing Policy <sup>[7]</sup></a>
+	<ul class='children'>
+		<li class="page_item page-item-36267"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/creating-a-new-policy/">Creating a new policy</a></li>
+		<li class="page_item page-item-36268"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/deleting-a-policy/">Deleting a policy</a></li>
+		<li class="page_item page-item-36269"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/duplicating-a-policy/">Duplicating a policy</a></li>
+		<li class="page_item page-item-36270"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/updating-a-policy/">Updating a policy</a></li>
+		<li class="page_item page-item-36271"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/importing-a-policy/">Importing a Policy</a></li>
+		<li class="page_item page-item-36272"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/exporting-a-policy/">Exporting a Policy</a></li>
+		<li class="page_item page-item-36273"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/managing-policy/searching-a-policy/">Searching a Policy</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-36274"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/schedule-settings/">Schedule Settings</a></li>
+	<li class="page_item page-item-36275 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/">Feature Policies <sup>[17]</sup></a>
+	<ul class='children'>
+		<li class="page_item page-item-36276"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/scan-policy/">Scan-Policy</a></li>
+		<li class="page_item page-item-36277"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/email/">Email</a></li>
+		<li class="page_item page-item-36278"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/ids-ips/">Virtual Patch &#038; Intrusion Shield</a></li>
+		<li class="page_item page-item-36279"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/firewall/">Firewall</a></li>
+		<li class="page_item page-item-36280"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/web-security/">Web Security</a></li>
+		<li class="page_item page-item-36281"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/application-control-policy/">Application Control-Policy</a></li>
+		<li class="page_item page-item-36282"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/advanced-device-control/">Advanced Device Control</a></li>
+		<li class="page_item page-item-36283"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/data-loss-prevention-policy/">Data Loss Prevention</a></li>
+		<li class="page_item page-item-36284"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/update-policy/">Update</a></li>
+		<li class="page_item page-item-36285"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/internet/">Internet</a></li>
+		<li class="page_item page-item-36286"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/miscellaneous/">Miscellaneous</a></li>
+		<li class="page_item page-item-36287"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/patch-server/">Patch Server</a></li>
+		<li class="page_item page-item-36288"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/efs-scan/">EFS Scan</a></li>
+		<li class="page_item page-item-36289"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/file-activity-monitor-policy/">File Activity Monitor-Policy</a></li>
+		<li class="page_item page-item-36290"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/edr-policy/">EDR-Policy</a></li>
+		<li class="page_item page-item-36291"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/faq-networking/">FAQ Networking</a></li>
+		<li class="page_item page-item-36292"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/policies/feature-policies/encryption/">Encryption</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="page_item page-item-36294 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/advanced-protection/">Advanced Protection <sup>[3]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36295"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/advanced-protection/live-query/">Live Query</a></li>
+	<li class="page_item page-item-36296"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/advanced-protection/enterprise-file-search/">Enterprise File Search</a></li>
+	<li class="page_item page-item-36297"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/advanced-protection/edr-advanced-protection/">EDR</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36298 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/">Configurations <sup>[15]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36299"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/active-directory/">Active Directory</a></li>
+	<li class="page_item page-item-36300"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/client-installation/">Client Installation</a></li>
+	<li class="page_item page-item-36301"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/device-control/">Device Control</a></li>
+	<li class="page_item page-item-36302"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/data-loss-prevention/">DLP-Configurations</a></li>
+	<li class="page_item page-item-36303 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/application-control-configurations/">Application Control-Configurations <sup>[1]</sup></a>
+	<ul class='children'>
+		<li class="page_item page-item-36304"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/application-control-configurations/allowlist-creation-tool/">Allowlist Creation Tool</a></li>
+	</ul>
+</li>
+	<li class="page_item page-item-36305"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/asset-management/">Asset Management</a></li>
+	<li class="page_item page-item-36306"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/smtp-settings/">SMTP Settings</a></li>
+	<li class="page_item page-item-36307"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/internet-settings/">Internet Settings</a></li>
+	<li class="page_item page-item-36308"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/roaming-service-configurations/">Roaming Service-Configurations</a></li>
+	<li class="page_item page-item-36309"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/enterprise-file-search-efs/">Enterprise File Search (EFS)</a></li>
+	<li class="page_item page-item-36310"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/patch-management/">Patch Management</a></li>
+	<li class="page_item page-item-36311"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/file-activity-monitor/">File Activity Monitor</a></li>
+	<li class="page_item page-item-36312"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/endpoint-detection-response/">EDR</a></li>
+	<li class="page_item page-item-36314"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/configurations/web-access-controller-settings/">Web Access Controller Settings</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36316"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/file-sandbox/">File Sandbox</a></li>
+<li class="page_item page-item-36317 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/">Reports <sup>[6]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36318"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/viewing-chart-report/">Viewing chart report</a></li>
+	<li class="page_item page-item-36319"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/viewing-tabular-report/">Viewing tabular report</a></li>
+	<li class="page_item page-item-36320"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/managing-query/">Managing Query</a></li>
+	<li class="page_item page-item-36321"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/custom-category/">Custom Category</a></li>
+	<li class="page_item page-item-36322"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/archived-monthly-reports/">Archived Monthly Reports</a></li>
+	<li class="page_item page-item-36323"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/reports/patch-management-report/">Patch Management Report</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36324"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/centralized-quarantine-management-cqm/">Centralized Quarantine Management (CQM)</a></li>
+<li class="page_item page-item-36325 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/">Admin <sup>[13]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36326"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/license/">License</a></li>
+	<li class="page_item page-item-36327"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/activity-logs/">Activity Logs</a></li>
+	<li class="page_item page-item-36328"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/endpoint-action-logs/">Endpoint Action Logs</a></li>
+	<li class="page_item page-item-36329"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/user-roles/">User Roles</a></li>
+	<li class="page_item page-item-36330"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/add-user-role/">Add User Role</a></li>
+	<li class="page_item page-item-36331"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/edit-user-role/">Edit User Role</a></li>
+	<li class="page_item page-item-36332"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/notification/">Notification</a></li>
+	<li class="page_item page-item-36333"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/general-settings/">General Settings</a></li>
+	<li class="page_item page-item-36334"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/scheduled-report-settings/">Scheduled Report Settings</a></li>
+	<li class="page_item page-item-36335"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/upgrade-control-settings/">Upgrade Control Settings</a></li>
+	<li class="page_item page-item-36566 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/integration/">Integration <sup>[2]</sup></a>
+	<ul class='children'>
+		<li class="page_item page-item-36568"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/integration/siem-integration/">SIEM Integration</a></li>
+		<li class="page_item page-item-36570"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/admin/integration/xdr-connector/">XDR Connector</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="page_item page-item-36337 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/support/">Support <sup>[1]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36338"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/support/copyright-information/">Copyright Information</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36339 page_item_has_children"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/">Header Icons <sup>[6]</sup></a>
+<ul class='children'>
+	<li class="page_item page-item-36340"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/alerts/">Alerts</a></li>
+	<li class="page_item page-item-36341"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/notifications/">Notifications</a></li>
+	<li class="page_item page-item-36342"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/editing-the-user-profile/">Editing the User Profile</a></li>
+	<li class="page_item page-item-36343"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/change-password/">Change Password</a></li>
+	<li class="page_item page-item-36344"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/log-off/">Log off</a></li>
+	<li class="page_item page-item-36345"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/header-icons/news/">News</a></li>
+</ul>
+</li>
+<li class="page_item page-item-36530"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/epp-8-5-linux-update-manager/">Linux Update Manager</a></li>
+<li class="page_item page-item-36536"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/epp-8-5-windows-update-manager/">Windows Update Manager</a></li>
+<li class="page_item page-item-36347"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/uninstallation-of-seqrite-endpoint-protection/">Uninstallation of Seqrite Endpoint Protection</a></li>
+<li class="page_item page-item-36348"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/download-pdf-guides/">Download PDF Guides</a></li>
+<li class="page_item page-item-36349"><a href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/release-notes/">Release Notes</a></li>
+            </ul>
+            </div>
+</div>
+
+        <div class="docspress-single-content">
+            <div class='page-hd'>
+<div class='breadcrumbs'>
+<h2 class="breadProd">Seqrite Endpoint Protection 8.5</h2>
+<ul class="docspress-single-breadcrumbs" itemscope itemtype="http://schema.org/BreadcrumbList">
+                    <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a itemprop="item" href="https://docs.seqrite.com/"><span itemprop="name">Home</span></a>
+            <meta itemprop="position" content="1" />
+        </li>
+                        <li class="delimiter"> / </li>
+                <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a itemprop="item" href="https://docs.seqrite.com/docs/"><span itemprop="name">Seqrite Documentation</span></a>
+            <meta itemprop="position" content="2" />
+        </li>
+                        <li class="delimiter"> / </li>
+                <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a itemprop="item" href="https://docs.seqrite.com/docs/seqrite-endpoint-protection-8-5/"><span itemprop="name">Seqrite Endpoint Protection 8.5</span></a>
+            <meta itemprop="position" content="3" />
+        </li>
+    </ul>
+</div>
+
+</div><header class="entry-header">
+    <h1 class="entry-title" itemprop="headline">Introducing Seqrite Endpoint Protection</h1></header><!-- .entry-header -->
+
+            <div class="entry-content">
+                <div class="pf-content"><div class="printfriendly pf-button pf-button-content pf-alignright">
+                    <a href="#" rel="nofollow" onclick="window.print(); pfTrackEvent(&#039;Introducing Seqrite Endpoint Protection&#039;); return false;" title="Printer Friendly, PDF & Email">
+                    <img decoding="async" class="pf-button-img" src="https://cdn.printfriendly.com/buttons/print-button-gray.png" alt="Print Friendly, PDF & Email" style="width: 66px;height: 24px;"  />
+                    </a>
+                </div><p>Seqrite Endpoint Protection (EPP) is a unified security platform designed to safeguard and centrally manage environments<br />
+with more than a thousand endpoints. It simplifies security administration by bringing essential protection technologies<br />
+together under a single, easy‑to‑use management console.
+</p>
+</p>
+<p>EPP uses a single agent that incorporates holistic security including Virus and Malware Protection, firewall, IDS/IPS,<br />
+DLP, application control, advanced device control, web filtering, and more. It provides multiple scanning methods to<br />
+proactively detect threats with integrated AI‑ML, helping organizations secure their infrastructure. With EPP, IT teams<br />
+gain greater visibility, stronger endpoint control, and consistent protection across the network.</p>
+<h2>Feature Comparison Across Editions</h2>
+<h3>Seqrite Endpoint Protection – Edition Comparison</h3>
+<figure class='table-figure'>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th style='text-align:center;' >SoHo Total Edition</th>
+<th style='text-align:center;' >SME</th>
+<th style='text-align:center;' >Business Total</th>
+<th style='text-align:center;' >Enterprise Suite</th>
+<th style='text-align:center;' >EDR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Antivirus</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Anti Ransomware</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Email Protection</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>IDS/IPS Protection</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Firewall Protection</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Phishing Protection</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Browsing Protection</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Vulnerability Scan</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Asset Management</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Spam Protection</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Advanced Device Control</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>SIEM Integration</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Application Control – Blocklist</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Application Control – Safelist</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Tuneup</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>File Activity Monitor</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Patch Management</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>YouTube Access Controller</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Google Access Controller</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Realtime IoC Blocking</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>Data Loss Protection</td>
+<td style='text-align:center;' >Basic DLP (Add-on)</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Add-On</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+<tr>
+<td>File Sandbox</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Add-On</td>
+<td style='text-align:center;' >Add-On</td>
+<td style='text-align:center;' >Add-On</td>
+</tr>
+<tr>
+<td>Encryption</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >No</td>
+<td style='text-align:center;' >Yes</td>
+<td style='text-align:center;' >Yes</td>
+</tr>
+</tbody>
+</table>
+</figure>
+<p><strong>Note:</strong> </p>
+<ul>
+<li>EDR-specific features are available only with EPP version 8.3 and later.</li>
+<li>The SOHO edition supports Windows clients only.</li>
+<li>EPP SOHO Total Edition can be selected only if your requirement is for 100 endpoints or fewer.
+<li>For EPP SOHO Total Edition, you can choose either Cloud or On-Premises deployment only during the first activation. This selection cannot be changed later, and migration between deployment types is not supported.</li>
+</ul>
+</div>            </div><!-- .entry-content -->
+
+            
+<footer class="entry-footer">
+    <div itemprop="author" itemscope itemtype="https://schema.org/Person">
+        <meta itemprop="name" content="Yogesh" />
+        <meta itemprop="url" content="https://docs.seqrite.com/author/yogesh/" />
+    </div>
+
+    <meta itemprop="datePublished" content="2026-03-16T17:35:21+05:30"/>
+    <time itemprop="dateModified" datetime="2026-09-03T18:51:21+05:30">
+        Last modified September 3, 2026    </time>
+</footer>
+
+<div class="docspress-single-feedback">
+    
+    <div>
+        Was this page helpful?    </div>
+
+    <div class="docspress-single-feedback-vote">
+        <a href="#" class="docspress-btn" data-id="36187" data-type="positive" title="No votes yet">
+            Yes
+                    </a>
+        <a href="#" class="docspress-btn" data-id="36187" data-type="negative" title="No votes yet">
+            No
+                    </a>
+    </div>
+</div>
+        </div><!-- .docspress-single-content -->
+    </article><!-- #post-## -->
+        </main>
+</div>
+
+	</div><!-- #content -->
+</div><!-- #page -->
+
+
+<div class="site-footer grid-container grid-parent">
+			<footer class="site-info" itemtype="https://schema.org/WPFooter" itemscope>
+			<div class="inside-site-info grid-container grid-parent">
+								<div class="copyright-bar">
+					    <p>Copyright &copy; 2026 Quick Heal Technologies Limited.</p>
+    				</div>
+			</div>
+		</footer><!-- .site-info -->
+		</div><!-- .site-footer -->
+
+<a title="Scroll back to top" rel="nofollow" href="#" class="generate-back-to-top" style="opacity:0;visibility:hidden;" data-scroll-speed="400" data-start-scroll="300">
+				<span class="screen-reader-text">Scroll back to top</span>
+				
+			</a><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/generatepress/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+     <script type="text/javascript" id="pf_script">
+            
+					function pfTrackEvent(title) {
+						
+                        if(typeof(_gaq) === 'function') {
+                            _gaq.push(['_trackEvent','PRINTFRIENDLY', 'print', title]);
+                        }else if(typeof(ga) === 'function') {
+                            ga('send', 'event','PRINTFRIENDLY', 'print', title);
+                        }else if(typeof(gtag) === 'function') {
+                            gtag('event', 'printfriendly_button_click', {'event_category': 'printfriendly', 'event_label': title})
+                        }else if(typeof(dataLayer) === 'object') {
+                            dataLayer.push({
+                                'event': 'printfriendly_button_click',
+                                'pageTitle': title
+                            })
+                        }
+					
+					}
+				          var pfHeaderImgUrl = '';
+          var pfHeaderTagline = '';
+          var pfdisableClickToDel = '1';
+          var pfImagesSize = 'full-size';
+          var pfImageDisplayStyle = 'right';
+          var pfEncodeImages = '0';
+          var pfShowHiddenContent  = '0';
+          var pfDisableEmail = '1';
+          var pfDisablePDF = '0';
+          var pfDisablePrint = '0';
+
+            var pfCustomCSS = "https://docs.seqrite.com/wp-content/uploads/printfriendly_1742556797.css";
+          var pfPlatform = 'WordPress';
+
+        (function($){
+            $(document).ready(function(){
+                if($('.pf-button-content').length === 0){
+                    $('style#pf-excerpt-styles').remove();
+                }
+            });
+        })(jQuery);
+        </script>
+            
+            <script id="ivent-js" src="https://docs.seqrite.com/wp-content/plugins/docspress/assets/vendor/ivent/dist/ivent.min.js?ver=0.2.0"></script>
+<script id="docspress-js-extra">
+var docspress_vars = {"ajaxurl":"https://docs.seqrite.com/wp-admin/admin-ajax.php","nonce":"cccc3119e5","error_message":"Something went wrong, please reload the page."};
+//# sourceURL=docspress-js-extra
+</script>
+<script id="docspress-js" src="https://docs.seqrite.com/wp-content/plugins/docspress/assets/js/script.min.js?ver=2.6.0"></script>
+<script id="docspress-js-after">
+(function (ivent) {
+                    ivent.on(document, "docspress_ajax_loaded", function (event) {
+                        // Fallback.
+                        const new_page = event?.data;
+
+                        /*
+ * New page content loaded via ajax you can get in variable 'new_page'
+ * Example: console.log(new_page);
+ */
+                    });
+                }(ivent));
+            
+//# sourceURL=docspress-js-after
+</script>
+<script id="collapseomatic-js-js-before">
+const com_options = {"colomatduration":"fast","colomatslideEffect":"slideFade","colomatpauseInit":"","colomattouchstart":""}
+//# sourceURL=collapseomatic-js-js-before
+</script>
+<script id="collapseomatic-js-js" src="https://docs.seqrite.com/wp-content/plugins/jquery-collapse-o-matic/js/collapse.js?ver=1.7.2"></script>
+<script id="generate-menu-js" src="https://docs.seqrite.com/wp-content/themes/generatepress/js/menu.min.js?ver=2.4.2"></script>
+<script id="generate-a11y-js" src="https://docs.seqrite.com/wp-content/themes/generatepress/js/a11y.min.js?ver=2.4.2"></script>
+<script id="generate-back-to-top-js" src="https://docs.seqrite.com/wp-content/themes/generatepress/js/back-to-top.min.js?ver=2.4.2"></script>
+<script id="gt_widget_script_83327989-js-before">
+window.gtranslateSettings = /* document.write */ window.gtranslateSettings || {};window.gtranslateSettings['83327989'] = {"default_language":"en","languages":["bn","zh-CN","en","fr","hi","it","ja","ko","mr","pt","es"],"url_structure":"sub_directory","wrapper_selector":"#gt-wrapper-83327989","select_language_label":"Select Language","horizontal_position":"inline","flags_location":"\/wp-content\/plugins\/gtranslate\/flags\/"};
+//# sourceURL=gt_widget_script_83327989-js-before
+</script><script src="https://docs.seqrite.com/wp-content/plugins/gtranslate/js/dropdown.js?ver=5.0.2" data-no-optimize="1" data-no-minify="1" data-gt-orig-url="/docs/seqrite-endpoint-protection-8-5/introducing-seqrite-endpoint-protection/" data-gt-orig-domain="docs.seqrite.com" data-gt-widget-id="83327989" defer></script><script id="printfriendly-sdk-js" src="https://cdn.printfriendly.com/printfriendly.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://docs.seqrite.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.4"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://docs.seqrite.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+<script>
+document.addEventListener("click", function (e) {
+  // Check if the clicked element is a hash link
+  if (e.target.tagName === "A" && e.target.hash) {
+    let url = e.target.href;
+
+    // Remove trailing slash before the hash if present
+    if (url.includes("#") && url.indexOf("#") > 0) {
+      const parts = url.split("#");
+      const cleanPath = parts[0].replace(/\/$/, ""); // Remove trailing slash
+      const newUrl = cleanPath + "#" + parts[1];
+
+      // Prevent default and update the location
+      e.preventDefault();
+      window.location.href = newUrl;
+    }
+  }
+});
+</script>
+
+<script>
+(function () {
+
+    const sidebarSelector = ".docspress-single-sidebar-wrap";
+    let sidebar = document.querySelector(sidebarSelector);
+
+    function restoreScroll() {
+        sidebar = document.querySelector(sidebarSelector);
+        if (!sidebar) return;
+
+        const savedScroll = sessionStorage.getItem("sidebarScrollPos");
+        if (savedScroll !== null) {
+            sidebar.scrollTop = savedScroll;
+        }
+    }
+
+    function saveScroll() {
+        if (sidebar) {
+            sessionStorage.setItem("sidebarScrollPos", sidebar.scrollTop);
+        }
+    }
+
+    // Save scroll before clicking topics
+    document.addEventListener("click", function (e) {
+        if (e.target.closest(".docspress-nav-list a")) {
+            saveScroll();
+        }
+    });
+
+    // Detect URL changes (AJAX navigation)
+    let lastUrl = location.href;
+
+    new MutationObserver(() => {
+        const currentUrl = location.href;
+        if (currentUrl !== lastUrl) {
+            lastUrl = currentUrl;
+            setTimeout(restoreScroll, 200);
+        }
+    }).observe(document, { subtree: true, childList: true });
+
+    // Initial restore
+    window.addEventListener("load", restoreScroll);
+
+})();
+</script>
+
+
+
+</body>
+</html>

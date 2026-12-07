@@ -1,0 +1,455 @@
+CrowdStrike Falcon Platform | AWS Marketplace
+Agent Mode
+English
+Sign in
+or
+Create a new account
+About
+Categories
+Delivery Methods
+Solutions
+Resources
+Become a Channel Partner
+Sell in AWS Marketplace
+Amazon Web Services Home
+Help
+AWS Marketplace
+...
+Security
+Software as a Service (SaaS)
+CrowdStrike Falcon Platform
+AWS Marketplace
+Security
+Software as a Service (SaaS)
+CrowdStrike Falcon Platform
+CrowdStrike Falcon Platform
+Info
+Sold by:
+CrowdStrike
+Deployed on AWS
+The AI-native CrowdStrike Falcon Platform provides comprehensive protection across all areas of enterprise risk - devices, identities, data, endpoints and cloud. Powered by a single agent, crowdsourced data, expert threat intelligence, and advanced AI, the Falcon Platform simplifies security operations and stops breaches.
+4.7
+(802)
+Request private offer
+Request demo
+Overview
+Features
+Pricing
+Compliance -
+new
+Legal
+Usage
+Resources
+Support
+Similar products
+Reviews
+Overview
+Try agent mode
+Create proposal
+Ask question
+Product video
+Organizations today face a serious challenge: managing numerous security vendors and tools while confronting an ever-evolving threat landscape. Sophisticated adversaries are becoming smarter, faster, and more evasive, launching complex attacks that can strike in minutes or even seconds. Traditional security approaches struggle to keep pace, leaving businesses vulnerable.
+The CrowdStrike Falcon Platform addresses this by offering a unified, cloud-native solution. It consolidates previously siloed security solutions and incorporates third-party data into a single platform with one efficient and resource-conscious agent, leveraging advanced AI and real-time threat intelligence. This approach simplifies security operations, speeds analyst decision making, and enhances protection to stop the breach, allowing organizations to reduce risk with less complexity and lower costs.
+Cloud Security - Stop breaches from code to cloud
+Secure everything in the cloud - from applications and data to AI models. Falcon Cloud Security provides unified agent and agentless platform for complete code to cloud protection.
+https://www.crowdstrike.com/en-us/platform/cloud-security/
+Endpoint Security - Secure the endpoint, stop the breach
+Stop breaches with AI-powered protection, detection, and response backed by world-class adversary intelligence. CrowdStrike Endpoint Security delivers AI-powered protection to automatically detect, investigate, and respond to threats in real-time.
+https://www.crowdstrike.com/en-us/platform/endpoint-security/
+Identify Protection - Identity is the front line, defend it
+Protect hybrid identities with AI that adapts, defends, and outsmarts attacks in real time. Secure the full identity attack lifecycle across hybrid environments.
+https://www.crowdstrike.com/en-us/platform/identity-protection/
+Next-Gen SIEM - The future of SIEM, today
+To defeat threats, you must transform the SOC. Harness the power of AI, automation, and blazing-fast search to outpace adversaries.
+https://www.crowdstrike.com/en-us/platform/next-gen-siem/
+Data Protection - Real-time data protection from endpoint to cloud
+Stop unauthorized data movement and secure sensitive data across endpoints and cloud environments. Complete, real-time data protection without complexity.
+https://www.crowdstrike.com/en-us/platform/data-protection/
+Exposure Management - Understand risk to stop breaches
+Don't just react. Take control with proactive security. Gain full attack surface visibility, assess risk exposure, prioritize threats, and automate responses to outpace adversaries.
+https://www.crowdstrike.com/en-us/platform/exposure-management/
+Charlotte AI - Powering the next evolution of the SOC
+Unite intelligent automation with human cyber expertise to accelerate detection, investigation and response.
+https://www.crowdstrike.com/en-us/platform/charlotte-ai/
+AI Detection and Response - Secure AI where AI happens
+Prevent data leaks, secure AI agents, apps, models, and infrastructure, and block adversarial threats - all from a single platform.
+https://www.crowdstrike.com/en-us/solutions/secure-your-ai/
+Highlights
+Unmatched visibility and protection: CrowdStrike Falcon provides a comprehensive, modern defense across the entire enterprise environment, across endpoint, identity, cloud, data, and more, through a single platform. Unlike legacy solutions, Falcon's cloud-native architecture enables real-time threat detection and response, keeping organizations one step ahead of adversaries.
+Simplified security operations: The Falcon platform consolidates previously siloed security tools into a single, easy-to-use console, and acts as the central hub by integrating with existing tools. This streamlined approach reduces complexity, improves efficiency, and lowers overall security costs.
+AI & threat intel-driven security: Powered by real-time threat intelligence from millions of endpoints worldwide, Falcon continuously evolves to counter the latest threats. This global perspective, combined with insights from world-class threat hunters and industry-leading AI, ensures that organizations are protected against the most sophisticated attacks.
+Details
+Sold by
+CrowdStrike
+Categories
+Security
+Delivery method
+Software as a Service (SaaS)
+Deployed on AWS
+Yes
+Features and programs
+Buyer guide
+Gain valuable insights from real users who purchased this product, powered by PeerSpot.
+Get the buyer guide
+Financing for AWS Marketplace purchases
+AWS Marketplace now accepts line of credit payments through the PNC Vendor Finance program. This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.
+View financing details
+Pricing
+Custom pricing options
+Request private offer
+Pricing is based on your specific requirements and eligibility.
+Request a private offer to receive a custom quote.
+Sign in
+to view any offers that have been extended to you.
+How can we make this page better?
+Tell us how we can improve this page, or report an issue with this product.
+Give us feedback
+Report a problem with this product or seller
+Compliance
+Compliance information
+Review this vendor's certifications, security documents, and policies before you buy. You can find them on the vendor's trust center, where it publishes its security and compliance information.
+View Trust Center
+Legal
+Content disclaimer
+Vendors are responsible for their product descriptions and other product content. AWS does not warrant that vendors' product descriptions or other product content are accurate, complete, reliable, current, or error-free.
+Usage information
+Info
+Request demo
+Delivery details
+Software as a Service (SaaS)
+SaaS delivers cloud-based software applications directly to customers over the internet. You can access these applications through a subscription model. You will pay recurring monthly usage fees through your AWS bill, while AWS handles deployment and infrastructure management, ensuring scalability, reliability, and seamless integration with other AWS services.
+Resources
+Vendor resources
+Links
+Videos
+The cybersecurity platform for the AI era - We Stop Breaches
+CrowdStrike 2025 Global Threat Report
+IDC proves the value of CrowdStrike
+Support
+Vendor support
+You can log a support ticket for any issues directly from the Falcon Portal or by emailing the support team at
+awsmp@crowdstrike.com
+.
+Basic support services such as email communications to the CrowdStrike Support team, access to the support portal and basic troubleshooting and technical assistance.
+AWS infrastructure support
+AWS Support is a one-on-one, fast-response support channel that is staffed 24x7x365 with experienced and technical support engineers. The service helps customers of all sizes and technical abilities to successfully utilize the products and features provided by Amazon Web Services.
+Get support
+Similar products
+CrowdStrike Falcon Next-Gen SIEM for AWS (pay-as-you-go)
+By
+CrowdStrike
+Transform your AWS security operations with Falcon Next-Gen SIEM. Stop threats fast with unified visibility across AWS security tools and your security ecosystem. Prioritize the alerts that matter most and streamline investigations with automation and AI. Meet key compliance requirements with prebuilt dashboards and log retention. Get started in minutes with automated onboarding and flexible, pay-as-you-go consumption billing.
+View product
+CrowdStrike Falcon Platform — Implementation, Managed Services & Support
+By
+ASSERTIVA
+Assertiva is a professional services company specialized in cybersecurity and endpoint protection. Our experts deliver implementation, managed services, support, consulting, and training for the CrowdStrike Falcon platform, helping organizations stop breaches with AI-native endpoint detection and response, cloud security, identity protection, and next-generation SIEM across their entire enterprise environment.
+View product
+CrowdStrike Falcon Sensor
+By
+CrowdStrike
+Automate CrowdStrike Falcon sensor installation and configuration in your EC2 Image Builder AMI creation pipeline.
+View product
+MCP Server for CrowdStrike Falcon
+By
+CrowdStrike
+falcon-mcp enables seamless communication between AI agents and the CrowdStrike Falcon platform. Deployable directly onto Amazon Bedrock AgentCore, it provides programmatic access to Falcon data for agentic workflows and accelerating AI-native security automation.
+View product
+Customer reviews
+Leave a review
+Ratings and reviews
+Info
+4.7
+802 ratings
+5 star
+4 star
+3 star
+2 star
+1 star
+81%
+17%
+1%
+1%
+0%
+27 AWS reviews
+|
+775 external reviews
+External reviews are from
+G2
+and
+PeerSpot
+.
+Asen A.
+Falcon Endpoint Protection brings many functionalities, fast detection and prevention.
+Reviewed on
+Dec 01, 2026
+Review provided by G2
+What do you like best about the product?
+CrowdStrike provides one of the best sensors for endpoint protection. The sensor offers many features, such as firewall management, device control, indicators of compromise and indicators of attack. It communicates almost in real time with the Falcon platform, using minimal network bandwidth.
+What do you dislike about the product?
+Nothing. For the standard package and license, Falcon Endpoint Protection (sensor) is one of the best on the market.
+What problems is the product solving and how is that benefiting you?
+It protects our endpoints (workstations and servers) against malware, exploits and other types of attacks. It provides valuable information about what is happening on the systems where we have installed the CrowdStrike Endpoint Protection sensor.
+Computer & Network Security
+Lightweight, Powerful Endpoint Protection at a Premium Price
+Reviewed on
+Nov 20, 2026
+Review provided by G2
+What do you like best about the product?
+The agent is lightweight and doesn’t slow down our endpoints, while detection and response are fast and accurate. Deployment through the cloud console was quick, and we get strong visibility across all our devices from one place.
+What do you dislike about the product?
+Pricing is high, and costs climb quickly as you add modules. The console also has a steep learning curve, so new team members need time before they can use it confidently.
+What problems is the product solving and how is that benefiting you?
+Falcon replaced our traditional antivirus with real-time, behavior-based threat detection that catches attacks signature-based tools miss. We can now investigate and contain threats from a single console within minutes, which has reduced our response time and the workload on our security team.
+reviewer2927337
+Security monitoring has improved as I detect threats faster and assess alerts more confidently
+Reviewed on
+Nov 17, 2026
+Review provided by PeerSpot
+What is our primary use case?
+My main use case for CrowdStrike Falcon is monitoring for alerts and parsing events, as in a SOC.
+In my day-to-day work with CrowdStrike Falcon, we monitor events and, based on those events, detect suspicious activity that may affect the client. We let the client know that a ticket was triggered, or we review the activity that triggered it to determine whether it is malicious or a false positive.
+I work in a SOC team, so we monitor logs to see events and to determine whether any activity is suspicious or malicious.
+How has it helped my organization?
+New clients are coming in and using CrowdStrike Falcon, which has had a positive impact on our organization.
+The main reason CrowdStrike Falcon helped bring in new clients was improved security. The client probably also had the service prior to coming in.
+What is most valuable?
+Among the best features of CrowdStrike Falcon, I think that I can see almost everything on the devices and pretty much all the events that are ingested in CrowdStrike Falcon.
+I do not use any particular dashboard the most for visibility. I use the graph, so that is clear to me.
+CrowdStrike Falcon is well known worldwide, and everyone can use it if possible.
+What needs improvement?
+It is pretty neat as it is at the moment.
+I do not think it needs any improvements in particular.
+For how long have I used the solution?
+I have been using CrowdStrike Falcon since the beginning, but I had a gap in between, so I have used it for a couple of years.
+What do I think about the stability of the solution?
+CrowdStrike Falcon is stable.
+What do I think about the scalability of the solution?
+CrowdStrike Falcon's scalability is good.
+How are customer service and support?
+Customer support for CrowdStrike Falcon is nice.
+I never used the customer support, so I rate it a nine on a scale of 1 to 10.
+Which solution did I use previously and why did I switch?
+Before CrowdStrike Falcon, there were clients using QRadar from IBM, I think. I think CrowdStrike Falcon is better.
+What was our ROI?
+I have not seen any particular return on investment from CrowdStrike Falcon.
+Which other solutions did I evaluate?
+There are multiple options that I evaluated before choosing CrowdStrike Falcon, including Microsoft Defender, XCM, Splunk, and others.
+What other advice do I have?
+I rate CrowdStrike Falcon an 8 out of 10, for example.
+What keeps CrowdStrike Falcon from being a 10 for me is that a 10 is perfection, and nothing is perfect in this world.
+It is pretty much security.
+I think the accuracy and reliability of CrowdStrike Falcon's AI output is pretty good.
+CrowdStrike Falcon is deployed in our organization as a hybrid cloud, more of a private one.
+For others looking into CrowdStrike Falcon, I recommend using the graph, probably some dashboards, and learning the language that they use for queries.
+Pulan K.
+CrowdStrike Falcon offers superior endpoint security with real-time monitoring
+Reviewed on
+Nov 16, 2026
+Review provided by G2
+What do you like best about the product?
+CrowdStrike Falcon offers superior endpoint security with real-time monitoring and sophisticated threat detection. Its lightweight agent has no significant impact on system performance. The centralized dashboard makes it easy to monitor and manage endpoint security throughout the company. I especially value its ability to immediately identify potential threats and detect suspicious activity. The threat intelligence and investigation features provide important security insights. SIEM integration enhances incident response and overall security monitoring. Cloud-based management and automatic upgrades reduce the administrative burden. All things considered, it is a dependable and efficient way to improve our company's cybersecurity posture.
+What do you dislike about the product?
+Due to its relatively high cost, compliance may be difficult for small and medium-sized businesses with tight IT budgets. The platform's many sophisticated capabilities may seem daunting to smaller IT teams. Technical expertise and time are needed to fully understand and use all the available functions. The initial setup and configuration could be improved. CrowdStrike would be more accessible to smaller businesses with more cost-effective licensing options and streamlined administration capabilities.
+What problems is the product solving and how is that benefiting you?
+CrowdStrike Falcon helps us defend our company's IT infrastructure against ransomware, malware, sophisticated cyberthreats, and malicious activity. It enables us to promptly detect and address potential security incidents by providing real-time endpoint monitoring, threat detection, and notifications. It also reduces the risk of cyberattacks and data breaches by helping us monitor suspicious activity across servers and workstations. The consolidated, cloud-based dashboard improves visibility across our IT ecosystem and simplifies security administration. All things considered, it strengthens our cybersecurity posture, reduces security risks, and increases our confidence in protecting vital business data and systems.
+Insurance
+Reliable Security Product
+Reviewed on
+Nov 10, 2026
+Review provided by G2
+What do you like best about the product?
+In my experience, it's one of the best EDR solutions available right now. It detects almost everything we need it to, and I've never had any major issues or difficulties using it. Overall, it's a reliable and effective solution that I'm very satisfied with.
+What do you dislike about the product?
+So far, I haven't experienced any major issues with CrowdStrike Falcon. The product has been reliable and works as expected. There is always room for improvement and additional features, but I don't have any significant complaints about the platform at the moment.
+What problems is the product solving and how is that benefiting you?
+CrowdStrike Falcon helps us protect our endpoints by detecting and preventing malware, suspicious activities, and potential security threats. It gives our security team good visibility into what's happening across our environment and allows us to quickly investigate and respond to detections. Its strong detection capabilities and reliable performance make our daily security operations easier and more efficient.
+View all reviews
+Loading content
+AWS Marketplace Blog
+AWS Partners LinkedIn
+AWS on X
+Solutions
+AI Agents & Tools
+AWS Well-Architected
+Business Applications
+CloudOps
+Data & Analytics
+Data Products
+DevOps
+Digital Sovereignty
+Generative AI
+Infrastructure Software
+Internet of Things
+Machine Learning
+Managed Services Providers
+Migration
+Security
+Advertising & Marketing
+Energy
+Financial Services
+Healthcare
+Industrial
+Life Sciences
+Media & Entertainment
+Nonprofit
+Public Health
+Public Sector
+Retail
+Sustainability
+Telecommunications
+AWS Control Tower
+AWS PrivateLink
+Pre-trained Amazon SageMaker Models
+Ad Tech
+Ad Verification
+Brand Safety
+Curation
+Data Enrichment
+Fraud Detection
+Traffic Shaping
+AI Agents & Tools
+AI Security
+Content Creation
+Customer Experience Personalization
+Customer Support
+Data Analysis
+Finance & Accounting
+IT Support
+Legal & Compliance
+Observability
+Procurement & Supply Chain
+Quality Assurance
+Research
+Sales & Marketing
+Scheduling & Coordination
+Software Development
+Business Applications
+Blockchain
+Collaboration & Productivity
+Contact Center
+Content Management
+CRM
+eCommerce
+eLearning
+Human Resources
+IT Business Management
+Project Management
+Cloud Operations
+Cloud Financial Management
+Cloud Governance
+Data Products
+Automotive Data
+Environmental Data
+Financial Services Data
+Gaming Data
+Healthcare & Life Sciences Data
+Manufacturing Data
+Media & Entertainment Data
+Public Sector Data
+Resources Data
+Retail, Location & Marketing Data
+Telecommunications Data
+DevOps
+Agile Lifecycle Management
+Application Development
+Application Servers
+Application Stacks
+Continuous Integration and Continuous Delivery
+Infrastructure as Code
+Issue & Bug Tracking
+Log Analysis
+Monitoring
+Source Control
+Testing
+Industries
+Automotive
+Education & Research
+Energy
+Financial Services
+Healthcare & Life Sciences
+Industrial
+Media & Entertainment
+Infrastructure Software
+Backup & Recovery
+Data Analytics
+High Performance Computing
+Migration
+Network Infrastructure
+Operating Systems
+Security
+Storage
+IoT
+Analytics
+Applications
+Device Connectivity
+Device Management
+Device Security
+Industrial IoT
+Smart Home & City
+Machine Learning
+Audio
+Computer Vision
+Data Labeling Services
+Generative AI
+Human Review Services
+Image
+Intelligent Automation
+ML Solutions
+Natural Language Processing
+Speech Recognition
+Structured
+Text
+Video
+Professional Services
+Assessments
+Implementation
+Managed Services
+Premium Support
+Training
+Resources
+All resources
+Developer tools & tutorials
+Blog
+Events & webinars
+Analyst reports
+Customer success stories
+Buyer guide
+Frequently asked questions
+Sell in AWS Marketplace
+Management Portal
+Sign up as a Seller
+Seller Guide
+Partner Application
+Partner Success Stories
+About
+What is AWS Marketplace?
+Why AWS Marketplace?
+Get started in AWS Marketplace
+Procurement options
+Cost management tools
+Governance & control features
+Free trials
+Sell in AWS Marketplace
+Featured Categories
+SaaS Subscriptions
+Windows Server
+Manage Your Account
+Management Console
+Billing & Cost Management
+Subscribe to Updates
+Personal Information
+Payment Method
+AWS Identity & Access Management
+Security Credentials
+Request Service Limit Increases
+Contact Us
+AWS Marketplace is hiring!
+Amazon Web Services (AWS) is a dynamic, growing business unit within Amazon.com. We are currently hiring Software Development Engineers, Product Managers, Account Managers, Solutions Architects, Support Engineers, System Engineers, Designers and more. Visit our
+Careers page
+to learn more.
+Amazon Web Services is an Equal Opportunity Employer.
+AWS Terms
+Privacy Policy
+Cookie Consent
+©2012-2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

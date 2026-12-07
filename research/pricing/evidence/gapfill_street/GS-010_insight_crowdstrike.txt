@@ -1,0 +1,39 @@
+Capture: javascript innerText via Claude in Chrome (not signed in), 2026-12-07
+URL: https://www.insight.com/en_US/search.html?qtype=all&q=crowdstrike%20falcon&tabType=products  (Products (48), Manufacturer CrowdStrike (48))
+name | Mfr # | "Your price:USD"
+Falcon Guardian - Subscription license - 1 license|CS.GUARDIAN.SOLN|$32.99
+Falcon for managed containers reserved - license|CS.FMC.FLEX.RES|$27.99
+Falcon Adversary Intelligence - license - 1 license|CS.AINTEL.SOLN|$8.99
+Falcon Plus Bundle A - License - 1 license|CS.EPPPLUS.SOLN.A|$44,939.99
+Falcon Exposure Management - Subscription license - 1 license - IOT|CS.FEM.IOT.SOLN|$32.99
+Falcon Cloud Security Cloud Detection and Response - Subscription license - 1 license|CS.FCS.CDR.SOLN|$210.99
+Falcon Cloud Security Container Cloud Detection and Response|CS.FCSC.CDR.SOLN|$282.99
+Falcon Complete - Flex License (7 months) - 1 license|FC.CS.SOLN.FLEX.T1|$79.99
+Essential - technical support - for CrowdStrike Falcon - 5 months|RR.HOS.ENT.ESTL.5M|$1,574.99
+Express Support - technical support - for CrowdStrike Falcon Host|RR.HOS.ENT.EXPS|$1.99
+Falcon Next-Gen SIEM Retention - subscription license - 1 license|CS.NGSIEM365D.SOLN|$92.99
+Falcon Complete - Next-Gen SIEM Upgrade (qty=GB)|CS.NGSIEMC.SOLN|$951.99
+Falcon - Subscription license - 1 license|G-00014419|$39,400.99
+Falcon Flex - License - 1 license|Q-1967138|$99,984.99
+Falcon - Subscription license - 1 license|Q-1917998|$79,044.99
+Falcon - Subscription license - 1 license|Q-1952647|$685,562.99
+Falcon Flex - License - 1 license|G-00015673|$294,796.99
+Falcon Secure Access - License - 1 license|CS.BROWSE.SVC|$100.99
+Falcon for IT - Subscription license - 1 license|CS.FALNITPM.SOLN|$44.99
+Falcon Flex - License - 1 license|Q-1943301|$339,563.99
+Falcon Flex - License - 1 license|Q-1951387|$4,728,181.99
+Falcon Flex - License - 1 license|G-00012149|$200,697.99
+Falcon Data Replicator - License - 1 license|CS.FDR.SOLN|$5.99
+Falcon Complete - Flex License (5 months) - 1 license|FC.CS.SOLN.FLEX.5M|$52.99
+Falcon Cloud Security - License - 1 license|CS.FCS.HARD.RES|$90.99
+Falcon Exposure Management - License - 1 license|CS.EXPOMAN.SOLN|$15.99
+Falcon Flex - License - 1 license|Q-1883420|$2,909.99
+Falcon Search Retention - License (5 months) - 1 license|CS.FSR.365.SOLN.5M|$3.99
+Falcon Complete for Shield Upgrade - License - 1 license|CS.FCSHIELD.SOLN|$56.99
+Falcon Complete for Guardian - Upgrade License|CS.FC.GUARDIAN.SOLN|$70.99
+Falcon Adversary OverWatch Cross-Domain - License|CS.ADVOWCD.SOLN|$4,796.99
+Falcon Cloud Security Runtime Protection - License|CS.FCS.RP1|$90.99
+Falcon QuickScan ML - License - 25000 scans/month|CS.FXQS.SOLN|$5,387.99
+Falcon Platform Services for Guardian for Endpoints|NR.PSO.FPS.GFEP|$25,005.99
+Falcon Intelligence Expansion Pack - 1000 files/mon|CS.IE1000.SOLN|$5,573.99
+NOTE: Q-/G- prefixed Mfr# are CrowdStrike quote/deal numbers listed as single-line items: they appear to be whole-deal Falcon / Falcon Flex contract values (seat counts not shown). Flex License (7 months)/(5 months) are prorated co-term SKUs.

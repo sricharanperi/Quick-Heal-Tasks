@@ -1,0 +1,429 @@
+Subscription Cortex-XDR Cortex Cloud PAN-CLOUD-POSTURE Cloud Posture Security includes the complete Cloud Native Application Protection Platform (CNAPP) solut $200.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-CLOUD-POSTURE Cloud Posture Security add-on for XDR, per workload per year $200.00 Subscription (B
+Subscription Cortex-XDR XSIAM PAN-XSIAM-CLOUD-POSTURE Prisma Cloud Posture Security add-on for XSIAM, per workload per year $200.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ADV-EP-CLOUD Cloud Runtime Security including CDR, CWP and WAAS together with the complete CNAPP solution, CSPM $400.00 Subscription (B
+Subscription XSIAM XSIAM PAN-XSIAM-ADV-EP-CLOUD Cloud host protection for Cortex XSIAM (for a single host), includes 30 days of data retention $195.00 Subscription (B
+Subscription Cortex-XDR XSIAM PAN-XSIAM-ADV-EP-CLOUD-CRS Cloud runtime security for Cortex XSIAM (for a single workload), includes 30 days of data retention. Per w $400.00 Subscription (B
+Subscription Cortex-XDR Cortex Cloud PAN-CLOUD-APPSEC Application Security add-on for Cloud Security, including IAC, SCA and Secrets Security. Per developer per $500.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-APPSEC Application Security add-on for XDR, including IAC, SCA and Secrets Security. Per Developer per year $500.00 Subscription (B
+Subscription Cortex-XDR XSIAM PAN-XSIAM-APPSEC Application Security add-on for XSIAM, including IAC, SCA and Secrets Security. Per Developer per year $500.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ITDR Identity Threat Detection and Response Module for Cortex XDR $40.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-FRNS Annual Forensics add-on for 1 Cortex XDR endpoint, includes 30 days of data retention $50.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-FRNS-MNT Monthly Forensics add-on for 1 Cortex XDR endpoint, includes 30 days of data retention ($10 per month) $120.00 Subscription (B
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-XTH Extended Threat Hunting (enhanced visibility) add-on for Cortex XDR ProEP/Cloud (price per Endpoint). In $20.00 Subscription (BSubscription Cortex-XDR Cortex-XDR PAN-XDR-ADV-EP Cortex XDR Pro for 1 endpoint, includes 30 days of data retention and standard success $70.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ADV-EP-CLOUD Cloud Runtime Security including CDR, CWP and WAAS together with the complete CNAPP solution, CSPM, CIEM, DSPM, AI-SPM, Agentless Scan, ASPM and CI/CD security. Including Cloud Standard Success. Per workload per year, wit $400.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ADV-EP-COLD-RTN An additional 30 days of cold storage for XDR ProEP/Cloud of the Endpoints ingested data beyond the 30 days in the base license. Price per Endpoint & per month. $2.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ADV-EP-FRWRD Allows forwarding of endpoint data from a single XDR endpoint for a period of 1 year. $10.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ADV-EP-HOT-RTN An additional 30 days of hot storage for XDR ProEP/Cloud of the Endpoints ingested data beyond the 30 days in the base license. Price per Endpoint & per month. $7.50 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-APPSEC Application Security add-on for XDR, including IAC, SCA and Secrets Security. Per Developer per year $500.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-CLOUD-POSTURE Cloud Posture Security add-on for XDR, per workload per year $200.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-COMP-UNT A single Compute Unit add-on for Cortex XDR Pro / Cloud $150.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-DATASET-RTN Cortex XDR Retention per Dataset (storage-based). Price per GB $1.20 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-EMAIL Email Security add-on for XDR $40.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ENT-MT Cortex XDR Parent tenant for Enterprise MT (includes 1 child tenant) $125,000.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ENT-MT-TEN Cortex XDR child tenant (for Enterprise MT) $25,000.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-EP-COLD-RTN An additional 30 days of cold storage for XDR ProEP/Cloud of the Endpoints ingested data (including Extended Threat Hunting module collected events) beyond the 30 days in the base license. Price per Endpoint & per month. $4.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-EP-FRWRD Allows forwarding of endpoint data (including Extended Threat Hunting module collected events) from a single XDR endpoint for a period of 1 year. $20.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-EP-HOT-RTN An additional 30 days of hot storage for XDR ProEP/Cloud of the Endpoints ingested data (including Extended Threat Hunting module collected events) beyond the 30 days in the base license. Price per Endpoint & per month. $15.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-FRNS Annual Forensics add-on for 1 Cortex XDR endpoint, includes 30 days of data retention $50.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-FRNS-MNT Monthly Forensics add-on for 1 Cortex XDR endpoint, includes 30 days of data retention ($10 per month) $120.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-GB-COLD-RTN An additional 30days of cold storage for XDR ProTB of the entire ingested data (excluding endpoints) beyond the 30days in the basedlicense. Price per daily ingested GB & per month. $8.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-GB-FRWRD Allows forwarding of 1GB of data each day, for a period of 1 year. $40.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-GB-HOT-RTN An additional 30days of hot storage for XDR ProTB of the entire ingested data (excluding endpoints) beyond the 30days in the based license. Price per daily ingested GB & per month. $30.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-HOST-INST Host Insights add-on for Cortex XDR $10.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-INCDT-EP-RTN An additional 30 days of storage for XDR ProEP/Cloud of Alerts & Incidents data beyond the 180 days in the base license. Price per Endpoint & per month. $0.50 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-INCDT-GB-RTN An additional 30 days of storage for XDR ProTB of Alerts & Incidents data beyond the 180 days in the base license. Price per daily ingested GB & per month. $1.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-ITDR Identity Threat Detection and Response Module for Cortex XDR $40.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-MSSP Cortex XDR Parent tenant for MSSPs $25,000.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-PRO-GB Cortex XDR Pro for daily ingested GB. Includes 30 days of ingested data retention, 180 days of alerts and incidents retention and standard success $400.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-PRVT Cortex XDR Prevent, includes 180 days of alerts retention and standard success $40.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-XDR-XTH Extended Threat Hunting (enhanced visibility) add-on for Cortex XDR ProEP/Cloud (price per Endpoint). Includes 30 days of data retention. $20.00 Su
+Subscription Cortex-XDR Cortex-XDR PAN-UNIT42-MDR-EP Palo Alto Networks eXtended Managed Detection and Response service for XDR Pro EP and Cloud. Subscription includes XTH capabilities. PER PANW QUOTE Su
+Subscription Cortex-XDR Cortex-XDR PAN-UNIT42-XMDR Palo Alto Networks eXtended Managed Detection and Response service for XDR Pro EP, Cloud and for XDR Pro GB. Customers purchasing the service will also receive the XDR eXtended Threat Hunting (XTH) module. PER PANW QUOTE SuSubscription XSIAM XSIAM PAN-XSIAM-ADV-EP Endpoint protection for Cortex XSIAM (for a single endpoint), includes 30 days of data retention and standard success $70.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-ADV-EP-CLOUD Cloud host protection for Cortex XSIAM (for a single host), includes 30 days of data retention $195.00 Subscription (B)
+Subscription Cortex-XDR XSIAM PAN-XSIAM-ADV-EP-CLOUD-CRS Cloud runtime security for Cortex XSIAM (for a single workload), includes 30 days of data retention. Per workload per year $400.00 Subscription (B)
+Subscription Cortex-XDR XSIAM PAN-XSIAM-ADV-SOC Enterprise Advanced SOC Data bundle, includes TIM and ASM for XSIAM, per user for year $40.00 Subscription (B)
+Subscription Cortex-XDR XSIAM PAN-XSIAM-APPSEC Application Security add-on for XSIAM, including IAC, SCA and Secrets Security. Per Developer per year $500.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-ASM Attack Surface Management add-on for Cortex XSIAM $25.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-BASE-ENT XSIAM Enterprise is priced per Employee tier, includes 1 EP for each $100.00 Subscription (B)
+Subscription Cortex-XDR XSIAM PAN-XSIAM-BASE-ENT-PREMIUM XSIAM Premium is priced per Employee tier, includes 1 EP, Threat Intelligence Management, Attack Surface Management and 30 days hotretention included. $140.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-BASE-GB XSIAM Base daily ingestion in GB $400.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-BASE-SIEM XSIAM NG SIEM is priced per employee. No endpoints are included. $60.00 Subscription (B)
+Subscription Cortex-XDR XSIAM PAN-XSIAM-CLOUD-POSTURE Prisma Cloud Posture Security add-on for XSIAM, per workload per year $200.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-COMP-UNT A single Compute Unit add-on for Cortex XSIAM $150.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-DATASET-RTN Cortex XSIAM Retention per Dataset (storage-based). Price per GB $1.20 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-DEV XSIAM Dev tenant $20,000.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-EM Exposure Management add-on for XSIAM $50.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-EMAIL Email Security add-on for XSIAM $40.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-ENT-MT Cortex XSIAM Parent tenant for Enterprise MT (includes 1 child tenant) $125,000.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-ENT-MT-TEN Cortex XSIAM child tenant (for Enterprise MT) $25,000.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-EP-COLD-RTN An additional 30days of cold storage for XSIAM of the Endpoints ingested data beyond the 30days in the based license. Price per Endpoint & per month. $4.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-EP-FRWRD Allows forwarding of endpoint data from a single XSIAM endpoint for a period of 1 year. $20.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-EP-HOT-RTN An additional 30days of hot storage for XSIAM of the Endpoints ingested data beyond the 30days in the based license. Price per Endpoint & per month. $15.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-FRNS Annual Forensics add-on for 1 Cortex XDR endpoint on XSIAM, includes 30 days of data retention $50.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-FRNS-MNT Monthly Forensics add-on for 1 Cortex XDR endpoint on XSIAM, includes 30 days of data retention ($10 per month) $120.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-GB-COLD-RTN An additional 30days of cold storage for XSIAM of the entire ingested data (excluding endpoints) beyond the 30days in the based license. Price per daily ingested GB & per month. $8.00 Subscription (B) $8 per GB of the enƟre PAN-XSIAM-BASE-GB /Month
+Subscription XSIAM XSIAM PAN-XSIAM-GB-FRWRD Allows forwarding of 1GB of data each day, for a period of 1 year. $40.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-GB-HOT-RTN An additional 30days of hot storage for XSIAM of the entire ingested data (excluding endpoints) beyond the 30days in the based license. Price per daily ingested GB & per month. $30.00 Subscription (B) $30 per GB of the enƟre PAN-XSIAM-BASE-GB/Month
+Subscription XSIAM XSIAM PAN-XSIAM-HOST-INST Host Insights add-on for Cortex XSIAM $10.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-INCDT-EP-RTN An additional 30 days of storage for XSIAM of the Endpoints Alerts & Incidents data beyond the 180 days in the base license. Price per Endpoint & per month. $0.50 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-INCDT-GB-RTN An additional 30 days of storage for XSIAM of Alerts & Incidents data (excluding endpoints) beyond the 180 days in the base license. Price per daily ingested GB & per month. $1.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-ITDR Identity Threat Detection and Response Module for Cortex XSIAM $40.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-MSSP Cortex XSIAM Parent tenant for MSSPs (includes 1 child tenant) $125,000.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-MSSP-TEN Cortex XSIAM child tenant (for MSSP) $25,000.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-TIM Threat Intelligence Management add-on for Cortex XSIAM $20.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-U42-MDR-EP Palo Alto Networks eXtended Managed Detection and Response service for XSIAM EP and Cloud. $160.00 Subscription (B) total cost is calculated based on amount of EP x Vol Discount x $70 x 228% x Rep discount
+Subscription XSIAM XSIAM PAN-XSIAM-XTH Extended Threat Hunting (enhanced visibility) add-on for Cortex XSIAM ProEP/Cloud (price per Endpoint). Includes 30 days of data retention. $20.00 Subscription (B)
+Subscription XSIAM XSIAM PAN-XSIAM-MTH Cortex XSIAM Managed Threat Hunting service PER PANW QUOT Subscription (B) 0
+Subscription XSIAM XSIAM PAN-XSIAM-U42-MDR-GB Palo Alto Networks eXtended Managed Detection and Response service for XSIAM Pro GB . PER PANW QUOT Subscription (B) 0
+Subscription XSIAM XSIAM PAN-XSIAM-U42-MXSIAM Palo Alto Networks Managed XSIAM service for XSIAM (MXSIAM) for EP, Cloud and GB. Customers purchasing the service will receive MDR, MTH, and SOC Engineering services. Listed pric PER PANW QUOT Subscription (B) 0Subscription Demisto XSOAR PAN-CORTEXXSOAR-ENTERPRISE
+Subscription Demisto XSOAR PAN-CORTEXXSOAR-MSSP
+Subscription Demisto XSOAR PAN-CORTEXXSOAR-MSSP-TEN
+Subscription Demisto XSOAR PAN-CORTEXXSOAR-TIM-ENTERPRISE
+Subscription Demisto XSOAR PAN-CORTEXXSOAR-TIM-MSSP
+Subscription Demisto XSOAR PAN-CORTEXXSOAR-TIM-MSSP-TEN
+Subscription Demisto XSOAR PAN-DEMISTO-AUDIT-USER-PERP
+Subscription Demisto XSOAR PAN-DEMISTO-ENTERPRISE
+Subscription Demisto XSOAR PAN-DEMISTO-FULL-USER-PERP
+Subscription Demisto XSOAR PAN-DEMISTO-MSSP
+Subscription Demisto XSOAR PAN-DEMISTO-MSSP-TEN
+Subscription Demisto XSOAR PAN-XSOAR-AUDIT-USER
+Subscription Demisto XSOAR PAN-XSOAR-ENT-MT
+Subscription Demisto XSOAR PAN-XSOAR-ENT-MT-TEN
+Subscription Demisto XSOAR PAN-XSOAR-ENTERPRISE-DEV
+Subscription Demisto XSOAR PAN-XSOAR-ENTERPRISE-RTN
+Subscription Demisto XSOAR PAN-XSOAR-FULL-USER
+Subscription Demisto XSOAR PAN-XSOAR-HOSTING-ENT-UP
+Subscription Demisto XSOAR PAN-XSOAR-MSSP-DEV
+Subscription Demisto XSOAR PAN-XSOAR-MSSP-RTN
+Subscription Demisto XSOAR PAN-XSOAR-SOAR-ENT-MT
+Subscription Demisto XSOAR PAN-XSOAR-TENANT-AUDIT-USER-MSSP
+Subscription Demisto XSOAR PAN-XSOAR-TENANT-USER-MSSP
+Subscription Demisto XSOAR PAN-XSOAR-TIM-ENT-MTFull XSOAR platform (XSOAR + TIM, 4 named users) for Enterprise.
+Full XSOAR offering (XSOAR + TIM, 4 named users) for MSSP.
+XSOAR full platform child tenant (co-managed and fully managed) for MSSP
+XSOAR Threat Intelligence Management (TIM only, 2 named users) for Enterprise.
+XSOAR Threat Intelligence Management (TIM only, 2 named users) for MSSP.
+XSOAR TIM child tenant (co-managed and fully managed) for MSSP.
+Cortex XSOAR Audit User Perpetual License - Audit User Perpetual - that can be sold with XSOAR Perpetual, XSOAR
+XSOAR starter (XSOAR only without TIM, 2 named users) for Enterprise.
+Cortex XSOAR Full User Perpetual License : Full User that can be sold with XSOAR Perpetual, XSOAR TIM Perpetual,
+XSOAR starter (XSOAR only without TIM, 2 named users) for MSSP.
+XSOAR starter child tenant (co-managed and fully managed) for MSSP
+XSOAR Audit User - Named user that can be sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter (Enterprise, E
+Full XSOAR offering (XSOAR + TIM, 4 users) for Enterprise Multi-tenant.
+XSOAR child tenant for Enterprise multi-tenant (MT)
+XSOAR Enterprise Dev tenant
+An additional 31 days of hot storage for XSOAR Enterprise incidents beyond the 180 days in the base license. Price
+XSOAR Full User - Named user that can be sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter (Enterprise, Ent
+Hosted Cortex XSOAR upgrade to large prod server with 36 vCPU/72 GB RAM with scale of 10k incidents per day an
+XSOAR MSSP Dev tenant
+An additional 30 days of hot storage for XSOAR MSSP incidents beyond the 180 days in the base license. Price per t
+Cortex XSOAR SOAR Multitenant for Enterprises. Sold with 2 users
+Cortex XSOAR Tenant Audit User for MSSP
+Cortex XSOAR Tenant USER for MSSP Enterprise Customers
+Cortex XSOAR TIM Multitenant for Enterprises. Sold with 2 users$250,000.00 Subscription (B)
+$250,000.00 Subscription (B)
+$40,000.00 Subscription (B)
+$125,000.00 Subscription (B)
+$125,000.00 Subscription (B)
+$25,000.00 Subscription (B)
+$12,500.00 Subscription (B)
+$125,000.00 Subscription (B)
+$50,000.00 Subscription (B)
+$125,000.00 Subscription (B)
+$25,000.00 Subscription (B)
+$6,000.00 Subscription (B)
+$250,000.00 Subscription (B)
+$25,000.00 Subscription (B)
+$20,000.00 Subscription (B)
+$2,500.00 Subscription (B)
+$20,000.00 Subscription (B)
+$8,000.00 Subscription (B)
+$20,000.00 Subscription (B)
+$2,500.00 Subscription (B)
+$125,000.00 Subscription (B)
+$6,000.00 Subscription (B)
+$16,600.00 Subscription (B)
+$125,000.00 Subscription (B)Subscription Expanse Xpanse PAN-EXP-BHV
+Subscription Expanse Xpanse PAN-EXP-EXPND
+Subscription Expanse Xpanse PAN-EXP-EXPND
+Subscription Expanse Xpanse PAN-EXP-EXPND
+Subscription Expanse Xpanse PAN-EXP-ILI-SAA
+Subscription Expanse Xpanse PAN-EXP-ILI-US
+Subscription Expanse Xpanse PAN-EXP-LINK-D
+Subscription Expanse Xpanse PAN-EXP-MS-IA
+Subscription Expanse Xpanse PAN-EXP-MS-IL
+Subscription Expanse Xpanse PAN-EXP-TP-AS
+Subscription Expanse Xpanse PAN-EXP-EXPND
+Subscription Expanse Xpanse PAN-EXP-EXPND
+Subscription Expanse Xpanse PAN-EXP-ILI-XPBehavior Module Add-on for Expander. This item is priced annually.
+Expander web-based subscription platform, includes basic Customer Success. This item is priced annually.
+Assets Under Management (AUM). Assets to be monitored by the Expander platform. This item is priced annually.
+Expander web-based subscription platform license for Managed Security Service Providers. This SKU is a prerequis
+Internet Landscape Intelligence web-based subscription platform. This item is priced annually.
+Cortex Xpanse Internet Landscape Intelligence user seat.
+Expander Link Platform Credits. This item is priced per credit.
+Internet Asset Enumeration. Custom Cyber Research services, related to analytical findings for gov’t peculiar offeri
+Internet Landscape Intelligence. Expanse-delivered analytic insights about assets on the public Internet, including t
+Add-on SKU that provides 30-day visibility into a Third parties’ attack surface activity delivered via Expander.
+Active Response module (Automation First Remediation). This will be a flat percentage (20%) of the Expander List P
+Attack Surface Testing module. This will be a flat percentage (30%) of the Expander List Price (Platform + AUM). W
+Cortex Xpanse Internet Landscape Intelligence XPLORE data add-on. Unit price is $0.45 per $1 of ILI platform and uPER PANW QUOTESubscription (B)
+$60,000.00 Subscription (B)
+$7.00 Subscription (B)
+$60,000.00 Subscription (B)
+$200,000.00 Subscription (B)
+$30,000.00 Subscription (B)
+$10,000.00 Subscription (B)
+PER PANW QUOTESubscription (B)
+PER PANW QUOTESubscription (B)
+$6,000.00 Subscription (B)
+PER PANW QUOTESubscription (B) 0
+PER PANW QUOTESubscription (B) 0
+PER PANW QUOTESubscription (B) 0Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-CASB
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-COLO-CONNECT-10G
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-DLP
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-IOT
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-APP-ACCL
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-BUSINESS-PRM
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-ENTERPRISE
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-PRIVAPP
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-PVT-APPSEC
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-SAAS-INLINE
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-SCM-PRO
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-SLS
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-MU-ZTNA-SIG
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-APP-ACCL
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-BUSINESS-PRM
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-ENTERPRISE
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-INTERCONCT
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-PRIVAPP
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-PVT-APPSEC
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-SAAS-INLINE
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-SCM-PRO
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-NET-SLS
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-PRIV-APPS-SC-QTY
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-PRVLGED-RA
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SEB-UPG
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPACCL-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPACCL-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPACCL-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPACCL-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPACCL-50
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPSEC-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPSEC-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPSEC-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPSEC-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-APPSEC-50
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-IOT-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-IOT-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-IOT-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-IOT-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-IOT-50
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-PRIVAPP-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-PRIVAPP-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-PRIVAPP-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-PRIVAPP-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-PRIVAPP-50Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SAAS-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SAAS-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SAAS-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SAAS-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SAAS-50
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SCM-PRO-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SCM-PRO-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SCM-PRO-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SCM-PRO-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SCM-PRO-50
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SLS-1000
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SLS-25
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SLS-250
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SLS-2500
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SITE-SLS-50
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-TRAFFIC-REPLICA
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-XCES-DATA-TRANSFR
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-ZTNACONN-PR
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ENT-1000M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ENT-2500M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ENT-250M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ENT-25M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ENT-50M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-SWG-1000M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-SWG-2500M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-SWG-250M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-SWG-25M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-SWG-50M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ZTNA-1000M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ZTNA-2500M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ZTNA-250M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ZTNA-25M
+Subscription Prisma Access Prisma Access PAN-SASE-SITE-ZTNA-50M
+Subscription Miscellaneous Prisma Access CPAN-PRISMA-ACCESS-CHINA-LEVEL1
+Subscription CASB Prisma SASE PAN-AI-ACCESS-XPrisma Access NG-CASB add-on, includes SaaS Security Inline, DLP Inline, SaaS Security API, DLP API, SSPM and AI A
+Prisma Access Colo-Connect add-on includes the number of Colo-Connect links that can be used with the service co
+Prisma Access DLP, includes Data Loss Prevention for Prisma Access, Standard Success Plan per user per year
+Prisma Access IoT add-on, includes IoT security for network, and standard success per unit per year
+The App Acceleration add-on per user delivers best in class performance through Prisma Access. It improves each u
+Prisma Access User SWG Edition includes outbound internet security for users, premium security subscription, wor
+Prisma Access User Enterprise Edition includes private app access and outbound internet security for users, premiu
+Prisma Access Private App Access User add-on provides access to service connections and ZTNA connectors functio
+Prisma Access Private App Security add-on provides app specific protection for private applications against advanc
+Prisma Access MU SaaS Inline add-on, includes SaaS Inline Security for Prisma Access Mobile Users, Standard Succe
+Strata Cloud Manager with AIOps and ADEM subscription for Prisma Access Mobile Users, includes Strata Logging S
+Strata Logging Service subscription for Prisma Access Mobile Users. Includes 1 year of retention. Price per user.
+Prisma Access User ZTNA Edition includes private app access for users with Adv. Threat Prevention and Adv WildFi
+The App Acceleration add-on for RN delivers best in class performance through Prisma Access. It improves each us
+Prisma Access Net SWG Edition includes outbound internet security for network, premium security subscription, w
+Prisma Access Net Enterprise Edition includes private app access and outbound internet security for network, prem
+Prisma Access Net Interconnect add-on includes secure remote network to remote network and mobile users to re
+Prisma Access Private App Access RN add-on provides access to service connections and ZTNA connectors function
+Prisma Access Private App Security add-on provides app specific protection for private applications against advanc
+Prisma Access NET SaaS Inline add-on, includes SaaS Inline Security for Prisma Access Network, Standard Success P
+Strata Cloud Manager with AIOps and ADEM subscription for Prisma Access Remote Networks, includes Strata Logg
+Strata Logging Service subscription for Prisma Access Remote Networks. Includes 1 year of retention. Price per Mb
+Prisma Access Private App Access Service Connection Quantity add-on includes the number of additional service co
+Prisma Access Privileged Remote Access (PRA) add-on includes browser-based access to non-web apps such as RDP
+Prisma Access Secure Enterprise Browser Add-on to Prisma Access includes the Secure Enterprise Browser for Inte
+The App Acceleration add-on for site, bandwidth up to 1 Gbps, delivers best in class performance with Prisma Acce
+The App Acceleration add-on for site, bandwidth up to 25 Mbps, delivers best in class performance with Prisma Ac
+The App Acceleration add-on for site, bandwidth up to 250 Mbps, delivers best in class performance with Prisma A
+The App Acceleration add-on for site, bandwidth up to 2.5 Gbps, delivers best in class performance with Prisma Ac
+The App Acceleration add-on for site, bandwidth up to 50 Mbps, delivers best in class performance with Prisma Ac
+Prisma Access Private App Security add-on for site, bandwidth up to 1 Gbps, provides app specific protection for pr
+Prisma Access Private App Security add-on for site, bandwidth up to 25 Mbps, provides app specific protection for
+Prisma Access Private App Security add-on for site, bandwidth up to 250 Mbps, provides app specific protection fo
+Prisma Access Private App Security add-on for site, bandwidth up to 2.5 Gbps, provides app specific protection for
+Prisma Access Private App Security add-on for site, bandwidth up to 50 Mbps, provides app specific protection for
+Prisma Access IoT add-on for Site, bandwidth up to 1 Gbps, includes IoT security for network, and standard success
+Prisma Access IoT add-on for Site, bandwidth up to 25 Mbps, includes IoT security for network, and standard succe
+Prisma Access IoT add-on for Site, bandwidth up to 250 Mbps, includes IoT security for network, and standard succ
+Prisma Access IoT add-on for Site, bandwidth up to 2.5 Gbps, includes IoT security for network, and standard succe
+Prisma Access IoT add-on for Site, bandwidth up to 50 Mbps, includes IoT security for network, and standard succe
+Prisma Access Private App Access Site add-on, for sites bandwidth up to 1 Gbps, provides access to service connect
+Prisma Access Private App Access Site add-on, for sites bandwidth up to 25 Mbps, provides access to service conne
+Prisma Access Private App Access Site add-on, for sites bandwidth up to 250 Mbps, provides access to service conn
+Prisma Access Private App Access Site add-on, for sites bandwidth up to 2.5 Gbps, provides access to service conne
+Prisma Access Private App Access Site add-on, for sites bandwidth up to 50Mbps, provides access to service connePrisma Access SaaS Inline add-on for Site, bandwidth up to 1 Gbps, includes SaaS Inline Security for Prisma Access
+Prisma Access SaaS Inline add-on for Site, bandwidth up to 25 Mbps, includes SaaS Inline Security for Prisma Acces
+Prisma Access SaaS Inline add-on for Site, bandwidth up to 250 Mbps, includes SaaS Inline Security for Prisma Acce
+Prisma Access SaaS Inline add-on for Site, bandwidth up to 2.5 Gbps, includes SaaS Inline Security for Prisma Acces
+Prisma Access SaaS Inline add-on for Site, bandwidth up to 50 Mbps, includes SaaS Inline Security for Prisma Acces
+Strata Cloud Manager with AIOps and ADEM for Prisma Access for Sites, bandwidth up to 1000 Mbps, includes Stra
+Strata Cloud Manager with AIOps and ADEM for Prisma Access for Sites, bandwidth up to 25 Mbps, includes Strata
+Strata Cloud Manager with AIOps and ADEM for Prisma Access for Sites, bandwidth up to 250 Mbps, includes Strat
+Strata Cloud Manager with AIOps and ADEM for Prisma Access for Sites, bandwidth up to 2500 Mbps, includes Stra
+Strata Cloud Manager with AIOps and ADEM for Prisma Access for Sites, bandwidth up to 50 Mbps, includes Strata
+Strata Logging Service subscription for Prisma Access for Sites 1 Gbps. Includes 1 year of retention
+Strata Logging Service subscription for Prisma Access for Sites 25 Mbps. Includes 1 year of retention
+Strata Logging Service subscription for Prisma Access for Sites 250 Mbps. Includes 1 year of retention
+Strata Logging Service subscription for Prisma Access for Sites 2.5 Gbps. Includes 1 year of retention
+Strata Logging Service subscription for Prisma Access for Sites 50 Mbps. Includes 1 year of retention
+Prisma Access Traffic Replication add-on provides a copy of the traffic that is traversing Prisma Access including sta
+Prisma Access Excess Data Transfer add-on includes 1TB of aggregate data transfer, and standard success per unit
+Prisma Access ZTNA Connector add-on allows for unlimited apps
+Prisma Access Site Enterprise Edition includes private app and premium internet security for site, bandwidth up to
+Prisma Access Site Enterprise Edition includes private app and premium internet security for site, bandwidth up to
+Prisma Access Site Enterprise Edition includes private app and premium internet security for site, bandwidth up to
+Prisma Access Site Enterprise Edition includes private app and premium internet security for site, bandwidth up to
+Prisma Access Site Enterprise Edition includes private app and premium internet security for site, bandwidth up to
+Prisma Access Site SWG Edition includes outbound internet security for network, bandwidth up to 1 Gbps, premium
+Prisma Access Site SWG Edition includes outbound internet security for network, bandwidth up to 2.5 Gbps, premi
+Prisma Access Site SWG Edition includes outbound internet security for network, bandwidth up to 250 Mbps, prem
+Prisma Access Site SWG Edition includes outbound internet security for network, bandwidth up to 25 Mbps, premi
+Prisma Access Site SWG Edition includes outbound internet security for network, bandwidth up to 50 Mbps, premi
+Prisma Access Site ZTNA Edition includes private app access for site, up to 1 Gbps, premium security of Adv TP, Adv
+Prisma Access Site ZTNA Edition includes private app access for site, up to 2.5 Gbps, premium security of Adv TP, A
+Prisma Access Site ZTNA Edition includes private app access for site, up to 250 Mbps, premium security of Adv TP,
+Prisma Access Site ZTNA Edition includes private app access for site, up to 25 Mbps, premium security of Adv TP, A
+Prisma Access Site ZTNA Edition includes private app access for site, up to 50 Mbps, premium security of Adv TP, A
+Prisma Access China base functionality, licensed and operated by Digital China Cloud. Can only work with Panoram
+AI Access Security for Prisma Access and Next-Generation Firewall, 1 User, Includes visibility, controls, data loss pre$140.00 Subscription (B)
+$125,000.00 Subscription (B)
+$35.00 Subscription (B)
+$45.00 Subscription (B)
+$75.00 Subscription (B)
+$110.00 Subscription (B)
+$175.00 Subscription (B)
+$70.00 Subscription (B)
+$40.00 Subscription (B)
+$20.00 Subscription (B)
+$75.00 Subscription (B)
+$5.00 Subscription (B)
+$120.00 Subscription (B)
+$75.00 Subscription (B)
+$110.00 Subscription (B)
+$175.00 Subscription (B)
+$35.00 Subscription (B)
+$70.00 Subscription (B)
+$40.00 Subscription (B)
+$20.00 Subscription (B)
+$75.00 Subscription (B)
+$10.00 Subscription (B)
+$100,000.00 Subscription (B)
+$100.00 Subscription (B)
+$120.00 Subscription (B)
+$75,000.00 Subscription (B)
+$1,875.00 Subscription (B)
+$18,750.00 Subscription (B)
+$187,500.00 Subscription (B)
+$3,750.00 Subscription (B)
+$40,000.00 Subscription (B)
+$1,000.00 Subscription (B)
+$10,000.00 Subscription (B)
+$100,000.00 Subscription (B)
+$2,000.00 Subscription (B)
+$45,000.00 Subscription (B)
+$1,125.00 Subscription (B)
+$11,250.00 Subscription (B)
+$112,500.00 Subscription (B)
+$2,250.00 Subscription (B)
+$70,000.00 Subscription (B)
+$1,750.00 Subscription (B)
+$17,500.00 Subscription (B)
+$175,000.00 Subscription (B)
+$3,500.00 Subscription (B)$20,000.00 Subscription (B)
+$500.00 Subscription (B)
+$5,000.00 Subscription (B)
+$50,000.00 Subscription (B)
+$1,000.00 Subscription (B)
+$75,000.00 Subscription (B)
+$1,875.00 Subscription (B)
+$18,750.00 Subscription (B)
+$187,500.00 Subscription (B)
+$3,750.00 Subscription (B)
+$10,000.00 Subscription (B)
+$250.00 Subscription (B)
+$2,500.00 Subscription (B)
+$25,000.00 Subscription (B)
+$500.00 Subscription (B)
+$100.00 Subscription (B)
+$250.00 Subscription (B)
+$70.00 Subscription (B)
+$140,000.00 Subscription (B)
+$350,000.00 Subscription (B)
+$35,000.00 Subscription (B)
+$3,500.00 Subscription (B)
+$7,000.00 Subscription (B)
+$88,000.00 Subscription (B)
+$220,000.00 Subscription (B)
+$22,000.00 Subscription (B)
+$2,200.00 Subscription (B)
+$4,400.00 Subscription (B)
+$96,000.00 Subscription (B)
+$240,000.00 Subscription (B)
+$24,000.00 Subscription (B)
+$2,400.00 Subscription (B)
+$4,800.00 Subscription (B)
+PER PANW QUOSubscription (B) 0
+$60.00 Subscription (B)Subscription Subscription Credits Cloud NGFW - A
+Subscription Subscription Credits Cloud NGFW
+Subscription Subscription Credits Software NGFWPAN-CLOUD-NGFW-AWS-CONTRACT
+PAN-CLOUD-NGFW-CR
+PAN-SOFTWARE-NGFW-CRCloud NGFW for AWS Credits (AWS SaaS Contract; 1 unit equals 100 credits); Credits can be used towards deployin
+Cloud NGFW Credits to deploy Cloud NGFW for AWS & Azure with AddOns (CDSS, Panorama Mgmt, SCM Mgmt &
+Software NGFW Credits to deploy AI Runtime Security, VM-Series, CN-Series, Subscription Services, Strata Cloud M$9,461.00 Subscription (B)
+$94.61 Subscription (B)
+$207.00 Subscription (B)Subscription EBP EBP PAN-PRISMA-ACCESS-STANDALONE-S
+Subscription Prisma Access Prisma Access PAN-PRISMA-ACCESS-SEB-UPGPrisma Access Secure Enterprise Browser Standalone includes the Secure Enterprise Browser for Internet/SaaS app
+Prisma Access Secure Enterprise Browser Add-on to Prisma Access includes the Secure Enterprise Browser for Inte$120.00 Subscription (B)
+$120.00 Subscription (B)Subscription Subscription CreditsSoftware NGFWPAN-SOFTWARE-NGFW-CSoftware NGFW Credits to deploy AI Runtime Security, VM-Series, CN-Series, Subscription Services $207.00Subscription (B)

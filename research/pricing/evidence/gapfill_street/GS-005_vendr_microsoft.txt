@@ -1,0 +1,10 @@
+Capture: javascript innerText extracts via Claude in Chrome, 2026-12-07
+URL: https://www.vendr.com/marketplace/microsoft
+--- excerpts (verbatim) ---
+$69,158 Avg Contract Value | 722 Deals handled | 9.77% Avg Savings
+Median buyer pays $69,158 per year. Based on data from 269 purchases, with buyers saving 10% on average.
+Median: $69,158  $17,760 Low  $446,471 High   (vendor-wide Microsoft, not Defender-specific)
+"Microsoft 365 E5: $57.00 per user/month (annual commitment). Adds advanced security (Defender, ...)"
+"Microsoft 365 E3 ($36/user/month list)"
+"Features like Advanced eDiscovery, Advanced Audit, Microsoft Defender for Endpoint, and Azure Sentinel are often sold separately. These can add $5-$20+ per user/month or consumption-based fees."
+No Defender for Endpoint P1/P2 street price found on page.

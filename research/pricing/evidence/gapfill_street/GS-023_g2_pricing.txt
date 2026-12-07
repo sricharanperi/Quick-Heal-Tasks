@@ -1,0 +1,10 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+https://www.g2.com/products/crowdstrike-falcon-endpoint-protection-platform/pricing
+ "CrowdStrike Falcon Endpoint Protection Platform offers 1 pricing edition, starting at $26,000." / "Basic — $26,000 / Flat Rate Per Year" / "*Pricing information is supplied by the software provider or retrieved from publicly accessible pricing materials."
+https://www.g2.com/products/sentinelone-singularity-endpoint/pricing
+ "SentinelOne Singularity Endpoint offers 5 pricing editions, starting at $179.99." / "Singularity Enterprise — $179.99 / Usage Based Per Month" / "Singularity Commercial — $229.99 / Usage Based Per Month"  [NOTE: G2 unit label "per month" is wrong vs vendor page per endpoint per YEAR; G2 also labels $179.99 as Enterprise whereas vendor labels it Complete (S1-003)]
+https://www.g2.com/products/trendai-vision-one/pricing  (redirected from trend-vision-one)
+ "TrendAI Vision One By TrendAI 4.7/5 (255) ... Last updated: July 28, 2026 ... TrendAI Vision One offers a free trial. Information about TrendAI Vision One pricing, plan availability, and costs is not listed on G2 by the vendor."
+https://www.g2.com/products/seqrite/pricing
+ "Seqrite offers 1 pricing edition, starting at $6,000." / "Basic — $6,000 / Per Year" / "Under 100 students = $6k  101-200 students = $8k  > 200 students = $10k"  [NOTE: student-count tiers suggest this is a different 'Seqrite' (education product) or mis-entered vendor data - treat with caution]
+https://www.g2.com/products/seqrite-endpoint-security/pricing -> "Not Found"

@@ -1,0 +1,137 @@
+                                        Crowdstrike
+                                        DoD ESI BPA Reference Guide
+
+                                                        Contract Vitals:
+
+           Contract Holder:             Carahsoft Technology Corp.
+           Contract Number:             N66001-24-A-0048
+           Period of Performance:       5/3/2024 - 7/14/2029
+           GSA Contract:                47QSWA18D008F | View GSA Contract Details >
+           Awarded Products:            Mirrors Carahsoft’s OEM Offering on GSA Contract (47QSWA18D008F)
+           BPA Pricing:                 ESI Catalog Discount from GSA = 2.4%
+           Ordering Guide:              https://www.esi.mil/Agreement?agreementID=157&resellerID=3
+
+                                    Note: All final pricing is negotiated ”per Opportunity”
+
+
+            LICENSING CATEGORY                         PORTFOLIO CATEGORY                                   PRODUCT LINE
+
+ Software Subscription                        Managed Detection and Response with             Falcon Complete
+                                              Threat Intelligence
+
+ Software Subscription                        Next-Generation SIEM                            Falcon NG-SIEM
+
+
+ Software Subscription                        IT Hygiene                                      Falcon Discover
+
+
+ Software Subscription                        Identity Threat Protection                      Falcon Identity Protection
+
+
+ Software Subscription                        Incident Response Services                      Falcon IR Retainer
+
+
+ Software Subscription                        IT Support                                      Falcon Express/Essential Support
+
+
+
+
+                                            Contractor / Vendor Information
+
+CONTRACTS MANAGER                                                  SALES CONTACTS (REQUEST A QUOTE)
+
+  POC:        Rob Trimber | Contracts Manager                          POC:     Matt Ingram
+  Phone:      703-673-3577                                             Phone:   703-871-8598
+  Email:      rob.trimber@carahsoft.com                                Email:   Matt.Ingram@carahsoft.com
+
+                                                                   SALES CONTACTS (ALTERNATE)
+Address +     Carahsoft Technology Corp.
+                                                                       POC:     Bryan Jenkins
+Remit To:     11493 Sunset Hills Rd., Suite 100
+              Reston, VA 20190                                         Phone:   703-871-8576
+              (703) 871-8500                                           Email:   Bryan.Jenkins@carahsoft.com
+
+
+            CAGE: 1P3C5        DUNS: 08-836-5767            TIN: 52-2189693       Business Size: Other than Small
+
+
+
+ COMPREHENSIVE INFORMATION ON THIS CONTRACT INCLUDING ORDERING OFFICER RESPONSIBILITIES AND ORDERING PROCESS MAY BE
+        FOUND IN THE “DOD ESI ORDERING GUIDE”, AVAIL ABLE DIRECTLY THROUGH CARAHSOFT OR REFER TO W W W.ESI.MIL
+                                                   ESI Program Office Points of Contact
+
+                          CONTRACTING OFFICE                                                    SOFTWARE PRODUCT MANAGER (SPM)
+
+
+           PROCURING CONTRACTING OFFICER (CPO)                                             SOFTWARE PRODUCT MANAGER (SPM)
+
+              POC:       Becky Helm                                                          POC:       Jessica D. Huey
+              Phone:     619-776-7223                                                        Phone:     (619) 244 - 5054
+              Email:     rebecca.l.helm2.civ@us.navy.mil                                     Email:     jessica.d.huey.civ@us.navy.mil
+
+           ALTERNATE POINT OF CONTACT                                                      ALTERNATE POINT OF CONTACT
+
+              POC:       Jorge Ocegueda                                                      POC:       Rino Ortega
+              Phone:     858-898-7096                                                        Phone:     619-578-4453
+              Email:     jorge.l.ocegueda.civ@us.navy.mil                                    Email:     rino.j.ortega.civ@us.navy.mil
+
+
+                                                                                                                                  CAGE        BUSINESS
+       AUTHORIZED DEALER                   DEALER POC                 PHONE                           EMAIL
+                                                                                                                                  CODE          SIZE
+
+     Blackwood                       Tim Hall                      410-267-1904        tim.hall@blackwood.ai                     7P918
+
+     ThunderCat                      Kevin Sieve                   703-674-0267        ksieve@thundercattech.com                 50WM7
+
+     ASC3ND                          Sarn Bien-Aime                301-538-3177        SARN@ASC3NDTECH.COM                       9FLG7
+
+     FCN                             Cheryl Ashe                   703-980-5580        DodESI@fcnit.com                          0WU14
+
+     Guidepoint                      Eugene Casaus                 (240) 888-4142      eugene.casaus@guidepointsecurity.com      7ZG55
+
+
+
+
+                                                            Additional Information
+
+ESI Value-Add:                                                                    ESI General Ordering Process:
+1.      The EA is open for ordering by the “DoD Departments and                   1.   Customer looks for available offerings on ESI first before any
+        Agencies” on a world-wide basis. “Departments and Agencies”                    other procurement vehicles;
+        are defined by the 48 Code of Federal Regulations, Section
+                                                                                  2.   Then, the customer adheres to their agency policies on whether
+        202.101. In addition, “DoD or Agencies” includes the Intelligence
+                                                                                       they have to solicit competition for the opportunity amongst ESI
+        Community (IC) and the U.S. Coast Guard. For the purposes of
+                                                                                       contractors, or if they can justify a sole source
+        this EA, a DoD component is defined as follows: The Office of
+        the Secretary of Defense (OSD), the Military Departments, the                  •     Note: if Carahsoft is the only contractor with the offerings on
+        Chairman of the Joint Chiefs of Staff, the Unified Combatant                         the BPA, they would purchase from us and it is justifiable.
+        Commands, the Inspector General of the Department of Defense              3.   Carahsoft will provide pricing and/or statement of work in
+        (DoD IG), the Defense Agencies, the DoD Field Activities, the                  response to the customer’s requirement
+        U. S. Coast Guard, Intelligence Communities (IC) and Foreign
+        Military Sales (FMS) with a Letter of Authorization. If this EA is        4.   Customer will evaluate proposal(s) and award after writing an
+        co-branded with GSA and is an OMB Designated Best in Class                     ordering document with the respective agency KO.
+        vehicle, it is open to all United States Federal Agencies.
+2.      DFARS 208.74 requires authorized software buyers and requiring            DoD Components Authorized for ESI:
+        officials to review the DoD ESI website for DoD inventory or              •    Office of the Secretary of Defense (OSD)
+        availability of an existing DoD ESI agreement before pursuing             •    Military Components
+        another acquisition method.
+                                                                                  •    Chairman of the Joint Chiefs of Staff
+3.      GSA-approved items may be added to a EA call/delivery order for
+                                                                                  •    Unified Combatant Commands
+        quoting purposes and shall be clearly labeled on the Quote as
+        “GSA”. GSA items may be quoted without restriction, so long as            •    Inspector General of the Department of Defnese (DoD IG)
+        they fall under the EA scope.                                             •    Defense Agencies
+4.      Open Market items (i.e. not in the EA catalog) may be added to            •    DoD Field Activities
+        a EA call/delivery order for quoting purposes and shall be clearly        •    U.S. Coast Guard
+        labeled on the Quote as “Open Market”. The percentage of Open
+                                                                                  •    Intelligence Communities
+        Market items sold to EA-approved items must follow the micro
+        purchase threshold.                                                       •    Foreign Military Sales (FMS) with a Letter of Authorization
+
+
+
+      COMPREHENSIVE INFORMATION ON THIS CONTRACT INCLUDING ORDERING OFFICER RESPONSIBILITIES AND ORDERING PROCESS MAY BE
+             FOUND IN THE “DOD ESI ORDERING GUIDE”, AVAIL ABLE DIRECTLY THROUGH CARAHSOFT OR REFER TO W W W.ESI.MIL
+

@@ -1,0 +1,16 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8defender%20for%20endpoint&db=0&searchType=0
+Mfr part | from $ | Description
+CFQ7TTC0J1GB-3-P1Y|$35.18|Defender for Endpoint P1 P1Y Annual (Per Tenant Min: 1, Max: 10000000)- 12 Month Term
+CFQ7TTC0LGV0-1-P1Y|$60.99|Defender for Endpoint P2 P1Y Annual (Per Tenant Min: 1, Max: 10000000)- 12 Month Term
+CFQ7TTC0J1GB-5-P1Y|$23.70|Defender for Endpoint F1 P1Y Annual
+CFQ7TTC0J1GB-8-P1Y|$35.55|Defender for Endpoint P1 for GCC P1Y Annual ; -8-P1M $3.56 monthly
+CFQ7TTC0LGV0-3-P1Y|$61.61|Defender for Endpoint Server P1Y Annual ; -3-P1M $6.17 monthly
+CFQ7TTC0LGV0-11-P1Y|$61.61|Defender for Endpoint - GCC P1Y Annual ; -11-P1M $6.17
+AAN-58211|$11.06|Defender for Endpoint P2 - Per Each - 12 Month Term - Enterprise Agreement Required (unit ambiguous)
+7KB-00001|$4.64 / $4.73|Defender for Endpoint GCC, Subscription, VLA (per user per month)
+7JI-00001|$4.64 / $4.73|Defender for Endpoint Server GCC SubVL - EA Only Per user Per Month
+7K8-00001 / 7JB-00001|$6.03 / $6.15|Defender for Endpoint GCCH (user / server) per month
+8V1-00002 / 8V3-00001|$6.03 / $6.15|Defender for Endpoint DoD (user / server) per month
+AAS-73795|$30.86|Defender for Endpoint Plan 2 US NAT IL7 Sub
+Cross-ref: commercial list P1 $3.00 x12 = $36.00; P2 $5.20 x12 = $62.40 (MS register) -> GSA CSP P1 $35.18 = -2.3%; P2 $60.99 = -2.3%.

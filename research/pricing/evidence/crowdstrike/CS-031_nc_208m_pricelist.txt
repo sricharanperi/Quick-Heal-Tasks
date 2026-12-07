@@ -1,0 +1,147 @@
+                                                  ENDPOINT RESELLER PRICE LIST
+
+                                                  BROADCOM CA (SYMANTEC)
+Carahsoft (Broadcom CA, Inc. (Symantec)) Price List
+
+                               CARAHSOFT (BROADCOM CA, INC.) SYMANTEC PRICE LIST
+YEAR 4 - 5 COST                                                                                                  Subscription Pricing is Per Month
+ITEM #               QTY    UNIT           DESCRIPTION                                                                                    COST
+SESC-SES-SUB         1      per device     Endpoint Security Complete (Includes New SES/SEP Subscription), Hybrid Subscription            $78.13
+                                           License with Support, Per Device, 1Y
+DLP-ED-SUB           1      per device     Data Loss Prevention Endpoint Discover, Subscription License with Support, Managed             $8.54
+                                           Devices 1 YR
+DLP-EP-SUB           1      per device     Data Loss Prevention Endpoint Prevent, Subscription License with Support, Managed              $12.06
+                                           Devices 1 YR
+SES-SUB-1-99         1      per device     Endpoint Security Enterprise, Hybrid Subscription License with Support, 1-99 Devices, 1Y       $16.25
+SEE-SUB              1      per device     Endpoint Encryption, Subscription License with Support, Devices 1 YR                           $41.24
+SEP-SUB-1-99         1      per device     Endpoint Protection, Subscription License with Support, 1-99 Devices, 1Y                       $19.60
+
+Customization required/proposed            See Professional Services Section Below
+addressing specification:
+Additional modules required or proposed    See Professional Services Section Below
+addressing specifications:
+
+Technical and user documentation:          See Professional Services Section Below
+
+Installation/conversion/Integration/Tra    See Professional Services Section Below
+nsition Costs:
+
+Training including training                MSRP $100 per Training Credit, Training Materials are provided in training. Onsite, Virtual and
+materials:                                 Classroom Training is Available. There is specific training for each product. See Training
+TRNG-EDUCR-TRC, Education                  Courses for each product here: https://www.symantec.com/services/education-services/training-
+Training Credit                            courses
+Maintenance costs, to include, per year:   Maintenance Costs are included in the Subscription SKUS provided above
+
+Technical support/customer                 Essential Support is Provided in Each Subscription SKU. Technical Account Manager (TAM)
+service, per year:                         MSRP Pricing is $60K. TAMs are available for DLP, SEP, EDR, SEE.
+
+
+                                                                    Page 3 of 19
+                                               ENDPOINT RESELLER PRICE LIST
+Other costs, if any, (describe what     N/A
+these other costs are)*:
+
+                                                       PROFESSIONAL SERVICES
+
+                          Provide all inclusive (including travel costs) quoted hourly rates for Professional Services.
+
+ROLE                                             DESCRIPTION OF RESPONSIBILITIES                                          HOURLY RATE
+Solutions Enablement,     CON-SOL-TECH-EXPERT- HOURLY-EXP, Solutions Enablement and Project                               MSRP
+Project Management        Management Oversight, week- day, Hourly, Expenses Included,                                     $360/HR
+
+
+
+
+                                                                   Page 4 of 19
+                          SOPHOS
+SHI (Sophos) Price List
+
+
+
+
+                          Page 5 of 19
+SHI (Sophos) Price List (Continued)
+
+
+
+
+                             Page 6 of 19
+SHI (Sophos) Price List (Continued)
+
+
+
+
+                             Page 7 of 19
+SHI (Sophos) Price List (Continued)
+
+
+
+
+                             Page 8 of 19
+                     ENDPOINT RESELLER PRICE LIST
+
+SHI (Sophos) Price List (Continued)
+
+
+
+
+                                 Page 9 of 19
+                     TRELLIX (Formerly MCAFEE)
+
+SHI Trellix (Formerly McAfee) Price List
+
+
+
+
+                                Page 10 of 19
+SHI Trellix (Formerly McAfee) Price List (Continued)
+
+
+
+
+                                Page 11 of 19
+Page 12 of 19
+Carahsoft Trellix (Formerly McAfee) Price List
+
+
+
+
+                                  Page 13 of 19
+Carahsoft Trellix (Formerly McAfee) Price List (Continued)
+
+
+
+
+                                 Page 14 of 19
+Carahsoft Trellix (Formerly McAfee) Price List (Continued)
+
+
+
+
+                                 Page 15 of 19
+                               CROWDSTRIKE
+DLT (CrowdStrike) Price List
+
+
+
+
+                                 Page 16 of 19
+DLT (CrowdStrike) Price List (Continued)
+
+
+
+
+                                 Page 17 of 19
+SHI (CowdStrike) Price List
+
+
+
+
+                              Page 18 of 19
+PRESIDIO (CISCO) Price List
+
+
+
+
+                              Page 19 of 19
+

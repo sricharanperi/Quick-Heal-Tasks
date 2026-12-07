@@ -1,0 +1,16 @@
+Capture: javascript innerText via Claude in Chrome (not logged in), 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8crowdstrike%20falcon%20enterprise&db=0&searchType=0
+Format: Mfr part | "from $" lowest GSA price across sources | Description  (all "12 Month" terms)
+CS.AOW.SVC.T14|$ 20.23|Falcon Adversary OverWatch Endpoint - Tier 14-12 Month
+CS.AOW.SVC.T16|$ 17.49|Falcon Adversary OverWatch Endpoint - Tier 16-12 Month
+CS.AOW.SVC.T9|$ 36.77|Falcon Adversary OverWatch Endpoint - Tier 9-12 Month
+CS.XDRCONEMAIL.EXE.T15|$ 3.75|Falcon Insight XDR Email Connector, 90 day retention - Tier 15-12 Month
+CS.XDRCONID.EXS.T4|$ 9.57|Falcon Insight XDR Identity/SSO Connector, 60 day retention - Tier 4-12 Month
+CS.XDRCONEMAIL.EXS.T1|$ 12.83|Falcon Insight XDR Email Connector, 60 day retention - Tier 1-12 Month
+CS.HUMIOCFALC.SOLN24.T3|$ 83.58|CrowdStrike Falcon Long Term Repository Cloud (FLTR) - endpoints - 24 month retention
+Falcon Endpoint Protection Enterprise Bundle (CS.EPPENTBDL.SOLN):
+ T1 $206.58 | T3 $167.33 | T5 $135.55 | T8 $98.82 | T9 $88.93 | T10 $80.04 | T13 $58.34 | T15 $47.26 | T16 $42.53 | T17 $38.28
+Falcon Endpoint Protection Enterprise Flexible Bundle (CS.EPPENT.SOLN):
+ T1 $119.54 | T3 $96.82 | T4 $87.14 | T6 $70.58 | T7 $63.53 | T10 $46.32 | T12 $37.51 | T13 $33.76
+Detail links: CS.EPPENTBDL.SOLN.T1 gsin=11000087985991 ; CS.EPPENT.SOLN.T1 gsin=11000078744079 ; CS.EPPENTBDL.SOLN.T17 gsin=11000087986444
+Earlier search "crowdstrike falcon" (same date): CS.IRECON.SOLN.T1 "Crowdstrike Falcon Intelligence Recon Up to 5,000 Endpoints-12 Month" from $117,279.60 (2 sources); T3 up to 10,000 $224,785.89; T4 up to 15,000 $259,368.34; T5 up to 25,000 $298,085.64

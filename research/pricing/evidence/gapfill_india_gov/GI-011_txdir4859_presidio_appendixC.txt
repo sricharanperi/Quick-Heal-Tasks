@@ -1,0 +1,370 @@
+DocuSign Envelope ID: 8CED66C9-516D-45F9-A10C-AD10A72716DD
+                                                Presidio Networked Solutions Group, LLC
+                                                      APPENDIX C – PRICING INDEX
+                                                                 DIR-CPO-4859
+
+                                                                                                                          DIR Customer
+         BRAND           CATEGORY                                                        SUB-CATEGORY                     Discount % off
+                                                                                                                              MSRP
+
+
+                         Perpetual & Subscription Licenses All
+                                                                     Network Visibility, Riks and Compliance Firewall &
+         Algosec         product skus for Subscription Software &                                                            14.50%
+                                                                     Security Mgmt
+                         Software Licenses + Maintenance
+
+
+                         Hardware Appliance Maintenance              Network Visibility, Riks and Compliance Firewall &
+         Algosec                                                                                                             3.00%
+                         Renewals                                    Security Mgmt
+
+        Armis, Inc.      SaaS                                        IOT/OT Device Security                                  9.50%
+
+         Bitglass        SaaS                                        CASB & SASE                                             1.50%
+                                                                     Endpoint Security Software - VMWare Carbon Black
+      Carbon Black       SaaS                                        Security Platform Bundles ( SW Subscription +           8.00%
+                                                                     Production Support
+                                                                     Endpoint Security Software - VMWare Carbon Black
+      Carbon Black       SaaS                                                                                                6.00%
+                                                                     Security Platform
+                                                                     Endpoint Security Software -VMWare Carbon Black
+      Carbon Black       SaaS                                                                                                2.00%
+                                                                     Security Platform Renewals
+
+         Clumio          SaaS                                        Secure Cloud Backup                                     20.00%
+
+       Crowdstrike       SaaS                                        Endpoint Security Software                              15.00%
+
+       Cybereason        SaaS                                        Endpoint Security Software                              10.60%
+
+                                                                     Case Management, Orchestration / Automation,
+       Cyware Labs       SaaS                                                                                                10.00%
+                                                                     Information Sharing, Threat Intelligence Platform
+                         On-Premise SW / HW Appliance                SIEM, User & Entity Analytics
+        Exabeam                                                                                                              6.00%
+                         & SaaS                                      Security Orchestration
+                         HW / SW Appliance
+            F5                                                       Application & Content Security                          20.00%
+                         SaaS
+                         Hardware / Software Bundle
+            F5                                                       Application & Content Security                          10.00%
+                         Maintenance
+            F5           Application Deliver                         Application & Content Security                          10.00%
+            F5           Service and Support                         Application & Content Security                          10.00%
+            F5           Subscriptions                               Application & Content Security                          10.00%
+         Firemon         Manager and Automation                      Network Security Policy Management                      12.00%
+                         Security & Policy Management
+         Firemon                                                     Network Security Policy Management                      10.00%
+                         Controller
+                         Hardware
+                                                                     Network, Web App, EDR Security; SASE, SIEM, SOAR,
+         Fortinet        Software                                                                                            27.50%
+                                                                     UEBA; Cloud Security
+                         Cloud SaaS / Subscription Bundles
+
+                         SaaS & Software -FortiEDR, FortiSOAR,
+                         FortiWeb, WAFaaS,                           Network, Web App, EDR Security; SASE, SIEM, SOAR,
+         Fortinet                                                                                                            6.00%
+                         VM Subcriptions                             UEBA; Cloud Security
+                         FortiCWP
+
+                                                                     Network, Web App, EDR Security; SASE, SIEM, SOAR,
+         Fortinet        Forticare / and Renewals                                                                            17.00%
+                                                                     UEBA; Cloud Security
+DocuSign Envelope ID: 8CED66C9-516D-45F9-A10C-AD10A72716DD
+                                                 Presidio Networked Solutions Group, LLC
+                                                      APPENDIX C – PRICING INDEX
+                                                              DIR-CPO-4859
+
+                                                                                                                           DIR Customer
+         BRAND           CATEGORY                                                        SUB-CATEGORY                      Discount % off
+                                                                                                                               MSRP
+
+                                                                  Network, Web App, EDR Security; SASE, SIEM, SOAR,
+         Fortinet        Services, Training and Accessories                                                                   2.00%
+                                                                  UEBA; Cloud Security
+                                                                  Connected Security / Identitiy & Policy/Network
+         Juniper         Hardware/Software                        Management/Packet                                           35.00%
+                                                                  Optical/Routers/SDN/Security/Switches
+                                                                  Connected Security / Identitiy & Policy/Network
+         Juniper         Maintenance & Support                    Management/Packet                                           10.00%
+                                                                  Optical/Routers/SDN/Security/Switches
+                                                                  Connected Security / Identitiy & Policy/Network
+         Juniper         SaaS                                     Management/Packet                                           10.00%
+                                                                  Optical/Routers/SDN/Security/Switches
+                                                                  Security Awarness Training
+        Knowbe4          SaaS                                     Email Phishing Testing                                      5.00%
+                                                                  GRC Platform
+                                                                  Network Analytics -ACL Filtering, Data Plane policing,
+      Logic Monitor      Network Security                         Malware Filtering, Packet inspection,                       14.50%
+                                                                  DDoS Protection
+                                                                  Data & Device Security
+       LogRhythm         Hardware & Software Accessories                                                                      10.00%
+                                                                  SIEM Security Monitoring
+                                                                  Data & Device Security
+                                                                  SIEM Security Monitoring - LogRhythm Appliances,
+       LogRhythm         LogRythmPlatform & SaaS Services                                                                     14.50%
+                                                                  Perpetual Software, Subscription Software & Cloud
+                                                                  Services
+                         Software Perpetural and Subscription     Data & Device Security
+       LogRhythm                                                                                                              10.50%
+                         Renewals - Cloud SaaS                    SIEM Security Monitoring
+                         Software Perpetural and Subscription     Data & Device Security
+       LogRhythm                                                                                                              10.00%
+                         Renewal                                  SIEM Security Monitoring
+                                                                  Email Anti-Spam, Anti-Malware, Data & File Security -
+                                                                  Email Security, Internal Email Protection, Cyber
+        Mimecast         SaaS                                     Security Awareness Training, Email Continuity and           15.00%
+                                                                  Recovery, Archiving, large File and Secure Messaging,
+                                                                  Web Security
+
+        Mimecast         SaaS                                     Email Anti-Spam, Anti-Malware, Data & File Security         14.00%
+
+                                                                  Email Anti-Spam, Anti-Malware, Data & File Security
+        Mimecast         SaaS                                                                                                 5.25%
+                                                                  Renewal Sales all Product and SaaS Services
+
+                         Network Performance Monitoring
+        Netscout         DDoS                                     Network and Security Monitoring & Protection                21.00%
+                         Security Alerting
+                         Network Performance Monitoring
+                                                                  Network and Security Monitoring & Protection-
+        Netscout         DDoS                                                                                                 9.00%
+                                                                  Maintenance & Support
+                         Security Alerting
+                                                                  Data & File Security
+        Netskope         SaaS                                     Threat Alert & Monitoring- CASB, SaaS, SASE, Secure         18.00%
+                                                                  Access, Secure Web Gateway
+DocuSign Envelope ID: 8CED66C9-516D-45F9-A10C-AD10A72716DD
+                                                 Presidio Networked Solutions Group, LLC
+                                                      APPENDIX C – PRICING INDEX
+                                                              DIR-CPO-4859
+
+                                                                                                                           DIR Customer
+         BRAND           CATEGORY                                                      SUB-CATEGORY                        Discount % off
+                                                                                                                               MSRP
+
+                                                                  Identity & Theft Protection -Identity and Access
+          Okta           SaaS                                     Management                                                  9.20%
+                                                                  MFA, SSO, Identity Management
+                                                                  Network and Internet Security
+   Palo Alto Networks    Pan Hardware & Platform Licenses         Data and File Security                                      10.00%
+                                                                  Endpoint Protection
+                                                                  Network and Internet Security
+                                                                  Data and File Security
+   Palo Alto Networks    Subscription Licenses                                                                                12.00%
+                                                                  Endpoint Protection - Application Software
+                                                                  Subscription Licenses.
+                                                                  Network and Internet Security
+                                                                  Data and File Security
+                                                                  Endpoint Protection -Support Renewals and On-Site
+                         Support
+   Palo Alto Networks                                             Spare:                                                      10.00%
+                         PA Spares & Miscellaneous Products
+                                                                  - Support
+                                                                  - PA Firewalls
+                                                                  - CloudGenix ION
+     Recorded Future     SaaS                                     Threat AlertSoftware                                        2.00%
+
+                                                                  Secure Backup & Recover -Cloud Backup and
+         Rubrik          SaaS                                                                                                 10.00%
+                                                                  Recovery Services
+
+
+                                                                  Vendor IT Risk Scoring & Management Service -
+    Security Scorecard   SaaS                                     Automated Vendor IT Risk Monitoring and Scoring             5.00%
+                                                                  Service
+
+                                                                  Endpoint Security Software - Endpoint Protect,
+       SentinelOne       SaaS                                                                                                 10.00%
+                                                                  Control, Complete, Ranger,
+
+                                                                  Endpoint Security Software - Endpoint Protect,
+       SentinelOne       SaaS                                                                                                 7.00%
+                                                                  Control, Complete, Ranger Support
+
+       SentinelOne       SaaS                                     Endpoint Security Software -Vigliance MDR & TAM             5.00%
+
+                                                                  Monitoring Software Alerting - Cloud Native
+         SnykIO          SaaS                                                                                                 2.00%
+                                                                  Application Security Platform
+
+                                                                  Data & File Security - Data Discovery, Classification,
+       Stealthbits       Software                                                                                             4.00%
+                                                                  Policy Development
+
+                                                                  Endpoint Security
+         Tanium          Software                                 Vulnerability Management                                    4.00%
+                                                                  Bundled software: SaaS or subscription
+                                                                  Endpoint Security
+         Tanium          Software                                 Vulnerability Management                                    6.00%
+                                                                  Software, subscriptions and SaaS
+DocuSign Envelope ID: 8CED66C9-516D-45F9-A10C-AD10A72716DD
+                                                   Presidio Networked Solutions Group, LLC
+                                                        APPENDIX C – PRICING INDEX
+                                                               DIR-CPO-4859
+
+                                                                                                                              DIR Customer
+         BRAND           CATEGORY                                                       SUB-CATEGORY                          Discount % off
+                                                                                                                                  MSRP
+
+
+                                                                    Endpoint Security
+         Tanium          Software                                   Vulnerability Management - Appliance &                       2.00%
+                                                                    Maintenance Endpoint Management Software
+
+                                                                    Vulnerabitlity Management -
+                         VMS
+                                                                    Tenable IO Cloud
+         Tenable         SaaS                                                                                                    13.00%
+                                                                    Tenable Security Center
+                         Scanner
+                                                                    Tenable Nessus Scanner
+                                                                    Data & File Encryption
+                         PKI Key Management                         Software HSM hardware & Mgmt Software
+         Thales                                                                                                                  14.50%
+                         Data & File Encryption                     Transparent File and DB data Encryption
+                                                                    PKI Key Management
+
+                         PKI Key Management
+         Thales                                                     Data & File Encryption -Maintenance and Support              5.00%
+                         Data & File Encryption
+                         Password Mgmt                              Privileged Access Mgmt -Secret Server & Privileged
+        Thycotic                                                                                                                 5.25%
+                         User Auditing                              Manager Software
+                         Password Mgmt
+        Thycotic                                                    Privileged Access Mgmt / Maintenance & Support               3.00%
+                         User Auditing
+                                                                    Security Policy Management / Price book Categories: I
+          Tufin          Firewall Policy                                                                                         4.00%
+                                                                    &X
+                                                                    Security Policy Management / Price book Categories:
+          Tufin          Firewall Policy                                                                                         2.00%
+                                                                    II, III, XI
+                                                                    Security Policy Management / Price book Categories:
+          Tufin          Firewall Policy                                                                                         4.00%
+                                                                    IX
+                         Data Classification                        Data & File Security - All Varonis product families &
+         Varonis                                                                                                                 8.50%
+                         Policy Mgmt                                OS Platforms - All Product & Bundles
+
+                         Data Classification                        Data & File Security - All Varonis product families &
+         Varonis                                                                                                                 5.00%
+                         Policy Mgmt                                OS Platforms - All Software Subscription & Support
+
+                                                                    Threat AlertSoftware - All Software Subscription &
+        Veracode         Web App Security Testing                                                                                5.00%
+                                                                    Suppor
+                         Internet Access Edition
+                                                                    Communication Security Systems - Annual
+                         Private Access Edition
+         Zscaler                                                    subscription to Zscaler Internet ZIA, ZPA, ZS, ZT, ZSC       10.00%
+                         Zero Trust Edition
+                                                                    edition licenses purchased off of Zscaler's Price Book.
+                         Secure Cloud
+                                                                  SERVICES
+                                                                    Professional services, technical support, and training
+         Algosec         Professional Services & Training                                                                        2.00%
+                                                                    SKUs
+                                                                    Professional services, technical support, and training
+          Armis          Professional Services & Training                                                                        0.50%
+                                                                    SKUs
+                                                                    Professional services, technical support, and training
+         Bitglass        Professional Services & Training                                                                        2.00%
+                                                                    SKUs
+                                                                    Packaged Professional services, and training SKUs
+  Carbon Black VMWare    Professional Services & Training.                                                                       2.00%
+DocuSign Envelope ID: 8CED66C9-516D-45F9-A10C-AD10A72716DD
+                                                 Presidio Networked Solutions Group, LLC
+                                                      APPENDIX C – PRICING INDEX
+                                                               DIR-CPO-4859
+
+                                                                                                                            DIR Customer
+         BRAND           CATEGORY                                                         SUB-CATEGORY                      Discount % off
+                                                                                                                                MSRP
+
+                                                                      Professional service SKUs
+       Crowdstrike       Professional Services Remote Installation                                                             2.00%
+
+       Crowdstrike       Training LMS & Credits                       Training SKUs                                            6.00%
+       Crowdstrike       Extended Support                             Technical Support SKUs                                   2.00%
+       Cybereason        Implementation & Training                    Professional support service SKUs                        2.50%
+       Cybereason        Implementation & Training                    Professional support service SKUs                        2.50%
+       Cyware Labs       Professional Services & Training             Training, Support, and Professional Service SKUs         10.00%
+                         Professional Services Deployment,            Professional support service SKUs
+        Exabeam                                                                                                                2.00%
+                         Support & Training.
+            F5           Prepaid Deployment Services                  Professional support service SKUs                        10.00%
+            F5           Packaged Training.                           Professional support service SKUs                        10.00%
+         Firemon         Prepaid Deployment Services                  Professional support service SKUs                        2.00%
+         Firemon         Packaged Training.                           Professional support service SKUs                        2.00%
+                                                                      Category D & I Professional Services, Training, and
+         Fortinet        Professional Services, Support & Training.                                                            2.00%
+                                                                      Accessory SKUs
+         Fortinet        Services T&E                                 Category J service SKUs                                  2.00%
+         Juniper         Professional Services, Training              Professional Services listed in Service Catalog          10.00%
+         Juniper         Custom Advanced Services                     Custom call for quote                                    10.00%
+      Logic Monitor      Professional Deployment Services             Professional support service SKUs                        10.00%
+       LogRhythm         Professional Services                        Training and Professional delivery service SKUs          10.00%
+       LogRhythm         Professional Services Renewal                Training and Professional delivery service SKUs          10.00%
+        Mimecast         Professional Services                        Education, management and implementation                 4.00%
+        Netscout         Professional Services                        Training and Deployment services                         5.00%
+        Netskope         Professional Services                        Training and Deployment services                         2.50%
+          Okta           Professional Services                        Training and Deployment services                         2.50%
+                                                                      EDU Training SKUs & Fixed Scope PAN Consulting
+   Palo Alto Networks    Professional Services                                                                                 10.00%
+                                                                      SKUs.
+   Presidio Networked
+                         Senior Solution Engineer                     PS-SVC-TM                                                5.00%
+        Solutions
+   Presidio Networked
+                         Cybersecurity Senior Architect               PS-SVC-CYB-TM (Principal)                                5.00%
+        Solutions
+   Presidio Networked
+                         Cybersecurity Senior GRC Advisor             PS-SVC-CYB-TM (Principal)                                2.00%
+        Solutions
+   Presidio Networked
+                         Cybersecurity Penetration Tester             PS-SVC-CYB-TM (Principal)                                7.00%
+        Solutions
+   Presidio Networked    Cybersecurity Incident Response Annual
+                                                                      SC-SVC-CYB-IR-FF                                         2.00%
+        Solutions        Retainer
+   Presidio Networked
+                         Senior Network Engineering Services          PS-SVC-TM-SNET                                           5.00%
+        Solutions
+   Presidio Networked
+                         Network Engineering Services                 PS-SVC-TM-NET                                            10.00%
+        Solutions
+   Presidio Networked
+                         vSOC MDR+ Security Remote Consulting PS-SVC-MDR-Analyst-TM                                            2.00%
+        Solutions
+   Presidio Networked
+                         vSOC MDR+ Security Remote Consulting PS-SVC-MDR-Engineer-TM                                           10.00%
+        Solutions
+                         Training and Professional Deployment         Professional support service SKUs
+     Recorded Future                                                                                                           1.00%
+                         Services
+         Rubrik          Professional Services & Training.            Professional support service SKUs                        10.00%
+DocuSign Envelope ID: 8CED66C9-516D-45F9-A10C-AD10A72716DD
+                                                Presidio Networked Solutions Group, LLC
+                                                      APPENDIX C – PRICING INDEX
+                                                             DIR-CPO-4859
+
+                                                                                                     DIR Customer
+         BRAND           CATEGORY                                                   SUB-CATEGORY     Discount % off
+                                                                                                         MSRP
+
+    Security Scorecard   Professional Services                   Professional support service SKUs      5.00%
+       SentinelOne       Professional Services & Training.       Professional support service SKUs      5.00%
+        Stealthbits      Professional Services & Training.       Professional support service SKUs      4.00%
+         Tanium          Professional Services & Training.       Professional support service SKUs      1.00%
+         Tenable         Professional Services                   Professional support service SKUs      10.00%
+          Thales         Training.                               Professional support service SKUs      2.50%
+          Thales         Professional Services                   Professional support service SKUs      2.50%
+         Thycotic        Professional Services & Training        Training                               5.00%
+         Thycotic        Professional Services & Training        Professional support service SKUs      4.00%
+         Varonis         Professional Services & Training        Professional support service SKUs      5.00%
+        Veracode         Professional Services & Training        Professional support service SKUs      4.00%
+          Zscaler        Professional Services & Training.       Professional support service SKUs      10.00%
+

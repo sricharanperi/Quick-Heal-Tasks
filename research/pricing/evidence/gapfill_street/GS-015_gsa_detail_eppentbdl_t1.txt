@@ -1,0 +1,6 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/catalog/product_detail?gsin=11000087985991
+CS.EPPENTBDL.SOLN.T1 | Manufacturer CROWDSTRIKE | Schedule/SIN MAS/511210 | Contractor Part Number 1133-1439
+$206.58EA | Compare Sources (2) | Sold and Shipped by DLT SOLUTIONS, LLC | Contract minimum order: $100.00
+Contract Number GS-35F-267DA (Ends: Apr 11, 2031)
+(No tier endpoint-range definition on the page.)

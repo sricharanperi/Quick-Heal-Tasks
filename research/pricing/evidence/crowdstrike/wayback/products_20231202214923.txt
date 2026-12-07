@@ -1,0 +1,199 @@
+Endpoint, Cloud & Identity Protection Products | CrowdStrike
+Choose a CrowdStrike Falcon bundle for your business
+Enterprise
+Small business
+Falcon
+Pro
+Annual price:
+$499.95*
+(Price includes the required minimum of 5 devices)
+Next-gen antivirus and threat intelligence for greater insight into your environment. Automated threat investigations accelerate alert, triage and response.
+Try free
+Buy now
+What you get:
+Next-gen antivirus
+i
+Protects against all types of threats, from malware and ransomware to sophisticated attacks, and deploys in minutes, immediately protecting your endpoints
+Device control
+i
+Provides the visibility and precise control required to enable safe usage of USB devices across your organization
+Integrated threat intelligence
+i
+Enriches the events and incidents detected by the CrowdStrike Falcon platform, automating intelligence so security operations teams can make better, faster decisions
+Firewall management
+i
+Delivers simple, centralized host firewall management, making it easy to manage and control host firewall policies
+CrowdStrike Marketplace
+i
+Access apps and integrations to manage risk and create your cybersecurity ecosystem
+Falcon
+Enterprise
+Annual price:
+$924.95*
+(Price includes the required minimum of 5 devices)
+Unify all security tools to provide a single source of truth: next-gen antivirus, EDR, XDR, managed threat hunting and integrated threat intelligence.
+Try free
+Buy now
+Get everything in Pro, plus:
+Endpoint detection and response
+i
+Delivers continuous, comprehensive endpoint visibility and automatically detects and intelligently prioritizes malicious activity to ensure nothing is missed and potential breaches are stopped
+Threat hunting
+i
+Partners you with a team of elite cybersecurity experts to hunt continuously within the Falcon platform for faint signs of sophisticated intrusions, leaving attackers nowhere to hide
+Falcon
+Elite
+Annual price:
+Contact sales for pricing
+Integrated endpoint and identity protection, the expanded visibility of Falcon Insight XDR, unequaled threat-hunting and the added protection of identity security to stop every breach.
+Contact sales
+Get everything in Enterprise, plus:
+IT Hygiene
+i
+Identifies unauthorized accounts, devices, IoT/OT systems and applications anywhere in your environment in real time, enabling faster remediation to improve your overall security posture
+Identity protection
+i
+Enables hyper-accurate threat detection and real-time prevention of identity-based attacks by combining the power of advanced AI, behavioral analytics and a flexible policy engine to enforce risk-based conditional access
+#1 managed detection and response leader and pioneer
+Falcon
+Complete MDR
+24/7 expertise delivering managed detection and response across your endpoints, identities, cloud workloads, and XDR connectors.
+Contact sales
+Schedule a demo
+Consolidate security. Optimize outcomes. Maximize value.
+Falcon
+Flex
+Experience ultimate flexibility with frictionless access to the entire CrowdStrike portfolio. Deploy only what you need, when you need it, to reduce costs and deliver optimal security outcomes.
+Learn more
+Contact us
+Falcon
+Go
+Annual price:
+$299.95*
+(Price includes the required minimum of 5 devices)
+Build your cybersecurity strategy with next-gen antivirus protection, along with visibility and granular control over your devices.
+Try free for 15 days
+Buy now
+What you get:
+Next-gen antivirus
+i
+Protects against all types of threats, from malware and ransomware to sophisticated attacks, and deploys in minutes, immediately protecting your endpoints
+Device control
+i
+Provides the visibility and precise control required to enable safe usage of USB devices across your organization
+Express support
+i
+Available to assist small and medium businesses with installation and operational concerns
+Falcon
+Pro
+Annual price:
+$499.95*
+(Price includes the required minimum of 5 devices)
+Next-gen antivirus and threat intelligence for greater insight into your environment. Automated threat investigations accelerate alert, triage and response.
+Try free for 15 days
+Buy now
+Get everything in Go, plus:
+Integrated threat intelligence
+i
+Enriches the events and incidents detected by the CrowdStrike Falcon platform, automating intelligence so security operations teams can make better, faster decisions
+Firewall management
+i
+Delivers simple, centralized host firewall management, making it easy to manage and control host firewall policies
+#1 managed detection and response leader and pioneer
+Falcon
+Complete MDR
+24/7 expertise delivering managed detection and response across your endpoints, identities, cloud workloads, and XDR connectors.
+Schedule a meeting
+Schedule a demo
+Compare all CrowdStrike bundles
+Falcon
+Go
+Buy now
+Try free
+Falcon
+Pro
+Buy now
+Try free
+Falcon
+Enterprise
+Buy now
+Try free
+Falcon
+Elite
+Contact sales
+Falcon
+Complete MDR
+Contact sales
+Schedule demo
+Pricing
+Annual Price
+Price includes the required minimum of 5 devices
+$299.95/yr*
+$499.95/yr*
+$924.95/yr*
+Contact sales for pricing
+Contact sales for pricing**
+Falcon Modules
+Falcon Prevent
+Next-generation antivirus
+i
+Protects against all types of threats, from malware and ransomware to sophisticated attacks, and deploys in minutes, immediately protecting your endpoints
+Falcon Device Control
+USB device control
+i
+Provides the visibility and precise control required to enable safe usage of USB devices across your organization
+Add-on
+Falcon Firewall Management
+Host firewall control
+i
+Delivers simple, centralized host firewall management, making it easy to manage and control host firewall policies
+—
+—
+Falcon Intelligence
+Threat intelligence
+i
+Enriches the events and incidents detected by the CrowdStrike Falcon platform, automating intelligence so security operations teams can make better, faster decisions
+—
+Falcon Insight XDR
+Detection & response
+i
+Offers industry-leading endpoint detection and response (EDR) and extended detection and response (XDR) in a single solution, Falcon Insight XDR, and customers can easily expand from EDR to XDR using XDR connector packs.
+—
+—
+Falcon OverWatch
+Threat hunting
+i
+Partners you with a team of elite cybersecurity experts to hunt continuously within the Falcon platform for faint signs of sophisticated intrusions, leaving attackers nowhere to hide
+—
+—
+Falcon Discover
+IT hygiene
+i
+Identifies unauthorized accounts, devices, IoT/OT systems and applications anywhere in your environment in real time, enabling faster remediation to improve your overall security posture
+—
+—
+—
+Falcon Identity Protection
+Identity protection
+i
+Enables hyper-accurate threat detection and real-time prevention of identity-based attacks by combining the power of advanced AI, behavioral analytics and a flexible policy engine to enforce risk-based conditional access
+—
+—
+—
+Add-on
+Falcon Insight XDR
+Connector packs
+i
+Extends detection, investigation and response across your enterprise, easily synthesizing cross-domain telemetry from Falcon modules and third-party sources to activate extended capabilities from a single console
+—
+—
+Add-on
+Add-on
+Add-on
+CrowdStrike Services
+Express support
+Add-on
+Add-on
+*All prices listed are in US Dollars. All bundles require a minimum purchase of 5 devices. Purchases of Falcon Go are limited to a maximum of 100 devices.
+The free trial includes a free Falcon Pro subscription including Falcon Prevent, Falcon Device Control, Falcon Intelligence, and Falcon Firewall Management. At the end of your free trial your subscription and corresponding features will adjust to the bundle you selected upon checkout.
+**Falcon Complete offers continuous managed service monitoring and remediation of Falcon Device Control events at no additional cost to new and existing customers with actively deployed instances of Falcon Device Control; Falcon Device Control licenses must be purchased and deployed separately.

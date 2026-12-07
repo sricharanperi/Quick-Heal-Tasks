@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Seqrite Endpoint Platform | Endpoint security for Indian businesses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#DA343A;--red2:#C02128;--deep:#941A1D;--ink:#231F20;--g7:#5A5A5A;--g5:#6D6E70;--g2:#E4E4E4;--panel:#F4F4F4;--soft:#FBF1F1;--ok:#2E8540;--f:'Poppins',Montserrat,system-ui,sans-serif;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);color:var(--g7);background:#fff;font-size:16px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.2;font-weight:600}
+h1{font-size:50px;letter-spacing:-.5px}h2{font-size:36px}h3{font-size:22px}h4{font-size:17px}
+p{margin:0 0 14px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.red{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--f);padding:13px 24px;border-radius:8px;border:1.5px solid var(--red);cursor:pointer;transition:background .2s,color .2s,transform .2s;white-space:nowrap}
+.btn.solid{background:var(--red);color:#fff}.btn.solid:hover{background:var(--red2);border-color:var(--red2)}
+.btn.line{background:#fff;color:var(--red)}.btn.line:hover{background:var(--soft)}
+.btn.ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.sm{padding:8px 16px;font-size:13px}
+.link{color:var(--red);font-weight:600;display:inline-flex;gap:6px;align-items:center}.link:hover{text-decoration:underline}
+.eyebrow{font:600 13px var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:12px;display:block}
+.sec{padding:88px 0}.sec.grey{background:var(--panel)}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.lead{font-size:18px;max-width:720px;color:var(--g7)}
+.card{background:#fff;border-radius:var(--r);box-shadow:0 6px 26px rgba(35,31,32,.08);padding:28px}
+.grid{display:grid;gap:24px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.tick{list-style:none;padding:0;margin:0}.tick li{position:relative;padding-left:28px;margin-bottom:10px}
+.tick li:before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23DA343A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:24px;height:24px;stroke:var(--red);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+.top{background:var(--ink);color:#ddd;font-size:12.5px}
+.top .wrap{display:flex;justify-content:flex-end;gap:22px;padding-top:7px;padding-bottom:7px}
+.top a:hover{color:#fff}
+header.nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--g2);transition:box-shadow .2s}
+header.nav.scrolled{box-shadow:0 4px 18px rgba(0,0,0,.07)}
+header.nav .wrap{display:flex;align-items:center;height:76px;gap:28px}
+.logo img{height:30px;width:auto}
+.menu{display:flex;gap:4px;margin-left:12px;flex:1}
+.menu>div{position:relative}
+.menu>div>a{display:block;font:500 14.5px var(--f);color:var(--ink);padding:26px 12px;border-bottom:3px solid transparent}
+.menu>div>a:hover,.menu>div>a.on{color:var(--red);border-bottom-color:var(--red)}
+.mega{position:absolute;left:-20px;top:100%;width:720px;background:#fff;border-radius:0 0 16px 16px;box-shadow:0 18px 40px rgba(0,0,0,.12);padding:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
+.menu>div:hover .mega,.menu>div:focus-within .mega{opacity:1;visibility:visible;transform:none}
+.mega a{display:block;border-radius:12px;padding:14px;background:var(--panel)}
+.mega a:hover{background:var(--soft)}
+.mega b{display:block;color:var(--ink);font-size:15px}.mega small{display:block;font-size:12.5px;line-height:1.45;color:var(--g5);margin-top:4px}
+.mega .n{font:700 11px var(--f);letter-spacing:.12em;color:var(--red)}
+.mega .foot{grid-column:1/-1;display:flex;justify-content:space-between;font-size:13px;padding:4px 4px 0}
+.acts{display:flex;gap:10px;align-items:center}
+.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.burger i{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0}
+
+/* route transition */
+main>section.page{display:none}
+main>section.page.on{display:block;animation:pagein .45s ease both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#F7F7F7 100%)}
+.hero:before,.hero:after{content:"";position:absolute;width:420px;height:180px;pointer-events:none}
+.hero:before{left:-140px;top:30px;background:linear-gradient(115deg,transparent 0 30%,var(--red) 30% 36%,transparent 36% 44%,rgba(218,52,58,.15) 44% 62%,transparent 62%)}
+.hero:after{right:-160px;bottom:20px;background:linear-gradient(115deg,transparent 0 30%,var(--ink) 30% 33%,transparent 33% 40%,var(--red) 40% 46%,transparent 46%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:84px;position:relative;z-index:1}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{margin:20px 0 28px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:14px;color:var(--g5)}
+.facts span{display:flex;align-items:center;gap:8px}
+.facts span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red)}
+.screen{position:relative}
+.screen .frame{background:#fff;border-radius:16px;box-shadow:0 30px 70px rgba(35,31,32,.18);padding:10px;transform:perspective(1400px) rotateY(-6deg)}
+.screen .note{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.14);padding:14px 16px;width:250px;font-size:13px;line-height:1.45}
+.screen .note b{display:block;color:var(--ink);font-size:14px}
+.screen .note .bar{height:6px;border-radius:4px;background:var(--panel);margin-top:10px;overflow:hidden}.screen .note .bar i{display:block;height:100%;width:78%;background:var(--red)}
+
+/* proof strip */
+.proof{border-top:1px solid var(--g2);border-bottom:1px solid var(--g2);background:#fff}
+.proof .wrap{display:grid;grid-template-columns:auto repeat(4,1fr);gap:28px;align-items:center;padding-top:26px;padding-bottom:26px}
+.proof img{height:52px;width:auto}
+.proof div b{display:block;font:700 22px var(--f);color:var(--ink)}.proof div small{font-size:13.5px;color:var(--g5);line-height:1.4;display:block}
+
+/* situations */
+.sit a{display:flex;flex-direction:column;height:100%;transition:transform .25s,box-shadow .25s;border:1px solid transparent}
+.sit a:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(35,31,32,.12);border-color:#F3D3D4}
+.sit h3{margin-bottom:10px}.sit p{flex:1}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+.step{border-radius:var(--r);padding:26px 22px;color:#fff;position:relative;min-height:240px;display:flex;flex-direction:column}
+.step .n{font:600 12px var(--f);letter-spacing:.16em;opacity:.8}
+.step h3{color:#fff;font-size:26px;margin:6px 0 2px}
+.step .what{font:500 13px var(--f);opacity:.8;margin-bottom:12px}
+.step p{font-size:14.5px;line-height:1.55;flex:1;margin:0 0 14px}
+.step .pr{font:600 14px var(--f);border-top:1px solid rgba(255,255,255,.25);padding-top:12px}
+.s1{background:#3A3536}.s2{background:#6B2427}.s3{background:var(--deep)}.s4{background:var(--red)}
+.steps .step:not(:last-child):after{content:"";position:absolute;right:-14px;top:50%;width:10px;height:10px;border-top:2px solid var(--g5);border-right:2px solid var(--g5);transform:translateY(-50%) rotate(45deg)}
+.hybrid{margin-top:22px;display:flex;gap:18px;align-items:center;background:#fff;border-radius:14px;padding:16px 22px;border:1px dashed #E2B5B7}
+.tag{display:inline-block;font:700 11px var(--f);letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:6px;background:var(--red);color:#fff;white-space:nowrap}
+.tag.ink{background:var(--ink)}.tag.soft{background:var(--soft);color:var(--red)}
+
+/* dark band */
+.dark{background:radial-gradient(80% 120% at 85% 0%,#6a1216 0%,#2a1012 45%,#141011 80%);color:#d8d2d2}
+.dark h2,.dark h3,.dark h4{color:#fff}.dark .lead{color:#cfc7c7}
+.ev{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.pack{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4);color:var(--g7)}
+.pack .h{background:var(--red);color:#fff;padding:14px 18px;font:600 15px var(--f);display:flex;justify-content:space-between;align-items:center}
+.pack .h small{font-weight:500;opacity:.85}
+.pack .r{display:flex;justify-content:space-between;gap:14px;padding:13px 18px;border-bottom:1px solid #F1F1F1;font-size:14px}
+.pack .r b{color:var(--ink);text-align:right}.pack .r b.red{color:var(--red)}
+.pack .f{padding:14px 18px;display:flex;justify-content:space-between;align-items:center;background:#FAFAFA;font-size:13px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split.rev>div:first-child{order:2}
+
+/* india */
+.india{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 26px rgba(35,31,32,.08)}
+.india>div{background:#fff;padding:30px;border-right:1px solid var(--g2)}.india>div:last-child{border-right:0}
+.india b{display:block;font:700 30px var(--f);color:var(--red);line-height:1.1;margin-bottom:8px}
+
+/* stories */
+.story .sector{font:600 12px var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--g5)}
+.story h4{margin:6px 0 10px;font-size:19px}
+.story .uses{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px}
+.story .uses span{font-size:12px;background:var(--panel);border-radius:6px;padding:4px 9px;color:var(--ink)}
+
+/* report */
+.report{display:grid;grid-template-columns:220px 1fr auto;gap:36px;align-items:center;background:var(--panel);border-radius:var(--r);padding:30px 36px}
+.report img{border-radius:8px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+
+/* page head */
+.phead{background:linear-gradient(180deg,#F7F7F7,#fff);padding:64px 0 40px;position:relative;overflow:hidden}
+.phead:after{content:"";position:absolute;right:-150px;top:10px;width:440px;height:160px;background:linear-gradient(115deg,transparent 0 30%,var(--red) 30% 34%,transparent 34% 40%,var(--ink) 40% 41.5%,transparent 41.5% 46%,rgba(218,52,58,.15) 46% 62%,transparent 62%)}
+.crumb{font-size:13px;color:var(--g5);margin-bottom:16px}.crumb a:hover{color:var(--red)}
+.phead h1{font-size:44px;max-width:820px}.phead .lead{margin-top:16px}
+
+/* platform selector */
+.sel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:28px}
+.sel button{font:600 15px var(--f);text-align:left;border:1.5px solid var(--g2);background:#fff;border-radius:14px;padding:16px 18px;cursor:pointer;color:var(--ink);transition:.2s}
+.sel button small{display:block;font-weight:500;font-size:12.5px;color:var(--g5)}
+.sel button .k{font:700 11px var(--f);letter-spacing:.14em;color:var(--red)}
+.sel button.on{border-color:var(--red);background:var(--soft);box-shadow:0 8px 22px rgba(218,52,58,.12)}
+.panel{display:none;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.panel.on{display:grid;animation:pagein .4s ease}
+.panel .meta{display:flex;gap:28px;margin:18px 0 22px;flex-wrap:wrap}
+.panel .meta div small{display:block;font-size:12.5px;color:var(--g5)}.panel .meta div b{color:var(--ink);font-size:18px}
+.move{background:var(--panel);border-radius:12px;padding:14px 16px;font-size:14px;margin-top:6px}
+.move b{color:var(--ink)}
+
+table.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 26px rgba(35,31,32,.08)}
+table.cmp th{background:var(--ink);color:#fff;font-weight:600;padding:14px 16px;text-align:center}
+table.cmp th:first-child{text-align:left}
+table.cmp td{padding:12px 16px;border-bottom:1px solid #F0F0F0;text-align:center}
+table.cmp td:first-child{text-align:left;color:var(--ink)}
+table.cmp tr.grp td{background:var(--panel);font:600 12px var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--g5);text-align:left}
+.y{color:var(--red);font-weight:700}.na{color:#C9C9C9}
+
+.names{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.names div{background:#fff;border-radius:12px;padding:14px 16px;font-size:14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.names s{color:var(--g5)}.names b{color:var(--ink)}
+
+/* pricing */
+.toggle{display:inline-flex;background:var(--panel);border-radius:999px;padding:5px;margin:24px 0 8px}
+.toggle button{font:600 14px var(--f);border:0;background:transparent;padding:9px 20px;border-radius:999px;cursor:pointer;color:var(--g7)}
+.toggle button.on{background:#fff;color:var(--ink);box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch;margin-top:26px}
+.plan{background:#fff;border-radius:var(--r);border:1.5px solid var(--g2);padding:28px 24px;display:flex;flex-direction:column;position:relative}
+.plan.pick{border-color:var(--red);box-shadow:0 20px 44px rgba(218,52,58,.14)}
+.plan .badge{position:absolute;top:-13px;left:24px;background:var(--red);color:#fff;font:600 12px var(--f);padding:5px 12px;border-radius:999px}
+.plan .k{font:700 12px var(--f);letter-spacing:.14em;color:var(--red)}
+.plan h3{margin:4px 0 4px}.plan .for{font-size:14px;min-height:46px;line-height:1.45}
+.plan .price{margin:18px 0 4px;color:var(--ink)}
+.plan .price b{font:700 36px var(--f)}.plan .price span{font-size:14px;color:var(--g5)}.plan .price .per{display:block;margin-top:2px}.plan .price .fr{display:block;font-size:13px}
+.plan .gst{font-size:12.5px;color:var(--g5);margin-bottom:18px}
+.plan .tick{font-size:14.5px;flex:1;margin-bottom:22px}
+.plan .btn{justify-content:center}
+.plan .plus{font:600 13px var(--f);color:var(--ink);margin-bottom:10px}
+.buyrow{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.buyrow>div{border-radius:14px;padding:20px 24px;background:var(--panel);display:flex;gap:16px;align-items:flex-start}
+
+details{background:#fff;border-radius:14px;margin-bottom:10px;box-shadow:0 3px 14px rgba(35,31,32,.06)}
+details summary{list-style:none;cursor:pointer;padding:18px 22px;font:600 16px var(--f);color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";font:400 26px var(--f);color:var(--red);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details .a{padding:0 22px 18px;font-size:15px}
+
+/* compliance */
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rule{border-top:4px solid var(--red)}
+.rule b{display:block;font:700 34px var(--f);color:var(--ink);line-height:1.1;margin:6px 0}
+.rule small{font:600 12px var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--g5)}
+.count{display:flex;gap:14px;margin:22px 0 10px}
+.count div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 18px;min-width:96px;text-align:center}
+.count b{display:block;font:700 34px var(--f);color:#fff;line-height:1}.count small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#bbb}
+.check{max-width:820px;margin:0 auto}
+.q{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#fff;border-radius:14px;padding:16px 20px;margin-bottom:10px;box-shadow:0 3px 14px rgba(35,31,32,.06)}
+.q span{color:var(--ink);font-size:15.5px}
+.yn{display:flex;gap:6px;flex-shrink:0}
+.yn button{font:600 13px var(--f);border:1.5px solid var(--g2);background:#fff;border-radius:8px;padding:7px 16px;cursor:pointer;color:var(--g7)}
+.yn button.on.y1{background:var(--ok);border-color:var(--ok);color:#fff}
+.yn button.on.n1{background:var(--red);border-color:var(--red);color:#fff}
+.score{display:none;margin-top:18px;border-radius:var(--r);padding:26px 28px;background:var(--ink);color:#ddd}
+.score.on{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;animation:pagein .4s}
+.score .big{font:700 52px var(--f);color:#fff;line-height:1}
+.score h4{color:#fff;margin-bottom:6px}
+.score p{margin:0;font-size:14.5px}
+
+/* trial */
+.trial{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+form.tf{background:#fff;border-radius:var(--r);box-shadow:0 20px 50px rgba(35,31,32,.12);padding:32px}
+form.tf h3{margin-bottom:6px}
+form.tf label{display:block;font:500 13.5px var(--f);color:var(--ink);margin:16px 0 6px}
+form.tf input,form.tf select{width:100%;font:400 15px var(--f);padding:12px 14px;border:1.5px solid var(--g2);border-radius:10px;color:var(--ink);background:#fff}
+form.tf input:focus,form.tf select:focus{outline:none;border-color:var(--red)}
+form.tf .btn{width:100%;justify-content:center;margin-top:22px}
+form.tf .fine{font-size:12.5px;color:var(--g5);margin-top:12px;line-height:1.5}
+.done{display:none;text-align:center;padding:20px 0}
+.done.on{display:block;animation:pagein .4s}
+.done .okc{width:64px;height:64px;border-radius:50%;background:#EAF6EA;display:grid;place-items:center;margin:0 auto 16px}
+.tl{position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:#F0CFD0}
+.tl>div{position:relative;margin-bottom:24px}
+.tl>div:before{content:"";position:absolute;left:-30px;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--red)}
+.tl small{font:700 12px var(--f);letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+.tl h4{margin:2px 0 4px}.tl p{margin:0;font-size:15px}
+
+/* managed */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:f}
+.flow>div{position:relative}
+.flow>div .n{width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:14px}
+.flow small{display:block;font:600 12px var(--f);color:var(--red);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.sla{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sla>div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px}
+.sla b{display:block;font:700 40px var(--f);color:#fff;line-height:1.05;margin-bottom:8px}
+
+/* cta band */
+.ctaband{background:var(--red);color:#fff;border-radius:var(--r);padding:44px 48px;display:flex;justify-content:space-between;align-items:center;gap:30px;position:relative;overflow:hidden}
+.ctaband:after{content:"";position:absolute;right:-60px;top:-20px;width:360px;height:260px;background:linear-gradient(115deg,transparent 0 40%,rgba(255,255,255,.12) 40% 52%,transparent 52% 58%,rgba(0,0,0,.12) 58% 64%,transparent 64%)}
+.ctaband h2{color:#fff;font-size:30px}.ctaband p{margin:8px 0 0;color:#ffe3e4}
+.ctaband .btns{display:flex;gap:12px;position:relative;z-index:1}
+.ctaband .btn.solid{background:#fff;color:var(--red);border-color:#fff}
+.ctaband .btn.solid:hover{background:#FFF1F1}
+
+/* footer */
+footer{background:#141011;color:#a9a3a3;font-size:14px;padding:64px 0 28px;margin-top:0}
+footer .cols{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:28px}
+footer h5{color:#fff;font:600 14px var(--f);margin:0 0 14px;letter-spacing:.04em}
+footer ul{list-style:none;padding:0;margin:0}footer li{margin-bottom:9px}
+footer a:hover{color:#fff}
+footer .base{border-top:1px solid #2c2627;margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12.5px}
+footer .cert{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+footer .cert span{border:1px solid #3a3334;border-radius:6px;padding:4px 8px;font-size:11.5px}
+
+.mob{display:none}
+.hero .wrap>*,.grid>*,.split>*,.ev>*,.panel>*,.trial>*,.steps>*,.plans>*,.flow>*,.report>*{min-width:0}
+
+@media (max-width:1020px){
+  h1{font-size:38px}h2{font-size:29px}.phead h1{font-size:34px}
+  .menu,.acts .hide-m{display:none}.burger{display:block;margin-left:auto}
+  .hero .wrap,.ev,.split,.trial,.panel.on{grid-template-columns:1fr}
+  .split.rev>div:first-child{order:0}
+  .g3,.g4,.steps,.plans,.rules,.flow,.sla,.india,.sel,.names{grid-template-columns:1fr 1fr}
+  .proof .wrap{grid-template-columns:repeat(2,1fr)}
+  .report{grid-template-columns:140px 1fr}.report .btn{grid-column:1/-1}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .steps .step:after{display:none}
+  .screen .note{left:10px}
+  .mob.open{display:block}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}.sec{padding:60px 0}
+  h1{font-size:32px}.phead h1{font-size:29px}h2{font-size:25px}
+  .g2,.g3,.g4,.steps,.plans,.rules,.flow,.sla,.india,.sel,.names,.buyrow{grid-template-columns:1fr}
+  .india>div{border-right:0;border-bottom:1px solid var(--g2)}
+  .ctaband{flex-direction:column;align-items:flex-start;padding:32px 24px}.ctaband .btns{flex-wrap:wrap}
+  .score.on{grid-template-columns:1fr}
+  .q{flex-direction:column;align-items:flex-start}
+  .top{display:none}
+  .count div{min-width:0;flex:1;padding:12px 8px}
+  table.cmp{font-size:12.5px}table.cmp td,table.cmp th{padding:9px 8px}
+  .screen .frame{transform:none}.screen .note{position:static;margin-top:14px;width:auto}
+  .report{grid-template-columns:1fr}
+}
+.mob{position:fixed;inset:76px 0 0;background:#fff;z-index:49;padding:20px 24px;overflow:auto}
+.mob a{display:block;padding:14px 0;border-bottom:1px solid var(--g2);font:500 17px var(--f);color:var(--ink)}
+.mob .btn{margin-top:20px;width:100%;justify-content:center;color:#fff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><a href="#/managed/partner">Partners</a><a href="#/home/report">Threat report</a><a href="#/managed/talk">Support</a><a href="#/managed/talk">Contact sales</a></div></div>
+<header class="nav" id="hdr"><div class="wrap">
+  <a class="logo" href="#/" aria-label="Seqrite home"><img src="assets/logo-black.svg" alt="Seqrite"></a>
+  <nav class="menu">
+    <div><a href="#/platform" data-nav="platform">Platform</a>
+      <div class="mega">
+        <a href="#/platform/protect"><span class="n">STEP 1</span><b>Protect</b><small>Antivirus, firewall and device control on every laptop and server.</small></a>
+        <a href="#/platform/detect"><span class="n">STEP 2</span><b>Detect</b><small>See what got past, and keep the logs your auditor needs.</small></a>
+        <a href="#/platform/respond"><span class="n">STEP 3</span><b>Respond</b><small>One view across endpoints, email, network and cloud.</small></a>
+        <a href="#/platform/managed"><span class="n">STEP 4</span><b>Managed</b><small>Our analysts watch your alerts day and night.</small></a>
+        <div class="foot"><span>One agent. One console. Every step is a licence change.</span><a class="link" href="#/platform">How the platform works →</a></div>
+      </div></div>
+    <div><a href="#/pricing" data-nav="pricing">Pricing</a></div>
+    <div><a href="#/compliance" data-nav="compliance">CERT-In &amp; DPDP</a></div>
+    <div><a href="#/managed" data-nav="managed">Seqrite Managed</a></div>
+    <div><a href="#/" data-nav="stories" data-to="stories">Customers</a></div>
+  </nav>
+  <div class="acts"><a class="btn line sm hide-m" href="#/managed/incident">Under attack?</a><a class="btn solid sm hide-m" href="#/trial">Start free trial</a></div>
+  <button class="burger" aria-label="Menu" id="burger"><i></i><i></i><i></i></button>
+</div></header>
+<div class="mob" id="mob"><a href="#/platform">Platform</a><a href="#/pricing">Pricing</a><a href="#/compliance">CERT-In &amp; DPDP</a><a href="#/managed">Seqrite Managed</a><a href="#/managed/incident">Under attack?</a><a class="btn solid" href="#/trial">Start free trial</a></div>
+
+<main>
+
+<!-- ===================== HOME ===================== -->
+<section class="page" data-route="home">
+  <div class="hero"><div class="wrap">
+    <div>
+      <span class="eyebrow">Seqrite Endpoint Platform</span>
+      <h1>Endpoint security for companies that <em>don't have a security team</em></h1>
+      <p class="lead">Seqrite protects your laptops and servers, flags the attacks that get through, and from the Detect plan up, keeps the endpoint records CERT-In and DPDP reviews ask for. You can see the price before you talk to anyone.</p>
+      <div class="ctas"><a class="btn solid" href="#/trial">Start 30-day free trial</a><a class="btn line" href="#/pricing">See prices</a></div>
+      <div class="facts"><span>From ₹1,999 per device a year</span><span>No card for the trial</span><span>Your logs stay in India</span></div>
+    </div>
+    <div class="screen">
+      <div class="frame"><img src="assets/dashboard-xdr.svg" alt="Seqrite console showing incidents across endpoints"></div>
+      <div class="note"><b>Audit readiness: 78%</b>2 items left before your DPDP review. Log retention and access review are done.<div class="bar"><i></i></div></div>
+    </div>
+  </div></div>
+
+  <div class="proof"><div class="wrap">
+    <img src="assets/avtest-top-product-2025.png" alt="AV-TEST Top Product">
+    <div><b>18 / 18</b><small>AV-TEST score, February 2026 (Seqrite Endpoint Security)</small></div>
+    <div><b>30+ years</b><small>Building security software in Pune</small></div>
+    <div><b>35,000+</b><small>Quick Heal channel partners across India</small></div>
+    <div><b>265 million</b><small>Detections on Indian devices in one year, tracked by Seqrite Labs</small></div>
+  </div></div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow">Why people come to Seqrite</span><h2>Which of these sounds like you?</h2></div>
+      <div class="grid g3 sit" style="margin-top:44px">
+        <a class="card rv" href="#/managed"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M17 7v6M14 10h6"/></svg></div>
+          <h3>We don't have anyone watching for attacks</h3><p>Many mid-sized companies don't. Our analysts can watch your alerts around the clock and call you when something needs a decision.</p><span class="link">See Seqrite Managed →</span></a>
+        <a class="card rv" href="#/compliance"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div>
+          <h3>An audit or a client questionnaire is coming</h3><p>CERT-In wants incidents reported within 6 hours and logs kept in India for 180 days. DPDP wants proof of safeguards. We keep both ready to export.</p><span class="link">What your auditor will ask for →</span></a>
+        <a class="card rv" href="#/platform"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M12 8v5M12 16h.01"/></svg></div>
+          <h3>Our antivirus missed something</h3><p>Antivirus blocks most attacks, but not all of them. Detect records what happens on each device, so you can see how an attack started and stop it spreading.</p><span class="link">Compare the four steps →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec grey">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow">The Seqrite Endpoint Platform</span><h2>Four steps. One agent on every device.</h2>
+        <p class="lead" style="margin-top:14px">Start with Protect. When you need more, you switch on the next step from the same console. Nothing new to install.</p></div>
+      <div class="steps" style="margin-top:44px">
+        <a class="step s1 rv" href="#/platform/protect"><span class="n">STEP 1</span><h3>Protect</h3><span class="what">Endpoint protection</span><p>Blocks malware and ransomware, controls USB drives and apps, and patches known holes.</p><span class="pr">From ₹1,999 / device / year</span></a>
+        <a class="step s2 rv" href="#/platform/detect"><span class="n">STEP 2</span><h3>Detect</h3><span class="what">Endpoint detection and response</span><p>Records activity on each device, flags what looks wrong, and keeps a year of logs in India.</p><span class="pr">From ₹3,499 / device / year</span></a>
+        <a class="step s3 rv" href="#/platform/respond"><span class="n">STEP 3</span><h3>Respond</h3><span class="what">Extended detection and response</span><p>Joins endpoint, email, network and cloud signals into one incident, with SIA to explain it in plain English.</p><span class="pr">From ₹5,499 / device / year</span></a>
+        <a class="step s4 rv" href="#/platform/managed"><span class="n">STEP 4</span><h3>Managed</h3><span class="what">Managed detection and response</span><p>Seqrite analysts watch your console 24×7, contain threats, and draft your CERT-In report.</p><span class="pr">From ₹649 / device / month</span></a>
+      </div>
+      <div class="hybrid rv"><span class="tag">Already on Seqrite?</span><span>If you run our on-premise server, keep it. The XDR Connector links it to our cloud for detection and response, with no new hardware.</span><a class="link" href="#/platform/hybrid" style="margin-left:auto;white-space:nowrap">How it works →</a></div>
+    </div>
+  </section>
+
+  <section class="sec dark" id="evidence-home">
+    <div class="wrap ev">
+      <div class="rv">
+        <span class="eyebrow" style="color:#FF8A8E">Included from Detect upwards</span>
+        <h2>One export for your auditor</h2>
+        <p class="lead" style="margin-top:16px">The Compliance Evidence Pack collects what CERT-In and DPDP reviews ask for: incident reports, log retention, where your data is stored, and which safeguards are switched on. Most of it fills in from what Seqrite already records.</p>
+        <ul class="tick" style="margin:22px 0 28px;color:#e6dede"><li>A CERT-In incident report drafted inside the 6-hour window</li><li>Proof that your Seqrite security logs are kept in India for 180 days, or a year for DPDP</li><li>A safeguards map you can hand to your auditor or a client's security team</li></ul>
+        <a class="btn solid" href="#/compliance">See the Evidence Pack</a>
+      </div>
+      <div class="pack rv">
+        <div class="h"><span>Compliance Evidence Pack</span><small>Updated 6 min ago</small></div>
+        <div class="r"><span>CERT-In incident report</span><b class="red">Draft ready · 4 h 12 m left</b></div>
+        <div class="r"><span>Where logs are stored</span><b>India</b></div>
+        <div class="r"><span>Log retention</span><b>365 days</b></div>
+        <div class="r"><span>Disk encryption</span><b>412 of 418 devices</b></div>
+        <div class="r"><span>Admin access reviewed</span><b>2 Dec 2026</b></div>
+        <div class="f"><span>Last exported by Priya K., IT</span><span class="btn solid sm">Export PDF</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div class="rv"><img src="assets/xdr.png" alt="Seqrite XDR incident view" style="border-radius:16px;box-shadow:0 24px 50px rgba(35,31,32,.14)"></div>
+      <div class="rv">
+        <span class="eyebrow">Seqrite Managed</span>
+        <h2>No security team? Use ours.</h2>
+        <p class="lead" style="margin-top:16px">Seqrite Managed puts our analysts on your console, day and night. They sort real attacks from noise, isolate an infected laptop when needed, and call you only when something needs your decision.</p>
+        <ul class="tick" style="margin:20px 0 26px"><li>We start on critical alerts within 30 minutes, at any hour</li><li>Delivered with your Seqrite partner, so you keep one point of contact</li><li>Billed monthly. Stop with 30 days' notice.</li></ul>
+        <a class="btn solid" href="#/managed">How Seqrite Managed works</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec grey">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow">An Indian company, with data kept in India</span><h2>Your data stays in the country</h2></div>
+      <div class="india rv" style="margin-top:40px">
+        <div><b>India</b>Security logs and alert data from Seqrite cloud products are stored in Indian data centres.</div>
+        <div><b>6 hours</b>The CERT-In reporting window. Our incident report template follows the CERT-In format.</div>
+        <div><b>13 May 2027</b>When most DPDP Rules duties take effect, including security safeguards and breach reporting.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="stories">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow">Customers</span><h2>Who runs on Seqrite</h2><p class="lead" style="margin-top:14px">A few of the businesses that run Seqrite today.</p></div>
+      <div class="grid g3" style="margin-top:44px">
+        <div class="card story rv"><span class="sector">IT services</span><h4>InfoBeans</h4><p>Runs Seqrite cloud endpoint protection with data loss prevention, and uses Seqrite's XDR and managed service.</p><div class="uses"><span>Protect</span><span>Respond</span><span>Managed</span></div><a class="link" href="#/">What they said →</a></div>
+        <div class="card story rv"><span class="sector">Manufacturing</span><h4>POSCO IPPC</h4><p>POSCO's steel processing centre in Pune runs Seqrite Endpoint Protection on its endpoints.</p><div class="uses"><span>Protect</span></div><a class="link" href="#/">Read the story →</a></div>
+        
+        <div class="card story rv"><span class="sector">Manufacturing</span><h4>Fabtech</h4><p>Protects its endpoints with Seqrite Endpoint Protection.</p><div class="uses"><span>Protect</span></div><a class="link" href="#/">Read the story →</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0" id="report">
+    <div class="wrap">
+      <div class="report rv">
+        <img src="assets/india-cyber-threat-report-2026.png" alt="India Cyber Threat Report 2026 cover">
+        <div><span class="eyebrow">Seqrite Labs</span><h3 style="font-size:26px">India Cyber Threat Report 2026</h3><p style="margin-top:10px">265.52 million detections across more than 8 million Indian endpoints, from October 2024 to September 2025. Which sectors were hit, how, and what changed.</p></div>
+        <a class="btn line" href="#/">Download the report</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0"><div class="wrap"><div class="ctaband rv"><div><h2>Try Detect on your own devices</h2><p>30 days, up to 25 devices, no card. Your console arrives within 24 hours.</p></div><div class="btns"><a class="btn solid" href="#/trial">Start free trial</a><a class="btn ghost" href="#/pricing">See prices</a></div></div></div></section>
+</section>
+
+<!-- ===================== PLATFORM ===================== -->
+<section class="page" data-route="platform">
+  <div class="phead"><div class="wrap">
+    <div class="crumb"><a href="#/">Home</a> / Platform</div>
+    <h1>One agent. One console. <span class="red">Four steps you switch on when you need them.</span></h1>
+    <p class="lead">Seqrite cloud products share one Universal Agent and one console. Moving from Protect to Detect is a licence change, not a new project.</p>
+  </div></div>
+
+  <section class="sec" style="padding-top:40px" id="steps">
+    <div class="wrap">
+      <div class="sel" role="tablist">
+        <button class="on" data-step="protect"><span class="k">STEP 1</span>Protect<small>Endpoint protection</small></button>
+        <button data-step="detect"><span class="k">STEP 2</span>Detect<small>Detection and response</small></button>
+        <button data-step="respond"><span class="k">STEP 3</span>Respond<small>Extended detection (XDR)</small></button>
+        <button data-step="managed"><span class="k">STEP 4</span>Managed<small>Managed detection (MDR)</small></button>
+      </div>
+
+      <div class="panel on" data-panel="protect">
+        <div>
+          <h2>Protect</h2>
+          <div class="meta"><div><small>Replaces</small><b>Antivirus and device control</b></div><div><small>From</small><b>₹1,999 / device / year</b></div></div>
+          <p>Stops known malware and ransomware before it runs, and gives you control over what plugs in and what installs.</p>
+          <ul class="tick"><li>Anti-malware and anti-ransomware with backup and restore</li><li>Firewall, web filtering and email protection</li><li>USB and device control, application allow and block lists</li><li>Patch and vulnerability scanning</li><li>Asset inventory for every device</li></ul>
+          <div class="move"><b>When customers move up:</b> after the first incident antivirus didn't catch, or when an auditor asks for logs.</div>
+        </div>
+        <div><img src="assets/dashboard-epp-cloud.svg" alt="Seqrite Endpoint Protection console"></div>
+      </div>
+      <div class="panel" data-panel="detect">
+        <div>
+          <h2>Detect</h2>
+          <div class="meta"><div><small>Adds</small><b>Device activity recording</b></div><div><small>From</small><b>₹3,499 / device / year</b></div></div>
+          <p>Records what happens on every device: processes, logins, file changes, network connections. When something looks wrong, you can trace how it started and stop it on one device or all of them.</p>
+          <ul class="tick"><li>Everything in Protect</li><li>Behaviour-based detection mapped to MITRE ATT&amp;CK</li><li>Isolate a device or kill a process from the console</li><li>Logs stored in India for up to a year</li><li>Compliance Evidence Pack included</li></ul>
+          <div class="move"><b>When customers move up:</b> when alerts come from more than endpoints, or the team can't keep up with them.</div>
+        </div>
+        <div><img src="assets/dashboard-edr.svg" alt="Seqrite EDR console"></div>
+      </div>
+      <div class="panel" data-panel="respond">
+        <div>
+          <h2>Respond</h2>
+          <div class="meta"><div><small>Adds</small><b>Signals beyond the endpoint</b></div><div><small>From</small><b>₹5,499 / device / year</b></div></div>
+          <p>Brings in email, network, firewall and cloud signals and groups related alerts into one incident. SIA, our assistant, answers questions about each incident in plain English.</p>
+          <ul class="tick"><li>Everything in Detect</li><li>Connectors for firewalls, email and cloud services</li><li>Alerts grouped into incidents by GoDeep.AI</li><li>Playbooks that contain common attacks automatically</li><li>SIA: ask questions about any incident</li></ul>
+          <div class="move"><b>When customers move up:</b> when nobody is free to watch the console at night or on weekends.</div>
+        </div>
+        <div><img src="assets/dashboard-xdr.svg" alt="Seqrite XDR console"></div>
+      </div>
+      <div class="panel" data-panel="managed">
+        <div>
+          <h2>Managed</h2>
+          <div class="meta"><div><small>Adds</small><b>Seqrite analysts, 24×7</b></div><div><small>From</small><b>₹649 / device / month</b></div></div>
+          <p>Our analysts run the Respond console for you. They investigate alerts, contain threats, and draft the CERT-In report if an incident has to be reported.</p>
+          <ul class="tick"><li>Everything in Respond</li><li>We start on critical alerts within 30 minutes, any hour</li><li>Laptops isolated straight away; server actions and clean-up on your approval</li><li>Monthly report for management</li><li>Delivered with your Seqrite partner</li></ul>
+          <div class="move"><b>Good fit:</b> companies with an IT team but no one dedicated to security.</div>
+        </div>
+        <div><img src="assets/xdr.png" alt="Seqrite incident view" style="border-radius:14px;box-shadow:0 20px 40px rgba(35,31,32,.12)"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec grey" id="hybrid">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">For on-premise customers</span>
+        <h2>Keep your Seqrite server. Add the cloud steps on top.</h2>
+        <p class="lead" style="margin-top:16px">Many customers run Seqrite Endpoint Protection on their own server, and that's fine. The XDR Connector links it to the Seqrite cloud, so you can add detection and response without buying new hardware.</p>
+        <ul class="tick" style="margin-top:20px"><li>Your existing EPS server keeps running</li><li>Detection and response run in the Seqrite cloud, hosted in India</li><li>Move devices to the Universal Agent whenever you're ready</li></ul>
+      </div>
+      <div class="card rv">
+        <h4 style="margin-bottom:16px">How the two set-ups connect</h4>
+        <div style="display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center;font-size:14px">
+          <div style="background:var(--panel);border-radius:12px;padding:18px"><b style="color:var(--ink)">Your server</b><br>Seqrite EPS on-premise</div>
+          <div style="color:var(--red);font-weight:700">⟶<br><small style="font-size:11px">XDR Connector</small></div>
+          <div style="background:var(--soft);border-radius:12px;padding:18px"><b style="color:var(--ink)">Seqrite cloud</b><br>Detect · Respond · Managed</div>
+        </div>
+        <p style="font-size:14px;margin:16px 0 0">New devices can install the Universal Agent and report to the same console.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="compare">
+    <div class="wrap">
+      <div class="center rv"><h2>What each step includes</h2></div>
+      <div style="overflow-x:auto;margin-top:36px" class="rv">
+      <table class="cmp">
+        <tr><th>Feature</th><th>Protect</th><th>Detect</th><th>Respond</th><th>Managed</th></tr>
+        <tr class="grp"><td colspan="5">Prevention</td></tr>
+        <tr><td>Anti-malware, anti-ransomware, firewall</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Device, USB and application control</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Patch and vulnerability management</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr class="grp"><td colspan="5">Detection and response</td></tr>
+        <tr><td>Device activity recording and threat hunting</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Isolate device and kill process from the console</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Email, network and cloud connectors</td><td class="na">—</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>Incident grouping and playbooks</td><td class="na">—</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>SIA assistant</td><td class="na">—</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr class="grp"><td colspan="5">Compliance</td></tr>
+        <tr><td>Logs stored in India</td><td>90 days</td><td>365 days</td><td>365 days</td><td>365 days</td></tr>
+        <tr><td>Compliance Evidence Pack</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>CERT-In report template, filled in automatically</td><td class="na">—</td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td></tr>
+        <tr><td>CERT-In report checked and drafted by Seqrite analysts</td><td class="na">—</td><td class="na">—</td><td class="na">—</td><td class="y">✓</td></tr>
+        <tr class="grp"><td colspan="5">People</td></tr>
+        <tr><td>24×7 monitoring by Seqrite analysts</td><td class="na">—</td><td class="na">—</td><td class="na">—</td><td class="y">✓</td></tr>
+        <tr><td>Support</td><td>Partner + phone</td><td>Partner + phone</td><td>Priority</td><td>Named analyst</td></tr>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="sec grey">
+    <div class="wrap">
+      <div class="center rv"><h2>Looking for a product name you know?</h2><p class="lead" style="margin-top:12px">We've brought our endpoint products together under one platform. Here's where they went.</p></div>
+      <div class="names rv" style="margin-top:32px">
+        <div><s>Seqrite EPS / Endpoint Security</s><b>Protect</b></div>
+        <div><s>Seqrite EDR</s><b>Detect</b></div>
+        <div><s>Seqrite XDR · HawkkHunt</s><b>Respond</b></div>
+        <div><s>Seqrite MDR · HawkkWatch</s><b>Managed</b></div>
+        <div><s>HawkkEye</s><b>Centralized Security Management</b></div>
+        <div><s>EPS Cloud</s><b>Protect (cloud)</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec"><div class="wrap"><div class="ctaband rv"><div><h2>Not sure which step you need?</h2><p>Answer six questions and we'll tell you where you stand.</p></div><div class="btns"><a class="btn solid" href="#/compliance/check">Take the 2-minute check</a><a class="btn ghost" href="#/trial">Start free trial</a></div></div></div></section>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section class="page" data-route="pricing">
+  <div class="phead"><div class="wrap center">
+    <div class="crumb"><a href="#/">Home</a> / Pricing</div>
+    <h1 style="margin:0 auto">Prices in rupees, <span class="red">on the page</span></h1>
+    <p class="lead">Per device, per year. Buy Protect, Detect or Respond online for up to 100 devices, or through a Seqrite partner for any size.</p>
+    <div class="toggle" id="billing"><button class="on" data-bill="year">Yearly</button><button data-bill="month">Monthly</button></div>
+    <div style="font-size:13px;color:var(--g5)">Monthly billing is available on every plan.</div>
+  </div></div>
+
+  <section class="sec" style="padding-top:20px">
+    <div class="wrap">
+      <div class="plans">
+        <div class="plan"><span class="k">STEP 1</span><h3>Protect</h3><p class="for">Antivirus and device control for every laptop and server.</p>
+          <div class="price"><span class="fr">from</span><b data-y="1,999" data-m="179">₹1,999</b> <span class="per">/ device / year</span></div><div class="gst">+ GST · minimum 5 devices</div>
+          <ul class="tick"><li>Anti-malware and anti-ransomware</li><li>Firewall, web and email protection</li><li>Device and application control</li><li>Patch management</li><li>90 days of logs in India</li></ul>
+          <a class="btn line" href="#/trial">Buy online</a></div>
+        <div class="plan pick"><span class="badge">Recommended for CERT-In and DPDP</span><span class="k">STEP 2</span><h3>Detect</h3><p class="for">For companies that need to see what got through, and prove it to an auditor.</p>
+          <div class="price"><span class="fr">from</span><b data-y="3,499" data-m="319">₹3,499</b> <span class="per">/ device / year</span></div><div class="gst">+ GST · minimum 5 devices</div>
+          <div class="plus">Everything in Protect, plus:</div>
+          <ul class="tick"><li>Device activity recording</li><li>Isolate devices from the console</li><li>365 days of logs in India</li><li>Compliance Evidence Pack</li></ul>
+          <a class="btn solid" href="#/trial">Start free trial</a></div>
+        <div class="plan"><span class="k">STEP 3</span><h3>Respond</h3><p class="for">One view across endpoints, email, network and cloud.</p>
+          <div class="price"><span class="fr">from</span><b data-y="5,499" data-m="499">₹5,499</b> <span class="per">/ device / year</span></div><div class="gst">+ GST · minimum 25 devices</div>
+          <div class="plus">Everything in Detect, plus:</div>
+          <ul class="tick"><li>Email, network and cloud connectors</li><li>Incident grouping and playbooks</li><li>SIA assistant</li><li>Priority support</li></ul>
+          <a class="btn line" href="#/trial">Start free trial</a></div>
+        <div class="plan"><span class="k">STEP 4</span><h3>Managed</h3><p class="for">Our analysts watch your console day and night.</p>
+          <div class="price"><span class="fr">from</span><b data-y="6,999" data-m="649">₹6,999</b> <span class="per">/ device / year</span></div><div class="gst">+ GST · minimum 25 devices</div>
+          <div class="plus">Everything in Respond, plus:</div>
+          <ul class="tick"><li>24×7 monitoring and containment</li><li>Critical alerts picked up within 30 min</li><li>CERT-In report drafted for you</li><li>Monthly management report</li></ul>
+          <a class="btn line" href="#/managed">Talk to us</a></div>
+      </div>
+
+      <div class="buyrow">
+        <div><div class="ico" style="margin:0"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h11L21 8H7"/></svg></div><div><h4>Up to 100 devices: buy online</h4><p style="margin:4px 0 0;font-size:15px">Pay by card, UPI or net banking. GST invoice by email. Your console is ready within 24 hours.</p></div></div>
+        <div><div class="ico" style="margin:0"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c0-3 2.7-5 6-5s6 2 6 5M14 15.5c.6-.3 1.3-.5 2-.5 3.3 0 6 2 6 5"/></svg></div><div><h4>Any size: through a partner</h4><p style="margin:4px 0 0;font-size:15px">A Seqrite partner near you can install, configure and support it. Partner prices start from these list prices.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec grey">
+    <div class="wrap" style="max-width:860px">
+      <h2 class="center rv" style="margin-bottom:30px">Questions about pricing</h2>
+      <details><summary>What counts as a device?</summary><div class="a">Any laptop, desktop or server with the Seqrite agent installed. Mobile devices are licensed separately under Seqrite MDM.</div></details>
+      <details><summary>Are prices inclusive of GST?</summary><div class="a">No. GST at 18% is added at checkout and shown on your invoice.</div></details>
+      <details><summary>Can I move up a step in the middle of my subscription?</summary><div class="a">Yes. You pay the difference for the months left. The new features switch on in the same console, on the same agent.</div></details>
+      <details><summary>I bought Seqrite through a partner. Can I still see these prices?</summary><div class="a">Yes. These are our list prices. Your partner may offer a better price for larger orders, multi-year terms or bundles with installation.</div></details>
+      <details><summary>What happens when my trial ends?</summary><div class="a">Your console stays as it is for 7 days. Buy online or through a partner and nothing needs reinstalling. If you don't buy, the agent stops protecting and can be removed from the console.</div></details>
+      <details><summary>Where is my data stored?</summary><div class="a">Security logs and alert data from Seqrite cloud products are stored in data centres in India. <a class="link" href="#/compliance/data">Read more</a></div></details>
+    </div>
+  </section>
+  <section class="sec"><div class="wrap"><div class="ctaband rv"><div><h2>Try Detect free for 30 days</h2><p>Up to 25 devices. No card. Cancel by not buying.</p></div><div class="btns"><a class="btn solid" href="#/trial">Start free trial</a></div></div></div></section>
+</section>
+
+<!-- ===================== COMPLIANCE ===================== -->
+<section class="page" data-route="compliance">
+  <div class="phead"><div class="wrap">
+    <div class="crumb"><a href="#/">Home</a> / CERT-In &amp; DPDP</div>
+    <h1>What CERT-In and DPDP expect from you, <span class="red">and what Seqrite keeps ready</span></h1>
+    <p class="lead">CERT-In and DPDP overlap. Both want you to protect data, spot incidents and keep records that prove it. Here's what that means for your endpoints.</p>
+  </div></div>
+
+  <section class="sec" style="padding-top:40px">
+    <div class="wrap">
+      <div class="rules">
+        <div class="card rule rv"><small>CERT-In · 2022</small><b>6 hours</b><p style="margin:0">to report a cyber incident to CERT-In after you notice it.</p></div>
+        <div class="card rule rv"><small>CERT-In · 2022</small><b>180 days</b><p style="margin:0">of system logs, kept within India.</p></div>
+        <div class="card rule rv"><small>DPDP Rules · 2025</small><b>1 year</b><p style="margin:0">of logs that show who accessed personal data, as part of reasonable safeguards.</p></div>
+        <div class="card rule rv"><small>DPDP Act · 2023</small><b>₹250 crore</b><p style="margin:0">the maximum penalty for failing to take reasonable security safeguards.</p></div>
+      </div>
+      <p style="font-size:13px;color:var(--g5);margin-top:16px">Sources: CERT-In Directions of 28 April 2022 under Section 70B(6) of the IT Act; Digital Personal Data Protection Rules, 2025. This page is a summary, not legal advice.</p>
+    </div>
+  </section>
+
+  <section class="sec dark" id="evidence">
+    <div class="wrap ev">
+      <div class="pack rv">
+        <div class="h"><span>Compliance Evidence Pack</span><small>Export for: DPDP review</small></div>
+        <div class="r"><span>Incidents in period</span><b>3 · all closed</b></div>
+        <div class="r"><span>CERT-In reports filed</span><b>1 · filed in 3 h 40 m</b></div>
+        <div class="r"><span>Where logs are stored</span><b>India</b></div>
+        <div class="r"><span>Log retention</span><b>365 days</b></div>
+        <div class="r"><span>Encryption on devices</span><b>412 of 418</b></div>
+        <div class="r"><span>Access to personal-data systems</span><b>Logged · reviewed monthly</b></div>
+        <div class="f"><span>Signed and timestamped by Seqrite</span><span class="btn solid sm">Export PDF</span></div>
+      </div>
+      <div class="rv">
+        <span class="eyebrow" style="color:#FF8A8E">Compliance Evidence Pack</span>
+        <h2>The endpoint records your auditor asks for, in one export</h2>
+        <p class="lead" style="margin-top:16px">Seqrite already records the incidents, the logs and the device settings. The Evidence Pack turns them into the documents a CERT-In audit, a DPDP review or a client's security questionnaire asks for.</p>
+        <div class="grid g2" style="margin-top:24px;gap:18px">
+          <div><h4>Incident report</h4><p style="font-size:14.5px;margin:4px 0 0">Drafted in the CERT-In format as soon as an incident is confirmed. You review it and send it.</p></div>
+          <div><h4>Log retention proof</h4><p style="font-size:14.5px;margin:4px 0 0">Where logs are stored and for how long, for every device.</p></div>
+          <div><h4>Safeguards map</h4><p style="font-size:14.5px;margin:4px 0 0">Encryption, access control, logging and backup status mapped to DPDP's safeguards.</p></div>
+          <div><h4>One-click export</h4><p style="font-size:14.5px;margin:4px 0 0">A signed PDF for auditors, or a spreadsheet for client questionnaires.</p></div>
+        </div>
+        <p style="margin-top:20px;font-size:14px;color:#cfc7c7">Included in Detect, Respond and Managed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="data">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">Data location</span>
+        <h2>Where your security data lives</h2>
+        <p class="lead" style="margin-top:16px">Security logs, alerts and device data from Seqrite cloud products are stored in data centres in India.</p>
+        <ul class="tick" style="margin-top:20px"><li>Stored and backed up in India</li><li>90 days of logs on Protect, 1 year from Detect up</li><li>Quick Heal holds ISO 27001:2022, ISO 27701 and SOC 2 Type 2 certifications</li><li>On-premise deployment available if data can't leave your premises</li></ul>
+      </div>
+      <div class="card rv" style="text-align:center;padding:40px">
+        <svg viewBox="0 0 200 200" width="190" style="margin:0 auto"><circle cx="100" cy="100" r="90" fill="#FBF1F1"/><path d="M100 30c-26 0-46 20-46 46 0 34 46 90 46 90s46-56 46-90c0-26-20-46-46-46z" fill="#DA343A"/><circle cx="100" cy="76" r="18" fill="#fff"/></svg>
+        <h3 style="margin-top:14px">Stored in India</h3><p style="margin:6px 0 0">Stored and backed up in India</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec grey" id="check">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow">2-minute check</span><h2>How ready are you for a CERT-In or DPDP review?</h2><p class="lead" style="margin-top:12px">Six questions. Nothing is sent anywhere.</p></div>
+      <div class="check" style="margin-top:36px" id="qs">
+        <div class="q"><span>Is antivirus or endpoint protection installed on every company laptop and server?</span><div class="yn"><button class="y1">Yes</button><button class="n1">No</button></div></div>
+        <div class="q"><span>Could you report a cyber incident to CERT-In within 6 hours of noticing it?</span><div class="yn"><button class="y1">Yes</button><button class="n1">No</button></div></div>
+        <div class="q"><span>Do you keep system logs for at least 180 days, stored in India?</span><div class="yn"><button class="y1">Yes</button><button class="n1">No</button></div></div>
+        <div class="q"><span>Are company laptops encrypted?</span><div class="yn"><button class="y1">Yes</button><button class="n1">No</button></div></div>
+        <div class="q"><span>Does someone look at security alerts every day, including weekends?</span><div class="yn"><button class="y1">Yes</button><button class="n1">No</button></div></div>
+        <div class="q"><span>If an auditor asked tomorrow, could you show who accessed personal data last month?</span><div class="yn"><button class="y1">Yes</button><button class="n1">No</button></div></div>
+        <div class="score" id="score"><div class="big" id="sc">0/6</div><div><h4 id="sh"></h4><p id="sp"></p></div><a class="btn solid" id="sbtn" href="#/trial">Start free trial</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow" style="color:#FF8A8E">DPDP timeline</span>
+        <h2>Most DPDP duties start on 13 May 2027</h2>
+        <p class="lead" style="margin-top:14px">That includes security safeguards, breach reporting and data retention. MeitY has also consulted on shortening this timeline, so check for updates and start early.</p>
+        <div class="count" id="count"><div><b id="cd">0</b><small>days</small></div><div><b id="cw">0</b><small>weeks</small></div><div><b id="cm">0</b><small>months</small></div></div>
+      </div>
+      <div class="rv">
+        <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:28px">
+          <h4 style="margin-bottom:14px">Suggested order</h4>
+          <div class="tl" style="color:#d8d2d2">
+            <div><small>Now</small><h4>Cover every device</h4><p>Protect on every laptop and server. Find the ones you didn't know about.</p></div>
+            <div><small>Next quarter</small><h4>Turn on logging</h4><p>Detect, with logs kept in India for a year.</p></div>
+            <div style="margin-bottom:0"><small>Before May 2027</small><h4>Rehearse an incident</h4><p>Run a drill, export the Evidence Pack, and fix the gaps it shows.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ===================== TRIAL ===================== -->
+<section class="page" data-route="trial">
+  <div class="phead"><div class="wrap">
+    <div class="crumb"><a href="#/">Home</a> / Free trial</div>
+    <h1>Try Seqrite free for 30 days. <span class="red">No card, no sales call.</span></h1>
+    <p class="lead">Install on up to 25 devices and see what Seqrite finds on your own network.</p>
+  </div></div>
+  <section class="sec" style="padding-top:36px">
+    <div class="wrap trial">
+      <div>
+        <form class="tf" id="tf" novalidate>
+          <div id="formbody">
+            <h3>Start your trial</h3><p style="font-size:14.5px;margin:0">It takes about a minute.</p>
+            <label for="f1">Work email</label><input id="f1" type="email" placeholder="you@company.in" required>
+            <label for="f2">Company name</label><input id="f2" type="text" placeholder="Company Pvt. Ltd." required>
+            <label for="f3">Number of devices</label><select id="f3"><option>Under 50</option><option>50 to 250</option><option>250 to 1,000</option><option>More than 1,000</option></select>
+            <label for="f4">Mobile number</label><input id="f4" type="tel" placeholder="+91" required>
+            <button class="btn solid" type="submit">Start free trial</button>
+            <p class="fine">We'll set up a Detect console for you. Your partner details are optional; we'll ask once you're in. We won't call unless you ask us to.</p>
+          </div>
+          <div class="done" id="done">
+            <div class="okc"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#2E8540" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+            <h3>You're in</h3><p>We've sent a sign-in link to <b id="em"></b>. Your console will be ready within 24 hours, usually much sooner.</p>
+            <a class="link" href="#/platform">While you wait: how the platform works →</a>
+          </div>
+        </form>
+      </div>
+      <div>
+        <h3 style="margin-bottom:22px">What happens next</h3>
+        <div class="tl">
+          <div><small>Day 0</small><h4>Sign-in link by email</h4><p>Your Detect console, with default policies already on.</p></div>
+          <div><small>Day 1</small><h4>Install the agent</h4><p>Download one installer, or push it with your usual deployment tool. You can cover your first devices in under an hour.</p></div>
+          <div><small>Day 1–2</small><h4>Your first report</h4><p>What's unprotected, what's out of date, and anything suspicious already on your devices.</p></div>
+          <div><small>Day 7</small><h4>Your compliance score</h4><p>How close you are to CERT-In and DPDP readiness, and the two or three fixes that matter most.</p></div>
+          <div><small>Day 30</small><h4>Decide</h4><p>Buy online, buy through a partner, or let it lapse. Nothing to uninstall if you continue.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec grey">
+    <div class="wrap" style="max-width:860px">
+      <h2 class="center" style="margin-bottom:30px">Trial questions</h2>
+      <details><summary>Which step does the trial include?</summary><div class="a">Detect, which includes everything in Protect. You can switch on Respond during the trial from the console.</div></details>
+      <details><summary>Will it conflict with our current antivirus?</summary><div class="a">The installer finds most common antivirus products and offers to remove them. You can also run Seqrite on a few test devices first.</div></details>
+      <details><summary>Can a partner help us set it up?</summary><div class="a">Yes. Add your partner in the console and they can see and manage your trial. If you don't have one, we'll suggest a partner near you.</div></details>
+      <details><summary>What happens to our data if we don't buy?</summary><div class="a">Your trial data is deleted 30 days after the trial ends. You can ask us to delete it sooner.</div></details>
+    </div>
+  </section>
+</section>
+
+<!-- ===================== MANAGED ===================== -->
+<section class="page" data-route="managed">
+  <div class="phead"><div class="wrap">
+    <div class="crumb"><a href="#/">Home</a> / Seqrite Managed</div>
+    <h1>Our analysts watch your alerts around the clock, <span class="red">so your IT team doesn't have to.</span></h1>
+    <p class="lead">Seqrite Managed is our 24×7 detection and response service, run by Seqrite Labs analysts and delivered with your Seqrite partner.</p>
+    <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap"><a class="btn solid" href="#/managed/talk">Talk to us</a><a class="btn line" href="#/pricing">See prices</a></div>
+  </div></div>
+
+  <section class="sec" style="padding-top:40px">
+    <div class="wrap">
+      <div class="grid g3">
+        <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></div><h3>Who it's for</h3><p style="margin:10px 0 0">Companies with an IT team but no one whose full-time job is security. Usually 50 to 1,000 people.</p></div>
+        <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>What we do</h3><p style="margin:10px 0 0">Watch your alerts, investigate what's real, contain it, and tell you what happened in plain language.</p></div>
+        <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><h3>What you do</h3><p style="margin:10px 0 0">Approve bigger actions, like shutting down a server, and read a short monthly report.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec dark">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow" style="color:#FF8A8E">What we commit to</span><h2>Response times, written into your contract</h2></div>
+      <div class="sla" style="margin-top:40px">
+        <div class="rv"><b>30 min</b>We start on critical alerts within 30 minutes, at any hour, any day.</div>
+        <div class="rv"><b>2 hours</b>You get a call and a written summary within 2 hours of a confirmed incident.</div>
+        <div class="rv"><b>4 hours</b>If it must be reported, you get a draft CERT-In report within 4 hours, leaving time to file.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="incident">
+    <div class="wrap">
+      <div class="center rv"><span class="eyebrow">How an incident is handled</span><h2>From alert to closed, step by step</h2></div>
+      <div class="flow" style="margin-top:44px">
+        <div class="card rv"><div class="n">1</div><small>Minute 0</small><h4>An alert fires</h4><p style="font-size:14.5px;margin:6px 0 0">Say, a file on an accounts laptop starts encrypting shared folders.</p></div>
+        <div class="card rv"><div class="n">2</div><small>Within 30 min</small><h4>An analyst checks it</h4><p style="font-size:14.5px;margin:6px 0 0">They confirm it's ransomware and isolate the laptop from the network.</p></div>
+        <div class="card rv"><div class="n">3</div><small>Within 2 hours</small><h4>We call you</h4><p style="font-size:14.5px;margin:6px 0 0">What happened, what we stopped, and what we need you to approve.</p></div>
+        <div class="card rv"><div class="n">4</div><small>Within 4 hours</small><h4>Report and clean-up</h4><p style="font-size:14.5px;margin:6px 0 0">CERT-In report drafted. Clean-up and restore follow, with a written summary.</p></div>
+      </div>
+      <div class="card rv" style="margin-top:28px;display:flex;gap:20px;align-items:center;border:1.5px solid #F3D3D4;flex-wrap:wrap">
+        <span class="tag">Under attack now?</span><span style="flex:1;color:var(--ink)">Our incident team can help, whether or not you're a Seqrite customer.</span><a class="btn solid sm" href="#/managed/talk">Get help now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec grey" id="partner">
+    <div class="wrap split">
+      <div class="rv">
+        <span class="eyebrow">With your partner</span>
+        <h2>One point of contact, not two</h2>
+        <p class="lead" style="margin-top:16px">Seqrite Managed is delivered with Seqrite partners. Your partner handles installation, billing and on-site work. Our analysts handle the monitoring. You deal with the people you already know.</p>
+        <ul class="tick" style="margin-top:20px"><li>Billed monthly per device, through your partner or directly</li><li>Stop with 30 days' notice</li><li>Partners see the same console through the Seqrite MSSP portal</li></ul>
+      </div>
+      <div class="rv"><img src="assets/dashboard-xdr.svg" alt="Seqrite console" style="border-radius:16px;box-shadow:0 24px 50px rgba(35,31,32,.14);background:#fff;padding:8px"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="talk"><div class="wrap"><div class="ctaband rv"><div><h2>See if Seqrite Managed fits</h2><p>A 30-minute call with an analyst about your set-up.</p></div><div class="btns"><a class="btn solid" href="#/trial">Start free trial</a><a class="btn ghost" href="#/pricing">See prices</a></div></div></div></section>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><img src="assets/logo.svg" alt="Seqrite" style="height:28px;width:auto;margin-bottom:16px"><p style="font-size:13.5px;line-height:1.6;max-width:280px">Seqrite is the enterprise security brand of Quick Heal Technologies Limited, Pune.</p>
+      <div class="cert"><span>ISO 27001:2022</span><span>SOC 2 Type 2</span><span>ISO 9001:2015</span><span>AV-TEST certified</span></div></div>
+    <div><h5>Platform</h5><ul><li><a href="#/platform/protect">Protect</a></li><li><a href="#/platform/detect">Detect</a></li><li><a href="#/platform/respond">Respond</a></li><li><a href="#/managed">Managed</a></li><li><a href="#/platform/hybrid">On-premise customers</a></li></ul></div>
+    <div><h5>Buy</h5><ul><li><a href="#/pricing">Pricing</a></li><li><a href="#/trial">Free trial</a></li><li><a href="#/pricing">Find a partner</a></li><li><a href="#/managed/talk">Talk to sales</a></li></ul></div>
+    <div><h5>Compliance</h5><ul><li><a href="#/compliance">CERT-In &amp; DPDP</a></li><li><a href="#/compliance/evidence">Evidence Pack</a></li><li><a href="#/compliance/data">Data location</a></li><li><a href="#/compliance/check">Readiness check</a></li></ul></div>
+    <div><h5>Company</h5><ul><li><a href="#/">About Seqrite</a></li><li><a href="#/">Seqrite Labs</a></li><li><a href="#/">Threat report</a></li><li><a href="#/">Careers</a></li><li><a href="#/">Contact</a></li></ul></div>
+  </div>
+  <div class="base"><span>© 2026 Quick Heal Technologies Limited. All rights reserved.</span><span>Privacy policy · Terms of use · Cookie settings</span></div>
+</div></footer>
+
+<script>
+(function(){
+  const pages=[...document.querySelectorAll('main>section.page')];
+  const routes=pages.map(p=>p.dataset.route);
+  const hdr=document.getElementById('hdr'),mob=document.getElementById('mob');
+  const STILL=location.search.includes('still');
+  function reveal(scope){
+    const els=[...scope.querySelectorAll('.rv:not(.in)')];
+    if(STILL){els.forEach(e=>e.classList.add('in'));return}
+    if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(e=>io.observe(e));
+  }
+  function render(){
+    const parts=(location.hash.replace(/^#\/?/,'')||'').split('/');
+    let r=parts[0]||'home',sub=parts[1]||'';
+    if(!routes.includes(r)){r='home';sub=''}
+    pages.forEach(p=>p.classList.toggle('on',p.dataset.route===r));
+    document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===r));
+    mob.classList.remove('open');
+    const page=pages[routes.indexOf(r)];
+    reveal(page);
+    if(r==='platform'&&['protect','detect','respond','managed'].includes(sub)){pick(sub);sub='steps'}
+    const target=sub&&document.getElementById(sub);
+    const titles={home:'Seqrite Endpoint Platform | Endpoint security for Indian businesses',platform:'Platform | Seqrite',pricing:'Pricing | Seqrite',compliance:'CERT-In and DPDP | Seqrite',trial:'Free trial | Seqrite',managed:'Seqrite Managed | Seqrite'};
+    document.title=titles[r];
+    requestAnimationFrame(()=>{if(target){const y=target.getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:'smooth'})}else scrollTo(0,0)});
+  }
+  addEventListener('hashchange',render);
+  document.querySelectorAll('[data-to]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.hash='#/home/'+a.dataset.to}));
+  addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>8),{passive:true});
+  document.getElementById('burger').onclick=()=>mob.classList.toggle('open');
+
+  // platform step selector
+  function pick(k){document.querySelectorAll('.sel button').forEach(b=>b.classList.toggle('on',b.dataset.step===k));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===k))}
+  document.querySelectorAll('.sel button').forEach(b=>b.onclick=()=>pick(b.dataset.step));
+
+  // billing toggle
+  document.querySelectorAll('#billing button').forEach(b=>b.onclick=()=>{
+    const m=b.dataset.bill==='month';document.querySelectorAll('#billing button').forEach(x=>x.classList.toggle('on',x===b));
+    document.querySelectorAll('.plan .price b').forEach(p=>p.textContent='₹'+(m?p.dataset.m:p.dataset.y));
+    document.querySelectorAll('.plan .per').forEach(p=>p.textContent=m?'/ device / month':'/ device / year');
+  });
+
+  // readiness check
+  const qs=[...document.querySelectorAll('#qs .q')],ans=new Array(qs.length).fill(null);
+  qs.forEach((q,i)=>q.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+    q.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));ans[i]=b.classList.contains('y1');
+    if(ans.every(a=>a!==null)){const s=ans.filter(Boolean).length;const box=document.getElementById('score');box.classList.add('on');
+      document.getElementById('sc').textContent=s+'/6';
+      const [h,p,btn,href]=s>=5?['You are in good shape','Keep the evidence current. Detect will keep logs and reports ready for your next review.','See Detect','#/platform/detect']
+        :s>=3?['You have the basics. The gaps are logs and reporting.','Detect closes most of what an auditor will flag: a year of logs in India and a ready CERT-In report.','Start free trial','#/trial']
+        :['You have a few gaps to close.','Start by covering every device with Protect, then add Detect for logs. If nobody watches alerts, Seqrite Managed does it for you.','See Seqrite Managed','#/managed'];
+      document.getElementById('sh').textContent=h;document.getElementById('sp').textContent=p;const sb=document.getElementById('sbtn');sb.textContent=btn;sb.href=href}
+  }));
+
+  // DPDP countdown
+  const d=Math.max(0,Math.ceil((new Date('2027-05-13T00:00:00+05:30')-new Date())/864e5));
+  document.getElementById('cd').textContent=d;document.getElementById('cw').textContent=Math.floor(d/7);document.getElementById('cm').textContent=Math.floor(d/30.4);
+
+  // trial form
+  document.getElementById('tf').addEventListener('submit',e=>{e.preventDefault();
+    const em=document.getElementById('f1');if(!em.value||!em.value.includes('@')){em.focus();em.style.borderColor='#DA343A';return}
+    document.getElementById('em').textContent=em.value;document.getElementById('formbody').style.display='none';document.getElementById('done').classList.add('on')});
+
+  render();
+})();
+</script>
+</body>
+</html>

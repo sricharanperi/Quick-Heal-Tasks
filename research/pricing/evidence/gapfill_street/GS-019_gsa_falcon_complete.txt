@@ -1,0 +1,9 @@
+Capture: javascript innerText via Claude in Chrome, 2026-12-07
+URL: https://www.gsaadvantage.gov/advantage/ws/search/advantage_search?q=0:8falcon%20complete&db=0&searchType=0
+CS.FCSD.SOLN|$286.66|FALCON COMPLETE WITH THREAT GRAPH STANDARD
+CS.FCSSD.SOLN|$317.97|FALCON COMPLETE WITH TGS
+FC.CS.SOLN.FLEX.T11|$107.03|Falcon Complete: Additional CID
+Falcon Complete Upgrade (CS.FALCOMPU.SOLN): T1 $186.89 | T2 $154.85 | T3 $130.43 | T6 $91.64 | T8 $82.12 | T10 $76.97 ; CS.FALCOMPUS.SOLN $186.89
+Falcon Complete Upgrade with Container (CS.FALCOMPCU.SOLN): T1 $474.82 | T2 $393.39 | T7 $212.12
+Complete XDR Upgrade - NDR T4 $74.36 ; Firewall T1 $100.30 / T5 $67.87 / T9 $47.50 ; Firewall Jumbo T11 $76.66 ... T16 $48.12 ; Identity/SSO T4 $22.32
+All 12-month. Tier ranges not stated.

@@ -1,0 +1,3426 @@
+<!doctype html>
+<html lang="en-US" itemscope itemtype="https://schema.org/none" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"><script type="text/javascript">(window.NREUM||(NREUM={})).init={ajax:{deny_list:["bam.nr-data.net"]}};(window.NREUM||(NREUM={})).loader_config={licenseKey:"NRJS-7f7a0b93139dcf56f90",applicationID:"773889139"};;/*! For license information please see nr-loader-rum-1.252.0.min.js.LICENSE.txt */
+(()=>{var e,t,r={234:(e,t,r)=>{"use strict";r.d(t,{P_:()=>v,Mt:()=>b,C5:()=>s,DL:()=>w,OP:()=>S,lF:()=>T,Yu:()=>x,Dg:()=>m,CX:()=>c,GE:()=>_,sU:()=>R});var n=r(8632),i=r(9567);const o={beacon:n.ce.beacon,errorBeacon:n.ce.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0},a={};function s(e){if(!e)throw new Error("All info objects require an agent identifier!");if(!a[e])throw new Error("Info for ".concat(e," was never set"));return a[e]}function c(e,t){if(!e)throw new Error("All info objects require an agent identifier!");a[e]=(0,i.D)(t,o);const r=(0,n.ek)(e);r&&(r.info=a[e])}const u=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var d=r(7056),l=r(50);const f="[data-nr-mask]",g=()=>{const e={mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{feature_flags:[],proxy:{assets:void 0,beacon:void 0},privacy:{cookies_enabled:!0},ajax:{deny_list:void 0,block_internal:!0,enabled:!0,harvestTimeSeconds:10,autoStart:!0},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},session:{domain:void 0,expiresMs:d.oD,inactiveMs:d.Hb},ssl:void 0,obfuscate:void 0,jserrors:{enabled:!0,harvestTimeSeconds:10,autoStart:!0},metrics:{enabled:!0,autoStart:!0},page_action:{enabled:!0,harvestTimeSeconds:30,autoStart:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,harvestTimeSeconds:30,long_task:!1,autoStart:!0},session_trace:{enabled:!0,harvestTimeSeconds:10,autoStart:!0},harvest:{tooManyRequestsDelay:60},session_replay:{autoStart:!0,enabled:!1,harvestTimeSeconds:60,sampling_rate:10,error_sampling_rate:100,collect_fonts:!1,inline_images:!1,inline_stylesheet:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){u(t)?e.mask_selector="".concat(t,",").concat(f):""===t||null===t?e.mask_selector=f:(0,l.Z)("An invalid session_replay.mask_selector was provided. '*' will be used.",t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){u(t)?e.block_selector+=",".concat(t):""!==t&&(0,l.Z)("An invalid session_replay.block_selector was provided and will not be used",t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,l.Z)("An invalid session_replay.mask_input_option was provided and will not be used",t)}},spa:{enabled:!0,harvestTimeSeconds:10,autoStart:!0}}},p={},h="All configuration objects require an agent identifier!";function v(e){if(!e)throw new Error(h);if(!p[e])throw new Error("Configuration for ".concat(e," was never set"));return p[e]}function m(e,t){if(!e)throw new Error(h);p[e]=(0,i.D)(t,g());const r=(0,n.ek)(e);r&&(r.init=p[e])}function b(e,t){if(!e)throw new Error(h);var r=v(e);if(r){for(var n=t.split("."),i=0;i<n.length-1;i++)if("object"!=typeof(r=r[n[i]]))return;r=r[n[n.length-1]]}return r}const y={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0},A={};function w(e){if(!e)throw new Error("All loader-config objects require an agent identifier!");if(!A[e])throw new Error("LoaderConfig for ".concat(e," was never set"));return A[e]}function _(e,t){if(!e)throw new Error("All loader-config objects require an agent identifier!");A[e]=(0,i.D)(t,y);const r=(0,n.ek)(e);r&&(r.loader_config=A[e])}const x=(0,n.mF)().o;var E=r(385),D=r(6818);const k={buildEnv:D.Re,customTransaction:void 0,disabled:!1,distMethod:D.gF,isolatedBacklog:!1,loaderType:void 0,maxBytes:3e4,offset:Math.floor(E._A?.performance?.timeOrigin||E._A?.performance?.timing?.navigationStart||Date.now()),onerror:void 0,origin:""+E._A.location,ptid:void 0,releaseIds:{},session:void 0,xhrWrappable:"function"==typeof E._A.XMLHttpRequest?.prototype?.addEventListener,version:D.q4,denyList:void 0},j={};function S(e){if(!e)throw new Error("All runtime objects require an agent identifier!");if(!j[e])throw new Error("Runtime for ".concat(e," was never set"));return j[e]}function R(e,t){if(!e)throw new Error("All runtime objects require an agent identifier!");j[e]=(0,i.D)(t,k);const r=(0,n.ek)(e);r&&(r.runtime=j[e])}function T(e){return function(e){try{const t=s(e);return!!t.licenseKey&&!!t.errorBeacon&&!!t.applicationID}catch(e){return!1}}(e)}},9567:(e,t,r)=>{"use strict";r.d(t,{D:()=>i});var n=r(50);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.Z)("Setting a Configurable requires an object as input");if(!t||"object"!=typeof t)return(0,n.Z)("Setting a Configurable requires a model to set its initial properties");const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),o=0===Object.keys(r).length?e:r;for(let a in o)if(void 0!==e[a])try{Array.isArray(e[a])&&Array.isArray(t[a])?r[a]=Array.from(new Set([...e[a],...t[a]])):"object"==typeof e[a]&&"object"==typeof t[a]?r[a]=i(e[a],t[a]):r[a]=e[a]}catch(e){(0,n.Z)("An error occurred while setting a property of a Configurable",e)}return r}catch(e){(0,n.Z)("An error occured while setting a Configurable",e)}}},6818:(e,t,r)=>{"use strict";r.d(t,{Re:()=>i,gF:()=>o,q4:()=>n});const n="1.252.0",i="PROD",o="CDN"},385:(e,t,r)=>{"use strict";r.d(t,{Nk:()=>d,Tt:()=>s,_A:()=>o,cv:()=>l,iS:()=>a,il:()=>n,ux:()=>c,v6:()=>i,w1:()=>u});const n="undefined"!=typeof window&&!!window.document,i="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),o=n?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),a=Boolean("hidden"===o?.document?.visibilityState),s=/iPad|iPhone|iPod/.test(o.navigator?.userAgent),c=s&&"undefined"==typeof SharedWorker,u=((()=>{const e=o.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Boolean(n&&window.document.documentMode)),d=!!o.navigator?.sendBeacon,l=Math.floor(o?.performance?.timeOrigin||o?.performance?.timing?.navigationStart||Date.now())},1117:(e,t,r)=>{"use strict";r.d(t,{w:()=>o});var n=r(50);const i={agentIdentifier:"",ee:void 0};class o{constructor(e){try{if("object"!=typeof e)return(0,n.Z)("shared context requires an object as input");this.sharedContext={},Object.assign(this.sharedContext,i),Object.entries(e).forEach((e=>{let[t,r]=e;Object.keys(i).includes(t)&&(this.sharedContext[t]=r)}))}catch(e){(0,n.Z)("An error occured while setting SharedContext",e)}}}},8e3:(e,t,r)=>{"use strict";r.d(t,{L:()=>d,R:()=>c});var n=r(8325),i=r(1284),o=r(4322),a=r(3325);const s={};function c(e,t){const r={staged:!1,priority:a.p[t]||0};u(e),s[e].get(t)||s[e].set(t,r)}function u(e){e&&(s[e]||(s[e]=new Map))}function d(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:"",t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:"feature",r=arguments.length>2&&void 0!==arguments[2]&&arguments[2];if(u(e),!e||!s[e].get(t)||r)return c(t);s[e].get(t).staged=!0;const a=[...s[e]];function c(t){const r=e?n.ee.get(e):n.ee,a=o.X.handlers;if(r.backlog&&a){var s=r.backlog[t],c=a[t];if(c){for(var u=0;s&&u<s.length;++u)l(s[u],c);(0,i.D)(c,(function(e,t){(0,i.D)(t,(function(t,r){r[0].on(e,r[1])}))}))}delete a[t],r.backlog[t]=null,r.emit("drain-"+t,[])}}a.every((e=>{let[t,r]=e;return r.staged}))&&(a.sort(((e,t)=>e[1].priority-t[1].priority)),a.forEach((t=>{let[r]=t;s[e].delete(r),c(r)})))}function l(e,t){var r=e[1];(0,i.D)(t[r],(function(t,r){var n=e[0];if(r[0]===n){var i=r[1],o=e[3],a=e[2];i.apply(o,a)}}))}},8325:(e,t,r)=>{"use strict";r.d(t,{A:()=>c,ee:()=>u});var n=r(8632),i=r(2210),o=r(234);class a{constructor(e){this.contextId=e}}var s=r(3117);const c="nr@context:".concat(s.a),u=function e(t,r){var n={},s={},d={},f=!1;try{f=16===r.length&&(0,o.OP)(r).isolatedBacklog}catch(e){}var g={on:h,addEventListener:h,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,o){!1!==o&&(o=!0);if(u.aborted&&!i)return;t&&o&&t.emit(e,r,n);for(var a=p(n),c=v(e),d=c.length,l=0;l<d;l++)c[l].apply(a,r);var f=b()[s[e]];f&&f.push([g,e,r,a]);return a},get:m,listeners:v,context:p,buffer:function(e,t){const r=b();if(t=t||"feature",g.aborted)return;Object.entries(e||{}).forEach((e=>{let[n,i]=e;s[i]=t,t in r||(r[t]=[])}))},abort:l,aborted:!1,isBuffering:function(e){return!!b()[s[e]]},debugId:r,backlog:f?{}:t&&"object"==typeof t.backlog?t.backlog:{}};return g;function p(e){return e&&e instanceof a?e:e?(0,i.X)(e,c,(()=>new a(c))):new a(c)}function h(e,t){n[e]=v(e).concat(t)}function v(e){return n[e]||[]}function m(t){return d[t]=d[t]||e(g,t)}function b(){return g.backlog}}(void 0,"globalEE"),d=(0,n.fP)();function l(){u.aborted=!0,Object.keys(u.backlog).forEach((e=>{delete u.backlog[e]}))}d.ee||(d.ee=u)},5546:(e,t,r)=>{"use strict";r.d(t,{E:()=>n,p:()=>i});var n=r(8325).ee.get("handle");function i(e,t,r,i,o){o?(o.buffer([e],i),o.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},4322:(e,t,r)=>{"use strict";r.d(t,{X:()=>o});var n=r(5546);o.on=a;var i=o.handlers={};function o(e,t,r,o){a(o||n.E,i,e,t,r)}function a(e,t,r,i,o){o||(o="feature"),e||(e=n.E);var a=t[o]=t[o]||{};(a[r]=a[r]||[]).push([e,i])}},3239:(e,t,r)=>{"use strict";r.d(t,{bP:()=>s,iz:()=>c,m$:()=>a});var n=r(385);let i=!1,o=!1;try{const e={get passive(){return i=!0,!1},get signal(){return o=!0,!1}};n._A.addEventListener("test",null,e),n._A.removeEventListener("test",null,e)}catch(e){}function a(e,t){return i||o?{capture:!!e,passive:i,signal:t}:!!e}function s(e,t){let r=arguments.length>2&&void 0!==arguments[2]&&arguments[2],n=arguments.length>3?arguments[3]:void 0;window.addEventListener(e,t,a(r,n))}function c(e,t){let r=arguments.length>2&&void 0!==arguments[2]&&arguments[2],n=arguments.length>3?arguments[3]:void 0;document.addEventListener(e,t,a(r,n))}},3117:(e,t,r)=>{"use strict";r.d(t,{a:()=>n});const n=(0,r(4402).Rl)()},4402:(e,t,r)=>{"use strict";r.d(t,{Rl:()=>a,ky:()=>s});var n=r(385);const i="xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx";function o(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n._A?.crypto||n._A?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),i.split("").map((e=>"x"===e?o(t,r++).toString(16):"y"===e?(3&o()|8).toString(16):e)).join("")}function s(e){const t=n._A?.crypto||n._A?.msCrypto;let r,i=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const a=[];for(var s=0;s<e;s++)a.push(o(r,i++).toString(16));return a.join("")}},7056:(e,t,r)=>{"use strict";r.d(t,{Bq:()=>n,Hb:()=>o,IK:()=>c,oD:()=>i,uT:()=>s,wO:()=>a});const n="NRBA",i=144e5,o=18e5,a={PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},s={SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},c={OFF:0,FULL:1,ERROR:2}},7894:(e,t,r)=>{"use strict";function n(){return Math.round(performance.now())}r.d(t,{z:()=>n})},50:(e,t,r)=>{"use strict";function n(e,t){"function"==typeof console.warn&&(console.warn("New Relic: ".concat(e)),t&&console.warn(t))}r.d(t,{Z:()=>n})},2825:(e,t,r)=>{"use strict";r.d(t,{N:()=>d,T:()=>l});var n=r(8325),i=r(5546),o=r(3325),a=r(385);const s="newrelic";const c={stn:[o.D.sessionTrace],err:[o.D.jserrors,o.D.metrics],ins:[o.D.pageAction],spa:[o.D.spa],sr:[o.D.sessionReplay,o.D.sessionTrace]},u=new Set;function d(e,t){const r=n.ee.get(t);e&&"object"==typeof e&&(u.has(t)||(Object.entries(e).forEach((e=>{let[t,n]=e;c[t]?c[t].forEach((e=>{n?(0,i.p)("feat-"+t,[],void 0,e,r):(0,i.p)("block-"+t,[],void 0,e,r),(0,i.p)("rumresp-"+t,[Boolean(n)],void 0,e,r)})):n&&(0,i.p)("feat-"+t,[],void 0,void 0,r),l[t]=Boolean(n)})),Object.keys(c).forEach((e=>{void 0===l[e]&&(c[e]?.forEach((t=>(0,i.p)("rumresp-"+e,[!1],void 0,t,r))),l[e]=!1)})),u.add(t),function(){let e=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};try{a._A.dispatchEvent(new CustomEvent(s,{detail:e}))}catch(e){}}({loaded:!0})))}const l={}},2210:(e,t,r)=>{"use strict";r.d(t,{X:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},1284:(e,t,r)=>{"use strict";r.d(t,{D:()=>n});const n=(e,t)=>Object.entries(e||{}).map((e=>{let[r,n]=e;return t(r,n)}))},4351:(e,t,r)=>{"use strict";r.d(t,{P:()=>o});var n=r(8325);const i=()=>{const e=new WeakSet;return(t,r)=>{if("object"==typeof r&&null!==r){if(e.has(r))return;e.add(r)}return r}};function o(e){try{return JSON.stringify(e,i())}catch(e){try{n.ee.emit("internal-error",[e])}catch(e){}}}},3960:(e,t,r)=>{"use strict";r.d(t,{KB:()=>a,b2:()=>o});var n=r(3239);function i(){return"undefined"==typeof document||"complete"===document.readyState}function o(e,t){if(i())return e();(0,n.bP)("load",e,t)}function a(e){if(i())return e();(0,n.iz)("DOMContentLoaded",e)}},8632:(e,t,r)=>{"use strict";r.d(t,{EZ:()=>d,ce:()=>o,ek:()=>u,fP:()=>a,gG:()=>l,h5:()=>c,mF:()=>s});var n=r(7894),i=r(385);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function a(){return i._A.NREUM||(i._A.NREUM={}),void 0===i._A.newrelic&&(i._A.newrelic=i._A.NREUM),i._A.NREUM}function s(){let e=a();return e.o||(e.o={ST:i._A.setTimeout,SI:i._A.setImmediate,CT:i._A.clearTimeout,XHR:i._A.XMLHttpRequest,REQ:i._A.Request,EV:i._A.Event,PR:i._A.Promise,MO:i._A.MutationObserver,FETCH:i._A.fetch}),e}function c(e,t){let r=a();r.initializedAgents??={},t.initializedAt={ms:(0,n.z)(),date:new Date},r.initializedAgents[e]=t}function u(e){let t=a();return t.initializedAgents?.[e]}function d(e,t){a()[e]=t}function l(){return function(){let e=a();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=a();const t=e.init||{};e.init={...t}}(),s(),function(){let e=a();const t=e.loader_config||{};e.loader_config={...t}}(),a()}},7956:(e,t,r)=>{"use strict";r.d(t,{N:()=>i});var n=r(3239);function i(e){let t=arguments.length>1&&void 0!==arguments[1]&&arguments[1],r=arguments.length>2?arguments[2]:void 0,i=arguments.length>3?arguments[3]:void 0;(0,n.iz)("visibilitychange",(function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)}),r,i)}},3081:(e,t,r)=>{"use strict";r.d(t,{gF:()=>o,mY:()=>i,t9:()=>n,vz:()=>s,xS:()=>a});const n=r(3325).D.metrics,i="sm",o="cm",a="storeSupportabilityMetrics",s="storeEventMetrics"},7633:(e,t,r)=>{"use strict";r.d(t,{t:()=>n});const n=r(3325).D.pageViewEvent},9251:(e,t,r)=>{"use strict";r.d(t,{t:()=>n});const n=r(3325).D.pageViewTiming},5938:(e,t,r)=>{"use strict";r.d(t,{W:()=>i});var n=r(8325);class i{constructor(e,t,r){this.agentIdentifier=e,this.aggregator=t,this.ee=n.ee.get(e),this.featureName=r,this.blocked=!1}}},7530:(e,t,r)=>{"use strict";r.d(t,{j:()=>b});var n=r(3325),i=r(234),o=r(5546),a=r(8325),s=r(7894),c=r(8e3),u=r(3960),d=r(385),l=r(50),f=r(3081),g=r(8632);function p(){const e=(0,g.gG)();["setErrorHandler","finished","addToTrace","addRelease","addPageAction","setCurrentRouteName","setPageViewName","setCustomAttribute","interaction","noticeError","setUserId","setApplicationVersion","start","recordReplay","pauseReplay"].forEach((t=>{e[t]=function(){for(var r=arguments.length,n=new Array(r),i=0;i<r;i++)n[i]=arguments[i];return function(t){for(var r=arguments.length,n=new Array(r>1?r-1:0),i=1;i<r;i++)n[i-1]=arguments[i];let o=[];return Object.values(e.initializedAgents).forEach((e=>{e.exposed&&e.api[t]&&o.push(e.api[t](...n))})),o.length>1?o:o[0]}(t,...n)}}))}var h=r(2825);const v=e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e};let m=!1;function b(e){let t=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{},b=arguments.length>2?arguments[2]:void 0,y=arguments.length>3?arguments[3]:void 0,{init:A,info:w,loader_config:_,runtime:x={loaderType:b},exposed:E=!0}=t;const D=(0,g.gG)();w||(A=D.init,w=D.info,_=D.loader_config),(0,i.Dg)(e.agentIdentifier,A||{}),(0,i.GE)(e.agentIdentifier,_||{}),w.jsAttributes??={},d.v6&&(w.jsAttributes.isWorker=!0),(0,i.CX)(e.agentIdentifier,w);const k=(0,i.P_)(e.agentIdentifier),j=[w.beacon,w.errorBeacon];m||(k.proxy.assets&&(v(k.proxy.assets),j.push(k.proxy.assets)),k.proxy.beacon&&j.push(k.proxy.beacon),p(),(0,g.EZ)("activatedFeatures",h.T)),x.denyList=[...k.ajax.deny_list||[],...k.ajax.block_internal?j:[]],(0,i.sU)(e.agentIdentifier,x),void 0===e.api&&(e.api=function(e,t){t||(0,c.R)(e,"api");const g={};var p=a.ee.get(e),h=p.get("tracer"),v="api-",m=v+"ixn-";function b(t,r,n,o){const a=(0,i.C5)(e);return null===r?delete a.jsAttributes[t]:(0,i.CX)(e,{...a,jsAttributes:{...a.jsAttributes,[t]:r}}),w(v,n,!0,o||null===r?"session":void 0)(t,r)}function y(){}["setErrorHandler","finished","addToTrace","addRelease"].forEach((e=>{g[e]=w(v,e,!0,"api")})),g.addPageAction=w(v,"addPageAction",!0,n.D.pageAction),g.setCurrentRouteName=w(v,"routeName",!0,n.D.spa),g.setPageViewName=function(t,r){if("string"==typeof t)return"/"!==t.charAt(0)&&(t="/"+t),(0,i.OP)(e).customTransaction=(r||"http://custom.transaction")+t,w(v,"setPageViewName",!0)()},g.setCustomAttribute=function(e,t){let r=arguments.length>2&&void 0!==arguments[2]&&arguments[2];if("string"==typeof e){if(["string","number","boolean"].includes(typeof t)||null===t)return b(e,t,"setCustomAttribute",r);(0,l.Z)("Failed to execute setCustomAttribute.\nNon-null value must be a string, number or boolean type, but a type of <".concat(typeof t,"> was provided."))}else(0,l.Z)("Failed to execute setCustomAttribute.\nName must be a string type, but a type of <".concat(typeof e,"> was provided."))},g.setUserId=function(e){if("string"==typeof e||null===e)return b("enduser.id",e,"setUserId",!0);(0,l.Z)("Failed to execute setUserId.\nNon-null value must be a string type, but a type of <".concat(typeof e,"> was provided."))},g.setApplicationVersion=function(e){if("string"==typeof e||null===e)return b("application.version",e,"setApplicationVersion",!1);(0,l.Z)("Failed to execute setApplicationVersion. Expected <String | null>, but got <".concat(typeof e,">."))},g.start=e=>{try{const t=e?"defined":"undefined";(0,o.p)(f.xS,["API/start/".concat(t,"/called")],void 0,n.D.metrics,p);const r=Object.values(n.D);if(void 0===e)e=r;else{if((e=Array.isArray(e)&&e.length?e:[e]).some((e=>!r.includes(e))))return(0,l.Z)("Invalid feature name supplied. Acceptable feature names are: ".concat(r));e.includes(n.D.pageViewEvent)||e.push(n.D.pageViewEvent)}e.forEach((e=>{p.emit("".concat(e,"-opt-in"))}))}catch(e){(0,l.Z)("An unexpected issue occurred",e)}},g.recordReplay=function(){(0,o.p)(f.xS,["API/recordReplay/called"],void 0,n.D.metrics,p),(0,o.p)("recordReplay",[],void 0,n.D.sessionReplay,p)},g.pauseReplay=function(){(0,o.p)(f.xS,["API/pauseReplay/called"],void 0,n.D.metrics,p),(0,o.p)("pauseReplay",[],void 0,n.D.sessionReplay,p)},g.interaction=function(){return(new y).get()};var A=y.prototype={createTracer:function(e,t){var r={},i=this,a="function"==typeof t;return(0,o.p)(f.xS,["API/createTracer/called"],void 0,n.D.metrics,p),(0,o.p)(m+"tracer",[(0,s.z)(),e,r],i,n.D.spa,p),function(){if(h.emit((a?"":"no-")+"fn-start",[(0,s.z)(),i,a],r),a)try{return t.apply(this,arguments)}catch(e){throw h.emit("fn-err",[arguments,this,e],r),e}finally{h.emit("fn-end",[(0,s.z)()],r)}}}};function w(e,t,r,i){return function(){return(0,o.p)(f.xS,["API/"+t+"/called"],void 0,n.D.metrics,p),i&&(0,o.p)(e+t,[(0,s.z)(),...arguments],r?null:this,i,p),r?void 0:this}}function _(){r.e(75).then(r.bind(r,7438)).then((t=>{let{setAPI:r}=t;r(e),(0,c.L)(e,"api")})).catch((()=>{(0,l.Z)("Downloading runtime APIs failed..."),(0,c.L)(e,"api",!0)}))}return["actionText","setName","setAttribute","save","ignore","onEnd","getContext","end","get"].forEach((e=>{A[e]=w(m,e,void 0,n.D.spa)})),g.noticeError=function(e,t){"string"==typeof e&&(e=new Error(e)),(0,o.p)(f.xS,["API/noticeError/called"],void 0,n.D.metrics,p),(0,o.p)("err",[e,(0,s.z)(),!1,t],void 0,n.D.jserrors,p)},d.il?(0,u.b2)((()=>_()),!0):_(),g}(e.agentIdentifier,y)),void 0===e.exposed&&(e.exposed=E),m=!0}},1926:(e,t,r)=>{r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},3325:(e,t,r)=>{"use strict";r.d(t,{D:()=>n,p:()=>i});const n={ajax:"ajax",jserrors:"jserrors",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",spa:"spa"},i={[n.pageViewEvent]:1,[n.pageViewTiming]:2,[n.metrics]:3,[n.jserrors]:4,[n.ajax]:5,[n.sessionTrace]:6,[n.pageAction]:7,[n.spa]:8,[n.sessionReplay]:9}}},n={};function i(e){var t=n[e];if(void 0!==t)return t.exports;var o=n[e]={exports:{}};return r[e](o,o.exports,i),o.exports}i.m=r,i.d=(e,t)=>{for(var r in t)i.o(t,r)&&!i.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:t[r]})},i.f={},i.e=e=>Promise.all(Object.keys(i.f).reduce(((t,r)=>(i.f[r](e,t),t)),[])),i.u=e=>"nr-rum-1.252.0.min.js",i.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),e={},t="NRBA-1.252.0.PROD:",i.l=(r,n,o,a)=>{if(e[r])e[r].push(n);else{var s,c;if(void 0!==o)for(var u=document.getElementsByTagName("script"),d=0;d<u.length;d++){var l=u[d];if(l.getAttribute("src")==r||l.getAttribute("data-webpack")==t+o){s=l;break}}if(!s){c=!0;var f={75:"sha512-85KXSsv643MTRPulZfmcwj8IKIbJeT9JfNpsSBckCZNUr+o/ILbmpOISx04Ol69WzHRZplUy/y2FaJ3KUChaTw=="};(s=document.createElement("script")).charset="utf-8",s.timeout=120,i.nc&&s.setAttribute("nonce",i.nc),s.setAttribute("data-webpack",t+o),s.src=r,0!==s.src.indexOf(window.location.origin+"/")&&(s.crossOrigin="anonymous"),f[a]&&(s.integrity=f[a])}e[r]=[n];var g=(t,n)=>{s.onerror=s.onload=null,clearTimeout(p);var i=e[r];if(delete e[r],s.parentNode&&s.parentNode.removeChild(s),i&&i.forEach((e=>e(n))),t)return t(n)},p=setTimeout(g.bind(null,void 0,{type:"timeout",target:s}),12e4);s.onerror=g.bind(null,s.onerror),s.onload=g.bind(null,s.onload),c&&document.head.appendChild(s)}},i.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.p="https://js-agent.newrelic.com/",(()=>{var e={50:0,832:0};i.f.j=(t,r)=>{var n=i.o(e,t)?e[t]:void 0;if(0!==n)if(n)r.push(n[2]);else{var o=new Promise(((r,i)=>n=e[t]=[r,i]));r.push(n[2]=o);var a=i.p+i.u(t),s=new Error;i.l(a,(r=>{if(i.o(e,t)&&(0!==(n=e[t])&&(e[t]=void 0),n)){var o=r&&("load"===r.type?"missing":r.type),a=r&&r.target&&r.target.src;s.message="Loading chunk "+t+" failed.\n("+o+": "+a+")",s.name="ChunkLoadError",s.type=o,s.request=a,n[1](s)}}),"chunk-"+t,t)}};var t=(t,r)=>{var n,o,[a,s,c]=r,u=0;if(a.some((t=>0!==e[t]))){for(n in s)i.o(s,n)&&(i.m[n]=s[n]);if(c)c(i)}for(t&&t(r);u<a.length;u++)o=a[u],i.o(e,o)&&e[o]&&e[o][0](),e[o]=0},r=self["webpackChunk:NRBA-1.252.0.PROD"]=self["webpackChunk:NRBA-1.252.0.PROD"]||[];r.forEach(t.bind(null,0)),r.push=t.bind(null,r.push.bind(r))})(),(()=>{"use strict";i(1926);var e=i(50);class t{#e(t){for(var r=arguments.length,n=new Array(r>1?r-1:0),i=1;i<r;i++)n[i-1]=arguments[i];if("function"==typeof this.api?.[t])return this.api[t](...n);(0,e.Z)("Call to agent api ".concat(t," failed. The API is not currently initialized."))}addPageAction(e,t){return this.#e("addPageAction",e,t)}setPageViewName(e,t){return this.#e("setPageViewName",e,t)}setCustomAttribute(e,t,r){return this.#e("setCustomAttribute",e,t,r)}noticeError(e,t){return this.#e("noticeError",e,t)}setUserId(e){return this.#e("setUserId",e)}setApplicationVersion(e){return this.#e("setApplicationVersion",e)}setErrorHandler(e){return this.#e("setErrorHandler",e)}finished(e){return this.#e("finished",e)}addRelease(e,t){return this.#e("addRelease",e,t)}start(e){return this.#e("start",e)}recordReplay(){return this.#e("recordReplay")}pauseReplay(){return this.#e("pauseReplay")}addToTrace(e){return this.#e("addToTrace",e)}setCurrentRouteName(e){return this.#e("setCurrentRouteName",e)}interaction(){return this.#e("interaction")}}var r=i(3325),n=i(234);const o=Object.values(r.D);function a(e){const t={};return o.forEach((r=>{t[r]=function(e,t){return!1!==(0,n.Mt)(t,"".concat(e,".enabled"))}(r,e)})),t}var s=i(7530);var c=i(8e3),u=i(5938),d=i(3960),l=i(385);class f extends u.W{constructor(e,t,r){let i=!(arguments.length>3&&void 0!==arguments[3])||arguments[3];super(e,t,r),this.auto=i,this.abortHandler=void 0,this.featAggregate=void 0,this.onAggregateImported=void 0,!1===(0,n.Mt)(this.agentIdentifier,"".concat(this.featureName,".autoStart"))&&(this.auto=!1),this.auto&&(0,c.R)(e,r)}importAggregator(){let t=arguments.length>0&&void 0!==arguments[0]?arguments[0]:{};if(this.featAggregate)return;if(!this.auto)return void this.ee.on("".concat(this.featureName,"-opt-in"),(()=>{(0,c.R)(this.agentIdentifier,this.featureName),this.auto=!0,this.importAggregator()}));const r=l.il&&!0===(0,n.Mt)(this.agentIdentifier,"privacy.cookies_enabled");let o;this.onAggregateImported=new Promise((e=>{o=e}));const a=async()=>{let n;try{if(r){const{setupAgentSession:e}=await i.e(75).then(i.bind(i,957));n=e(this.agentIdentifier)}}catch(t){(0,e.Z)("A problem occurred when starting up session manager. This page will not start or extend any session.",t)}try{if(!this.shouldImportAgg(this.featureName,n))return(0,c.L)(this.agentIdentifier,this.featureName),void o(!1);const{lazyFeatureLoader:e}=await i.e(75).then(i.bind(i,8582)),{Aggregate:r}=await e(this.featureName,"aggregate");this.featAggregate=new r(this.agentIdentifier,this.aggregator,t),o(!0)}catch(t){(0,e.Z)("Downloading and initializing ".concat(this.featureName," failed..."),t),this.abortHandler?.(),(0,c.L)(this.agentIdentifier,this.featureName,!0),o(!1)}};l.il?(0,d.b2)((()=>a()),!0):a()}shouldImportAgg(e,t){return e!==r.D.sessionReplay||!!n.Yu.MO&&(!1!==(0,n.Mt)(this.agentIdentifier,"session_trace.enabled")&&(!!t?.isNew||!!t?.state.sessionReplayMode))}}var g=i(7633);class p extends f{static featureName=g.t;constructor(e,t){let r=!(arguments.length>2&&void 0!==arguments[2])||arguments[2];super(e,t,g.t,r),this.importAggregator()}}var h=i(1117),v=i(1284);class m extends h.w{constructor(e){super(e),this.aggregatedData={}}store(e,t,r,n,i){var o=this.getBucket(e,t,r,i);return o.metrics=function(e,t){t||(t={count:0});return t.count+=1,(0,v.D)(e,(function(e,r){t[e]=b(r,t[e])})),t}(n,o.metrics),o}merge(e,t,r,n,i){var o=this.getBucket(e,t,n,i);if(o.metrics){var a=o.metrics;a.count+=r.count,(0,v.D)(r,(function(e,t){if("count"!==e){var n=a[e],i=r[e];i&&!i.c?a[e]=b(i.t,n):a[e]=function(e,t){if(!t)return e;t.c||(t=y(t.t));return t.min=Math.min(e.min,t.min),t.max=Math.max(e.max,t.max),t.t+=e.t,t.sos+=e.sos,t.c+=e.c,t}(i,a[e])}}))}else o.metrics=r}storeMetric(e,t,r,n){var i=this.getBucket(e,t,r);return i.stats=b(n,i.stats),i}getBucket(e,t,r,n){this.aggregatedData[e]||(this.aggregatedData[e]={});var i=this.aggregatedData[e][t];return i||(i=this.aggregatedData[e][t]={params:r||{}},n&&(i.custom=n)),i}get(e,t){return t?this.aggregatedData[e]&&this.aggregatedData[e][t]:this.aggregatedData[e]}take(e){for(var t={},r="",n=!1,i=0;i<e.length;i++)t[r=e[i]]=A(this.aggregatedData[r]),t[r].length&&(n=!0),delete this.aggregatedData[r];return n?t:null}}function b(e,t){return null==e?function(e){e?e.c++:e={c:1};return e}(t):t?(t.c||(t=y(t.t)),t.c+=1,t.t+=e,t.sos+=e*e,e>t.max&&(t.max=e),e<t.min&&(t.min=e),t):{t:e}}function y(e){return{t:e,min:e,max:e,sos:e*e,c:1}}function A(e){return"object"!=typeof e?[]:(0,v.D)(e,w)}function w(e,t){return t}var _=i(8632),x=i(4402),E=i(4351);var D=i(5546),k=i(7956),j=i(3239),S=i(7894),R=i(9251);class T extends f{static featureName=R.t;constructor(e,t){let r=!(arguments.length>2&&void 0!==arguments[2])||arguments[2];super(e,t,R.t,r),l.il&&((0,k.N)((()=>(0,D.p)("docHidden",[(0,S.z)()],void 0,R.t,this.ee)),!0),(0,j.bP)("pagehide",(()=>(0,D.p)("winPagehide",[(0,S.z)()],void 0,R.t,this.ee))),this.importAggregator())}}var I=i(3081);class P extends f{static featureName=I.t9;constructor(e,t){let r=!(arguments.length>2&&void 0!==arguments[2])||arguments[2];super(e,t,I.t9,r),this.importAggregator()}}new class extends t{constructor(t){let r=arguments.length>1&&void 0!==arguments[1]?arguments[1]:(0,x.ky)(16);super(),l._A?(this.agentIdentifier=r,this.sharedAggregator=new m({agentIdentifier:this.agentIdentifier}),this.features={},(0,_.h5)(r,this),this.desiredFeatures=new Set(t.features||[]),this.desiredFeatures.add(p),(0,s.j)(this,t,t.loaderType||"agent"),this.run()):(0,e.Z)("Failed to initial the agent. Could not determine the runtime environment.")}get config(){return{info:(0,n.C5)(this.agentIdentifier),init:(0,n.P_)(this.agentIdentifier),loader_config:(0,n.DL)(this.agentIdentifier),runtime:(0,n.OP)(this.agentIdentifier)}}run(){try{const t=a(this.agentIdentifier),n=[...this.desiredFeatures];n.sort(((e,t)=>r.p[e.featureName]-r.p[t.featureName])),n.forEach((n=>{if(t[n.featureName]||n.featureName===r.D.pageViewEvent){const i=function(e){switch(e){case r.D.ajax:return[r.D.jserrors];case r.D.sessionTrace:return[r.D.ajax,r.D.pageViewEvent];case r.D.sessionReplay:return[r.D.sessionTrace];case r.D.pageViewTiming:return[r.D.pageViewEvent];default:return[]}}(n.featureName);i.every((e=>t[e]))||(0,e.Z)("".concat(n.featureName," is enabled but one or more dependent features has been disabled (").concat((0,E.P)(i),"). This may cause unintended consequences or missing data...")),this.features[n.featureName]=new n(this.agentIdentifier,this.sharedAggregator)}}))}catch(t){(0,e.Z)("Failed to initialize all enabled instrument classes (agent aborted) -",t);for(const e in this.features)this.features[e].abortHandler?.();const r=(0,_.fP)();return delete r.initializedAgents[this.agentIdentifier]?.api,delete r.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator,r.ee?.abort(),delete r.ee?.get(this.agentIdentifier),!1}}}({features:[p,T,P],loaderType:"lite"})})()})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="apple-touch-icon" sizes="180x180" href="/wp-content/themes/sentinelone/carbine/assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/wp-content/themes/sentinelone/carbine/assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/wp-content/themes/sentinelone/carbine/assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="/wp-content/themes/sentinelone/carbine/assets/favicon/site.webmanifest">
+<link rel="mask-icon" href="/wp-content/themes/sentinelone/carbine/assets/favicon/safari-pinned-tab.svg" color="#6b0aea">
+<link rel="shortcut icon" href="/wp-content/themes/sentinelone/carbine/assets/favicon/favicon.ico">
+<meta name="msapplication-TileColor" content="#6b0aea">
+<meta name="msapplication-config" content="/wp-content/themes/sentinelone/carbine/assets/favicon/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+<link href="//ajax.googleapis.com" rel="dns-prefetch">
+<link rel="alternate" href="https://www.sentinelone.com/platform-packages/" hreflang="en" />
+
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" data-document-language="true" type="text/javascript" charset="UTF-8" data-domain-script="02ad5672-6494-4b20-a5ae-7d131a0f4f9c"></script>
+<script type="text/javascript">
+  function OptanonWrapper() { }
+</script>
+
+<meta name="facebook-domain-verification" content="fyv3adj9ho2recaze1a9c42mmafr0c" />
+<style>
+  
+  
+.labs-nav .demo {
+  display: none !important;
+}
+
+  /* fix nav */
+  @media ( max-width: 1330px ) {
+    .menu-root-item:nth-of-type(5) .submenu li.cols-2 {
+      width: 100% !important;
+    }
+  }
+  .menu-groups {
+    max-width: 100%;
+  }
+
+  body.post-type-archive-glossary .glossary-archive .featured-blocks .container .featured-items .featured-items-after-post .featured-item .cta {
+    margin: unset;
+    padding: 12px 24px !important;
+    text-align: unset;
+    width: unset;
+  }
+
+  body.single-post.postid-64723 #sidebar #amazon_polly_player-2, body.single-post.postid-64723 #sidebar #blog_toc-3{
+    display: none;
+  }
+  .postid-64723 #blog_toc-3 {
+    display: none;
+  }
+
+  .anthology-template-default td {
+    color: #b8bacc;
+  }
+
+  .cta.top.bf_ungated_init[href="https://www.sentinelone.com/wp-content/uploads/2022/06/S1-Data-Protection-Addendum-Processor_CloudJune-2022Online.pdf"] {
+    display: none;
+  }
+
+  #dpa-switch {
+    margin-bottom: 1rem;
+  }
+  .single-anthology .main .anthology-content .main-content .content-wrapper h3 {
+    color: #fff;
+    margin: 1.5rem 0 .5rem;
+  }
+  .single.single-anthology .main .anthology-content .main-content .content-wrapper p {
+    margin-bottom: .5rem;
+  }
+
+
+  #websiteGDPROptIn {
+    width: 14px !important;
+    height: 14px !important;
+    max-height: 14px;
+  }
+
+
+  body header.header:not(.labs-nav) .banner {
+    display: block;
+    background: linear-gradient(90deg, #6b0aea 0%, #2E21F3 65%, #56EEF4 100%) !important;
+  }
+
+
+  header.header .banner.closed {
+    display: none !important;
+  }
+
+  header.header .banner .wide {
+    justify-content: center !important;
+  }
+
+  header.header:not(.hasbanner) {
+    top: 0 !important;
+  }
+
+  header.header:not(.labs-nav) .banner a {
+    align-self: center;
+  }
+
+  .banner.closed #close_banner {
+    display: none !important;
+  }
+
+  @media( min-width: 641px ) {
+    .scrolled header.header:not(.hasbanner) {
+      top: -40px !important; 
+    } 
+  }
+
+  header.header .banner.closed {
+    height: 0 !important;
+    margin-bottom: auto;
+    overflow: hidden;
+    padding: 0 !important;
+  }
+
+  header.header .banner:not(.labs) span,
+  header.header .banner:not(.labs) a {
+    font-family: Gotham A,Gotham B, sans-serif !important;
+  }
+
+  body header.header:not(.labs-nav) .banner:not(.labs) span {
+    font-weight: 400;
+  }
+
+  header.header:not(.labs-nav) .banner:not(.labs) .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  @media( max-width: 1200px ) {
+    header.header:not(.labs-nav) .banner:not(.labs) .container {
+      margin: 0 2rem;
+    }
+  }
+
+  @media( max-width: 640px ) {
+    header.header .banner:not(.labs) .container {
+      margin: 0 1rem;
+    }
+    header.header.hasbanner.labs-nav {
+      top: 0 !important;
+    }
+  }
+
+  @media( max-width: 1024px ) {
+    header.header .banner:not(.labs),
+    header.header .banner:not(.labs) .wide {
+      height: unset !important;
+    }
+
+    header.header .banner:not(.labs) {
+      padding: 10px 0 !important;
+    }
+
+
+    body.scrolled header.header.hasbanner:not(.labs-nav) {
+      top: -117.5px !important;
+    }
+
+    body header.header .banner:not(.labs) #close_banner {
+      align-self: center;
+      display: unset;
+      width: 15px;
+      height: 15px;
+      position: absolute;
+      top: 10px;
+      right: 10px;
+    }
+
+    body header.header .banner:not(.labs) #close_banner svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    header.header .banner:not(.labs) span:not(#close_banner) {
+      display: unset;
+      width: 100%;
+    }
+
+    header.header .banner:not(.labs) .wide {
+      white-space: initial;
+      text-align: left;
+      flex-direction: column;
+    }
+
+    header.header:not(.labs-nav) .banner:not(.labs) span {
+      text-align: center;
+      margin-bottom: 5px;
+    }
+
+    header.header:not(.labs-nav) .banner:not(.labs) a {
+      padding: 0 5px;
+    }
+
+  }
+
+  @media( max-width: 640px ) {
+
+    header.header.hasbanner:not(.labs-nav) {
+      top: 0 !important;
+    }
+    body.scrolled header.header.hasbanner:not(.labs-nav) {
+      top: -76px !important;
+    }
+    .top-bar {
+      display: none;
+    }
+    body header.header .banner:not(.labs) span #heavier {
+      display: none;
+    }
+
+    header.header .banner:not(.labs) span,
+    header.header .banner:not(.labs) a {
+      font-size: 14px;
+    }
+  }
+
+  @media( max-width: 420px ) {
+    header.header .banner:not(.labs) span .location {
+      display: none !important;
+    }
+  }
+
+  @media( max-width: 428px ) {
+    body.scrolled header.header.hasbanner:not(.labs-nav) {
+      top: -93px !important;
+    }
+  }
+  
+  .mktoCaptchaDisclaimer {
+    display: none;
+  }
+
+</style>
+
+<script type="text/plain" class="optanon-category-C0003">
+	var _tvq = window._tvq = window._tvq || [];
+	(function() {
+		var u = (("https:" == document.location.protocol) ? "https://collector-5527.tvsquared.com/" : "http://collector-5527.tvsquared.com/");
+		_tvq.push(['setSiteId', "TV-45457227-1"]);
+		_tvq.push(['setTrackerUrl', u + 'tv2track.php']);
+		_tvq.push([function() {
+			this.deleteCustomVariable(5, 'page')
+		}]);
+		_tvq.push(['trackPageView']);
+		var d = document,
+			g = d.createElement('script'),
+			s = d.getElementsByTagName('script')[0];
+		g.type = 'text/javascript';
+		g.defer = true;
+		g.async = true;
+		g.src = u + 'tv2track.js';
+		s.parentNode.insertBefore(g, s);
+	})();
+</script>
+
+
+<script type="text/javascript" charset="UTF-8">
+  !(function() { var analytics = (window.analytics = window.analytics || []); if (!analytics.initialize) { if (analytics.invoked) { window.console && console.error && console.error('MetaRouter snippet included twice.') } else { analytics.invoked = !0; analytics.methods = [ 'trackSubmit', 'trackClick', 'trackLink', 'trackForm', 'pageview', 'identify', 'reset', 'group', 'track', 'ready', 'alias', 'debug', 'page', 'once', 'off', 'on', 'addSourceMiddleware', 'addIntegrationMiddleware', 'setAnonymousId', 'addDestinationMiddleware', ]; analytics.factory = function (e) { return function () { var t = Array.prototype.slice.call(arguments); t.unshift(e); analytics.push(t); return analytics } }; for (var e = 0; e < analytics.methods.length; e++) { var key = analytics.methods[e]; analytics[key] = analytics.factory(key) } analytics.load = function (src, o) { analytics._loadOptions = o; var t = document.createElement('script'); t.type = 'text/javascript'; t.async = !0; t.src = ("https:" === document.location.protocol ? "https://" : "http://") + "cdn.calibermind.com/"+ src + ".js"; var n = document.getElementsByTagName('script')[0]; n.parentNode.insertBefore(t, n); }; analytics.SNIPPET_VERSION = '4.13.1'; analytics.load('a', { writeKey: 'XJ8n3dREAnBDhzEdyhZP6'}); analytics.page(); }}})();
+</script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', (e) => {
+    qualified('handleEvents', function(name, data) {
+      switch(name) {
+        case 'Email Captured': {
+          if (data && data.field_values) {
+            for (const [key, value] of Object.entries(data.field_values)) {
+              if (typeof value === "string" && /.+\@.+\..+/.test(value)) {
+                analytics.identify(value, { email: value });
+                break;
+              }
+            }
+          }
+          break;
+        }
+        default:
+                 }
+    });
+  });
+</script>
+
+<script type="text/javascript">
+  ( function ( window, document, undefined ) {
+
+    FormGCLID = ( function () {
+
+      function Constructor() {
+
+        function getUrlParameter(name) {
+          name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]");
+          var regex = new RegExp("[\\?&]" + name + "=([^&#]*)");
+          var results = regex.exec(location.search);
+          return results === null ? "" : decodeURIComponent(results[1].replace(/\+/g, " "));
+        }
+
+        this.start = function () {
+
+          MktoForms2.whenReady( function ( form ) {
+            var gclidValue = getUrlParameter('gclid');
+            form.addHiddenFields( {
+              GCLID__c: gclidValue
+            } );
+          });
+
+        };
+
+      }
+      return new Constructor();
+
+    }() );
+
+  } )();
+</script><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+<title>Platform Packages &amp; Pricing | SentinelOne</title>
+<meta name="description" content="Singularity™ enables teams to proactively resolve threats in real-time at the computing edge. Discover and compare our most feature-rich packages here." />
+<link rel="canonical" href="https://www.sentinelone.com/platform-packages/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="SentinelOne Singularity Platform™ Packages" />
+<meta property="og:description" content="The interconnected world makes data security more important than ever. Singularity™ enables teams to proactively resolve threats in real-time at the site of the cybersecurity battle: the computing edge." />
+<meta property="og:url" content="https://www.sentinelone.com/platform-packages/" />
+<meta property="og:site_name" content="SentinelOne" />
+<meta property="article:modified_time" content="2024-02-09T02:25:23+00:00" />
+<meta property="og:image" content="https://www.sentinelone.com/wp-content/uploads/2023/10/PlatformPackages_SocialCard@2x-1024x538.png" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="538" />
+<meta property="og:image:type" content="image/png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Platform Packages" />
+<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.sentinelone.com/platform-packages/","url":"https://www.sentinelone.com/platform-packages/","name":"Platform Packages & Pricing | SentinelOne","isPartOf":{"@id":"https://www.sentinelone.com/#website"},"datePublished":"2020-11-26T01:25:13+00:00","dateModified":"2024-02-09T02:25:23+00:00","description":"Singularity™ enables teams to proactively resolve threats in real-time at the computing edge. Discover and compare our most feature-rich packages here.","inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.sentinelone.com/platform-packages/"]}]},{"@type":"WebSite","@id":"https://www.sentinelone.com/#website","url":"https://www.sentinelone.com/","name":"SentinelOne","description":"Next Generation Endpoint Security","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.sentinelone.com/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
+
+<link rel="dns-prefetch" href="//www.sentinelone.com" />
+<link rel="dns-prefetch" href="//go.sentinelone.com" />
+<link rel="dns-prefetch" href="//fonts.googleapis.com" />
+<link rel="dns-prefetch" href="//cloud.typography.com" />
+<link rel="alternate" type="application/rss+xml" title="SentinelOne &raquo; Feed" href="https://www.sentinelone.com/feed/" />
+<link rel="stylesheet" id="carbine-font-body-css" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,300i,400,400i,700,700i&#038;display=swap" type="text/css" media="all" />
+<link rel="stylesheet" id="carbine-font-heading-css" href="https://cloud.typography.com/7197018/6979812/css/fonts.css" type="text/css" media="all" />
+<link rel="stylesheet" id="carbine-style-css" href="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/css/style-v2.min.css?ver=1707918398" type="text/css" media="all" />
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js" id="jquery-core-js"></script>
+<script type="text/javascript" src="//go.sentinelone.com/js/forms2/js/forms2.min.js" id="marketo-forms-js"></script>
+<link rel="shortlink" href="https://www.sentinelone.com/?p=36314" />
+<meta property="og:title" content class="yoast-seo-meta-tag">
+<meta property="og:description" content class="yoast-seo-meta-tag">
+<meta property="og:image" content class="yoast-seo-meta-tag">
+<meta name="onesignal" content="wordpress-plugin" />
+<script>
+
+      window.OneSignal = window.OneSignal || [];
+
+      OneSignal.push( function() {
+        OneSignal.SERVICE_WORKER_UPDATER_PATH = "OneSignalSDKUpdaterWorker.js.php";
+                      OneSignal.SERVICE_WORKER_PATH = "OneSignalSDKWorker.js.php";
+                      OneSignal.SERVICE_WORKER_PARAM = { scope: "/" };
+        OneSignal.setDefaultNotificationUrl("https://www.sentinelone.com");
+        var oneSignal_options = {};
+        window._oneSignalInitOptions = oneSignal_options;
+
+        oneSignal_options['wordpress'] = true;
+oneSignal_options['appId'] = 'acaf2329-c613-4dbe-a651-1ed5a45c3762';
+oneSignal_options['allowLocalhostAsSecureOrigin'] = true;
+oneSignal_options['welcomeNotification'] = { };
+oneSignal_options['welcomeNotification']['disable'] = true;
+oneSignal_options['path'] = "https://www.sentinelone.com/wp-content/plugins/onesignal-free-web-push-notifications/sdk_files/";
+oneSignal_options['safari_web_id'] = "web.onesignal.auto.1f7bf174-83d3-440c-93ed-a44b9d28ad31";
+oneSignal_options['persistNotification'] = true;
+oneSignal_options['promptOptions'] = { };
+                OneSignal.init(window._oneSignalInitOptions);
+                OneSignal.showSlidedownPrompt();      });
+
+      function documentInitOneSignal() {
+        var oneSignal_elements = document.getElementsByClassName("OneSignal-prompt");
+
+        var oneSignalLinkClickHandler = function(event) { OneSignal.push(['registerForPushNotifications']); event.preventDefault(); };        for(var i = 0; i < oneSignal_elements.length; i++)
+          oneSignal_elements[i].addEventListener('click', oneSignalLinkClickHandler, false);
+      }
+
+      if (document.readyState === 'complete') {
+           documentInitOneSignal();
+      }
+      else {
+           window.addEventListener("load", function(event){
+               documentInitOneSignal();
+          });
+      }
+    </script>
+<link rel="icon" href="https://www.sentinelone.com/wp-content/uploads/2017/06/cropped-s1-favicon-big-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://www.sentinelone.com/wp-content/uploads/2017/06/cropped-s1-favicon-big-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.sentinelone.com/wp-content/uploads/2017/06/cropped-s1-favicon-big-180x180.png" />
+<meta name="msapplication-TileImage" content="https://www.sentinelone.com/wp-content/uploads/2017/06/cropped-s1-favicon-big-270x270.png" />
+<style type="text/css" id="wp-custom-css">
+			body.single-labs .archive-single-post.labs #primary .entry-content table {
+    word-break: break-word;
+}
+.custom_code .code-wrap p, article.hentry p {
+    word-break: break-word;
+}		</style>
+<script>
+		/*MktoForms2 = {
+			isfacade: true,
+			getForm: function(){ return MktoForms2.getForm.apply( null, arguments ); },
+			whenRendered: function(){ MktoForms2Cache.whenRendered.push( arguments ) },
+			whenReady: function(){ MktoForms2Cache.whenReady.push( arguments ) },
+			loadForm: function(){ MktoForms2Cache.loadForm.push( arguments ) },
+			onFormRender: function(){ MktoForms2Cache.onFormRender.push( arguments ) }
+		};
+		MktoForms2Cache = {
+			whenRendered: [],
+			whenReady: [],
+			onFormRender: [],
+			loadForm: [],
+			init: function() {
+				for ( var i in MktoForms2Cache.onFormRender ) {
+					MktoForms2.onFormRender.apply( null, MktoForms2Cache.onFormRender[i] );
+				}
+				for ( var i in MktoForms2Cache.whenReady ) {
+					MktoForms2.whenReady.apply( null, MktoForms2Cache.whenReady[i] );
+				}
+				for ( var i in MktoForms2Cache.whenRendered ) {
+					MktoForms2.whenRendered.apply( null, MktoForms2Cache.whenRendered[i] );
+				}
+				for ( var i in MktoForms2Cache.loadForm ) {
+					MktoForms2.loadForm.apply( null, MktoForms2Cache.loadForm[i] );
+				}
+			}
+		}*/
+	</script>
+
+<script>
+	(function(w,q){w['QualifiedObject']=q;w[q]=w[q]||function(){
+	(w[q].q=w[q].q||[]).push(arguments)};})(window,'qualified')
+	</script>
+<script async src="https://js.qualified.com/qualified.js?token=ZQoyHXFTqngPcfcB"></script>
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KJPGLC9EVP"></script>
+<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-KJPGLC9EVP');
+	</script>
+
+<script>
+		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-KGGXSJ');
+	</script>
+
+<style>@media (max-width:1162px){.packages_table .heading{margin:0 2rem 60px}}.block-1 .entries{gap:1rem;display:flex;justify-content:space-between}.block-1 .container{overflow:visible}.block-0.header section.page_head_v2{padding:14rem 0 calc(8rem + 150px);min-height:unset}.block-1 .entries{gap:1rem;display:flex;justify-content:space-between;overflow:visible}@media (max-width:768px){.block-1 .entries{flex-direction:column}}.block-1 .container{overflow:visible}.block-1 h2{margin-bottom:32px;font-weight:400;text-align:left}.block-1 section{padding-top:0;margin-top:-150px}.block-1 .entry{width:calc(50% - 1rem);border-radius:20px;background:var(--White, #FFF);box-shadow:0px 0px 40px 0px rgba(38, 49, 209, 0.25);padding:29px 33px;box-sizing:border-box}@media (max-width:768px){.block-1 .entry{width:100%;max-width:575px;margin:0 auto}}.block-1 .entry .upper{padding-bottom:24px;position:relative}.block-1 .upper .price{position:absolute;right:0;top:0;color:#1A1B2E;font-size:48px;font-style:normal;font-weight:400;line-height:48px}.block-1 .upper .price span{font-size:13px;font-style:normal;font-weight:400;line-height:20px;display:block}.block-1 .entry h4{font-size:40px;font-style:normal;line-height:1;letter-spacing:-2.08px}@media (max-width:768px){.block-1 .entry h4{font-size:32px}}.block-1 .entry h4 .gradient{background:linear-gradient(266deg, #56eef4 15.61%, #6b0aea 122.97%);background-clip:border-box;background-clip:text;-webkit-background-clip:text;color:transparent;font-weight:400}@media (max-width:1100px){.block-1 .entry h4 .gradient{display:block}}.block-1 .entry h4,.block-1 .entry .blurb{color:#1A1B2E;margin-bottom:14px}.block-1 .entry .blurb{margin-bottom:33px;font-size:13px;font-style:normal;font-weight:400;line-height:16px;font-family:IBM Plex Sans, sans-serif}.block-1 .entry .lower{padding-top:24px;position:relative}.block-1 .entry .lower::before{content:'';width:100%;height:1px;position:absolute;top:0;left:0;background-color:#DFE1EF}.block-1 .entry .lower p{color:#1A1B2E;margin-bottom:16px;font-size:12px;font-style:normal;font-weight:400;line-height:16px;font-family:IBM Plex Sans, sans-serif}.block-1 .entry .lower .bullet{color:#5A5C76;font-size:15px;font-style:normal;font-weight:400;line-height:23px;padding-left:30px;position:relative;font-family:Gotham A, Gotham B, sans-serif}.block-1 .entry .lower .bullet:first-of-type{margin-bottom:24px}.block-1 .entry .lower .bullet::before{content:'';background-image:url('data:image/svg+xml,<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.1665 10.5036L7.9949 14.1667L15.8332 6.66675" stroke="%236B0AEA" stroke-width="3"/></svg>');width:20px;height:20px;left:0;top:0;background-size:cover;position:absolute}.card_grid .heading{text-align:center;margin-bottom:48px}.card_grid .heading h2{margin-bottom:24px}.card_grid.grid-007 h6{font-family:Gotham A, Gotham B, sans-serif}.card_grid.grid-007 p{font-family:IBM Plex Sans, sans-serif}.block-4 .card_grid.grid-007 h6{color:#fff}.block-4 .card_grid.grid-007 p{color:#9193A8}#backed-by-the-industry .card_grid.grid-002 .entries .entry ul li{font-family:IBM Plex Sans, sans-serif}#backed-by-the-industry .card_grid.grid-002 .entries .entry ul li::before{color:#6B0AEA}#backed-by-the-industry h2{font-family:Gotham A, Gotham B, sans-serif;font-style:normal;font-weight:700;font-size:48px;line-height:44px;text-align:center;letter-spacing:-0.05em;color:#0B0C1B;margin:0 0 8px}@media (max-width:640px){#backed-by-the-industry h2{font-size:40px;line-height:40px}}#backed-by-the-industry h3{font-family:Gotham A, Gotham B, sans-serif;font-style:normal;font-weight:300;font-size:28px;line-height:32px;text-align:center;letter-spacing:-0.05em;color:#5A5C76;margin:0}@media (max-width:640px){#backed-by-the-industry h3{font-size:24px;line-height:28px}}#backed-by-the-industry .card_grid.grid-002 .entries .entry h6::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(270deg, rgba(57, 240, 186, 0) 0%, #6B0AEA 100%)}#backed-by-the-industry .card_grid.grid-002 .container{overflow:visible}#backed-by-the-industry .card_grid.grid-002 .entries .entry .entry-inner{background:rgba(223, 225, 239, 0.15);box-shadow:0px 10px 50px rgba(38, 49, 209, 0.25);border-radius:20px}#backed-by-the-industry .card_grid.grid-002 .entries .entry h6{color:#0B0C1B;color:#0B0C1B;margin:0 0 1rem}#backed-by-the-industry .card_grid.grid-002 .entries .entry ul{color:#5A5C76}.table-wrapper .price{display:block;font-size:20px}.packages_table .legal{color:#5A5C76;margin:0 auto;max-width:800px;padding:0 2rem;margin-top:40px;font-size:12px}@media (min-width:1162px){.packages_table .legal{margin-left:200px;padding-left:0}}.packages_table .dt.table-wrapper .row-label{-webkit-box-align:center;-ms-flex-align:center;align-items:flex-start;border-bottom:1px solid #dfe1ef;-webkit-box-sizing:border-box;box-sizing:border-box;display:-webkit-box;display:-ms-flexbox;display:flex;height:100px;padding:15px 0;flex-direction:column;justify-content:center;text-align:left;color:#5A5C76}.packages_table .table-wrapper .table-body .row:first-of-type .col{color:#000}.packages_table .row-heading span{display:block;margin-top:10px;font-size:12px}.packages_table .table-wrapper.m.accordion .row-label span{display:block;margin-top:10px;font-size:12px}.packages_table .table-wrapper .row-label{flex-direction:column;align-items:flex-start;justify-content:center;font-family:Gotham A, Gotham B, sans-serif;font-size:14px}.packages_table .table-wrapper.m.accordion .row:first-of-type .col{color:#000}.packages_table .dt.table-wrapper .table-body .row:first-of-type{font-weight:500;color:#0B0C1B;font-size:16px;font-style:normal;line-height:20px;letter-spacing:-0.32px;font-family:Gotham A, Gotham B, sans-serif}.packages_table .table-wrapper.m.accordion .row:first-of-type{flex-direction:column-reverse}.packages_table .table-wrapper.m.accordion .row:first-of-type .row-label{padding-bottom:0}.packages_table .table-wrapper.m.accordion .row:first-of-type .col{padding-top:0;font-weight:700}</style>
+</head>
+<body class="page-template page-template-carbine page-template-template-v2 page-template-carbinetemplate-v2-php page page-id-36314 no-sidebar page-slug-platform-packages site-www">
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KGGXSJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header class="header  hasbanner">
+<div class="banner" data-close="0a60a02eceb844f305ef4d855230aa40" style="background: linear-gradient(90deg, #e65757 0%, #6b0aea 50%, #e65757 100%);">
+<div class="container">
+<div class="wide">
+<span>SentinelOne Completes Acquisition of PingSafe</span>
+<a class href="https://s1.ai/cns-p" target>
+Learn More <svg width="9" height="12" viewBox="0 0 9 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1L7 6L1 11" stroke="white" stroke-width="1.5" />
+</svg>
+</a>
+<span id="close_banner">
+<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1L12 12" stroke="white" stroke-width="1.25" stroke-linecap="round" />
+<path d="M12 1L0.999999 12" stroke="white" stroke-width="1.25" stroke-linecap="round" />
+</svg>
+</span>
+</div>
+<div class="narrow">
+<a class href="https://s1.ai/cns-p" target>
+SentinelOne Completes Acquisition of PingSafe </a>
+</div>
+</div>
+</div>
+<div class="top-bar">
+<div class="container">
+<div class="container-inner">
+<div class="top-bar-wrap">
+<span class="breach">Experiencing a Breach?</span><div class="menu-top-bar-container"><ul id="menu-top-bar" class="menu"><li id="menu-item-16921" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16921"><a href="tel:18558683733">1-855-868-3733</a></li>
+<li id="menu-item-25727" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-25727"><a href="/contact/">Contact</a></li>
+<li id="menu-item-16923" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16923"><a href="https://www.sentinelone.com/blog/">Cybersecurity Blog</a></li>
+</ul></div> <button class="search">
+<span class="light">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/search-icon-white.svg" alt="Search Icon White" width="24" height="24" />
+</span>
+<span class="dark">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/search-icon.svg" alt="Search Icon" width="24" height="24" />
+</span>
+</button>
+<div class="search-form">
+<form autocomplete="off" method="get" action="https://www.sentinelone.com">
+<fieldset>
+<input type="search" name="s" placeholder="Search ..." value />
+<button class="search" type="submit">
+<span class="light">
+<img class="lazy icon-search" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/search-icon-white.svg" alt="Search Icon White" width="24" height="24" />
+<img class="lazy icon-down" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='16'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/navigation-close.svg" alt="Navigation Close" width="18" height="16" />
+</span>
+<span class="dark">
+<img class="lazy icon-search" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/search-icon.svg" alt="Search Icon" width="24" height="24" />
+<img class="lazy icon-down" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='16'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/navigation-close-dark.svg" alt="Navigation Close Dark" width="18" height="16" />
+</span>
+</button>
+</fieldset>
+</form>
+</div>
+</div>
+</div>
+<div class="lang-select">
+<span class="label">en</span>
+<ul>
+<li class="current"><span data-subdomain="US" href="https://www.sentinelone.com/platform-packages/">English</span></li><li class><a data-subdomain="JP" href="https://jp.sentinelone.com">日本語</a></li><li class><a data-subdomain="DE" href="https://de.sentinelone.com">Deutsch</a></li><li class><a data-subdomain="ES" href="https://es.sentinelone.com">Español</a></li><li class><a data-subdomain="FR" href="https://fr.sentinelone.com">Français</a></li><li class><a data-subdomain="IT" href="https://it.sentinelone.com">Italiano</a></li><li class><a data-subdomain="NL" href="https://nl.sentinelone.com">Dutch</a></li><li class><a data-subdomain="KR" href="https://kr.sentinelone.com">한국어</a></li> </ul>
+</div>
+</div>
+</div>
+<div class="navigation">
+<div class="container">
+<div class="logo fadein animated">
+<a href="/">
+<img class="lazy light" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='567.24' height='95.88'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/s1-logo-color-light.svg" alt="S1 Logo Color Light" width="567.24" height="95.88" />
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='567.24' height='95.88'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/s1-logo-color.svg" alt="S1 Logo Color" width="567.24" height="95.88" />
+</a>
+</div>
+<div class="nav-holder">
+<div class="nav-frame fadein animated delay-1s">
+<div class="menu-overlay"></div>
+<div class="menu-carbine-primary-container">
+<div id="menu-carbine-primary" class="menu">
+<div class="marker"></div>
+<div class="mega-wrap"><div class="mega-wrap-inner"></div></div>
+<div class="menu-root-item active ">
+<a href="/platform/" target>Platform</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Platform Overview</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Platform</strong></span>
+<span class="subtitle">Welcome to Integrated<br>Enterprise Security</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-xdr-protection/" target>
+<div class="labels">
+<span class="title"><strong>Singularity XDR</strong></span>
+<span class="subtitle">Native & Open Protection, <br>Detection, and Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/data-lake/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Data Lake</strong></span>
+<span class="subtitle">AI-Powered,<br>Unified Data Lake</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/how-singularity-xdr-works/" target>
+<div class="labels">
+<span class="title"><strong>How It Works</strong></span>
+<span class="subtitle">The Singularity XDR Difference</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/partners/singularity-marketplace/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Marketplace</strong></span>
+<span class="subtitle">One-Click Integrations to Unlock the Power of XDR</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Surfaces</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/surfaces/endpoint/" target>
+<div class="labels">
+<span class="title"><strong>Endpoint</strong></span>
+<span class="subtitle">Autonomous Prevention, Detection, and Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/surfaces/cloud/" target>
+<div class="labels">
+<span class="title"><strong>Cloud</strong></span>
+<span class="subtitle">Autonomous Runtime Protection for Workloads</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/surfaces/identity/" target>
+<div class="labels">
+<span class="title"><strong>Identity</strong></span>
+<span class="subtitle">Autonomous Identity & Credential Protection</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Platform Packages</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-complete/" target>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Complete</span>
+<span class="subtitle">The Standard for Enterprise Cybersecurity</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-control/" target>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Control</span>
+<span class="subtitle">Organization-Wide <br>Protection and Control</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-core/" target>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Core</span>
+<span class="subtitle">Cloud-Native NGAV</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 active">
+<a href="/platform-packages/" target>
+<div class="labels">
+<span class="title"><strong>Package Comparison</strong></span>
+<span class="subtitle">Our Platform at a Glance</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline icon cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Platform Products</div>
+<ul class="submenu twoline icon cols-2">
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-cloud-workload-security/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityCloud_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Cloud Workload Security</span>
+<span class="subtitle">Real-Time Cloud Workload Protection Platform</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/purple/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2023/11/Purple_AI@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Purple AI</strong></span>
+<span class="subtitle">Accelerate SecOps with Generative AI</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-mobile/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityMobile_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Mobile</span>
+<span class="subtitle">Mobile Threat Defense</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-threat-intelligence/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2023/11/Threat_Intel@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong><br/> Threat Intelligence</span>
+<span class="subtitle">Comprehensive adversary intelligence</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-cloud-data-security/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2023/07/Frame-61.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Cloud <br/>Data Security</span>
+<span class="subtitle">AI-Powered Threat Detection</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-remoteops-forensics/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityRemoteOps_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong><br/> RemoteOps Forensics</span>
+<span class="subtitle">Orchestrate Forensics at Scale</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-identity/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityIdentity_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Identity</span>
+<span class="subtitle">Identity Threat Detection<br> and Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-ranger-ad/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityRangerAD_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Ranger AD</span>
+<span class="subtitle">Active Directory Attack Surface Reduction</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-ranger-insights/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityRanger_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Ranger Insights</span>
+<span class="subtitle">Rogue Asset Discovery</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-hologram/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityHologram_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Hologram</span>
+<span class="subtitle">Deception Protection</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/why-sentinelone/" target>Why SentinelOne?</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Why SentinelOne?</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/why-sentinelone/" target>
+<div class="labels">
+<span class="title"><strong>Why SentinelOne?</strong></span>
+<span class="subtitle">Cybersecurity Built<br>for What’s Next</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/customer-page/" target>
+<div class="labels">
+<span class="title"><strong>Our Customers</strong></span>
+<span class="subtitle">Trusted by the World’s Leading Enterprises</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/industry-recognition/" target>
+<div class="labels">
+<span class="title"><strong>Industry Recognition</strong></span>
+<span class="subtitle">Tested and Proven <br>by the Experts</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/company/" target>
+<div class="labels">
+<span class="title"><strong>About Us</strong></span>
+<span class="subtitle">The Industry Leader in Autonomous Cybersecurity</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Compare SentinelOne</div>
+<ul class="submenu twoline cols-2">
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/crowdstrike/" target>
+<div class="labels">
+<span class="title"><strong>CrowdStrike</strong></span>
+<span class="subtitle">Cyber Dependent <br>on a Crowd</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/mcafee/" target>
+<div class="labels">
+<span class="title"><strong>McAfee</strong></span>
+<span class="subtitle">Pale Performance, <br>More Maintenance</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/microsoft/" target>
+<div class="labels">
+<span class="title"><strong>Microsoft</strong></span>
+<span class="subtitle">Platform Coverage <br>That Compromises</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/trend-micro/" target>
+<div class="labels">
+<span class="title"><strong>Trend Micro</strong></span>
+<span class="subtitle">The Risk of DevOps Disruption</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/palo-alto-networks/" target>
+<div class="labels">
+<span class="title"><strong>Palo Alto Networks</strong></span>
+<span class="subtitle">Hard to Deploy, <br>Harder to Manage</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/carbon-black/" target>
+<div class="labels">
+<span class="title"><strong>Carbon Black</strong></span>
+<span class="subtitle">Adapt Only as Quickly <br>as Your Block Lists</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/symantec/" target>
+<div class="labels">
+<span class="title"><strong>Symantec</strong></span>
+<span class="subtitle">Security Limited <br>to Signatures</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Verticals</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/platform/energy/" target>
+<div class="labels">
+<span class="title"><strong>Energy</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/federal-government/" target>
+<div class="labels">
+<span class="title"><strong>Federal Government</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/finance/" target>
+<div class="labels">
+<span class="title"><strong>Finance</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/healthcare/" target>
+<div class="labels">
+<span class="title"><strong>Healthcare</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/highereducation/" target>
+<div class="labels">
+<span class="title"><strong>Higher Education</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/platform-cybersecurity-for-k12-education/" target>
+<div class="labels">
+<span class="title"><strong>K-12 Education</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/manufacturing/" target>
+<div class="labels">
+<span class="title"><strong>Manufacturing</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/retail/" target>
+<div class="labels">
+<span class="title"><strong>Retail</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/global-services/services-overview/" target>Services</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Strategic Services</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/pinnacle-one/" target>
+<div class="labels">
+<span class="title"><strong>PinnacleOne</strong></span>
+<span class="subtitle">Strategic Advisory Group</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href=" https://www.sentinelone.com/global-services/services-overview/" target>Services Overview</a>
+</li>
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Threat Services</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/watchtower/" target>
+<div class="labels">
+<span class="title"><strong>WatchTower </strong><br/> Threat Hunting</span>
+<span class="subtitle">Hunting for Emerging Threat Campaigns</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/vigilance-respond/" target>
+<div class="labels">
+<span class="title"><strong>Vigilance Respond </strong><br/> MDR</span>
+<span class="subtitle">Dedicated SOC <br>Expertise & Analysis</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/vigilance-respond-pro/" target>
+<div class="labels">
+<span class="title"><strong>Vigilance Respond Pro </strong><br/> MDR + DFIR</span>
+<span class="subtitle">24x7 MDR with Full-Scale Investigation & Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Support, Deployment, & Health</div>
+<ul class="submenu twoline cols-2">
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/technical-account-management/" target>
+<div class="labels">
+<span class="title"><strong>Technical Account Management</strong></span>
+<span class="subtitle">Customer Success with Personalized Service</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/sentinelone-go/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne GO</strong></span>
+<span class="subtitle">Guided Onboarding & Deployment Advisory</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/university/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne University</strong></span>
+<span class="subtitle">Live and On-Demand Training</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/support-services/" target>
+<div class="labels">
+<span class="title"><strong>Support Services</strong></span>
+<span class="subtitle">Tiered Support Options for Every Organization</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="https://community.sentinelone.com/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne Community</strong></span>
+<span class="subtitle">Community Login</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/partners/partner-overview/" target>Partners</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Our Network</div>
+<ul class="submenu twoline cols-2">
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/mssp-partners/" target>
+<div class="labels">
+<span class="title"><strong>MSSP Partners</strong></span>
+<span class="subtitle">Succeed Faster <br>with SentinelOne</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/singularity-marketplace/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Marketplace</strong></span>
+<span class="subtitle">Extend the Power <br>of S1 Technology</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/cyber-risk-partners/" target>
+<div class="labels">
+<span class="title"><strong>Cyber Risk <br/> Partners</strong></span>
+<span class="subtitle">Enlist Pro Response <br>and Advisory Teams</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/technology-alliance/" target>
+<div class="labels">
+<span class="title"><strong>Technology Alliances</strong></span>
+<span class="subtitle">Integrated, Enterprise-Scale Solutions</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/sentinelone-for-aws/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne for AWS</strong></span>
+<span class="subtitle">Hosted in AWS Regions Around the World</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="https://partners.sentinelone.com/English/" target>
+<div class="labels">
+<span class="title"><strong>Channel Partners</strong></span>
+<span class="subtitle">Deliver the Right <br>Solutions, Together</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href="https://www.sentinelone.com/partners/partner-overview/" target>Program Overview</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/resources/" target>Resources</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Resource Center</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/case-study/" target>
+<div class="labels">
+<span class="title"><strong>Case Studies</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/data-sheet/" target>
+<div class="labels">
+<span class="title"><strong>Data Sheets</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/ebooks/" target>
+<div class="labels">
+<span class="title"><strong>eBooks</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/report/" target>
+<div class="labels">
+<span class="title"><strong>Reports</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/video/" target>
+<div class="labels">
+<span class="title"><strong>Videos</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/webinars/" target>
+<div class="labels">
+<span class="title"><strong>Webinars</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/white-paper/" target>
+<div class="labels">
+<span class="title"><strong>White Papers</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href="https://www.sentinelone.com/resources/" target>View All Resources</a>
+</li>
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Blog</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/cyber-response/" target>
+<div class="labels">
+<span class="title"><strong>Cyber Response</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/spotlight/" target>
+<div class="labels">
+<span class="title"><strong>Feature Spotlight</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/for-ciso-cio/" target>
+<div class="labels">
+<span class="title"><strong>For CISO/CIO</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/from-the-front-lines/" target>
+<div class="labels">
+<span class="title"><strong>From the Front Lines</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/identity/" target>
+<div class="labels">
+<span class="title"><strong>Identity</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/cloud/" target>
+<div class="labels">
+<span class="title"><strong>Cloud</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/macos-security-sentinelone/" target>
+<div class="labels">
+<span class="title"><strong>macOS</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne Blog</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href="/blog/" target>Blog</a>
+</li>
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Tech Resources</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/labs/" target>
+<div class="labels">
+<span class="title"><strong>SentinelLABS</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/anthology/" target>
+<div class="labels">
+<span class="title"><strong>Ransomware Anthology</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/cybersecurity-101/" target>
+<div class="labels">
+<span class="title"><strong>Cybersecurity 101</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/company/" target>About</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-3">
+<div class="submenu-wrap">
+<div class="menu-label">About SentinelOne</div>
+<ul class="submenu twoline cols-3">
+<li class="menu-item twoline cols-3 ">
+<a href="/company/" target>
+<div class="labels">
+<span class="title"><strong>About SentinelOne</strong></span>
+<span class="subtitle">The Industry Leader in Cybersecurity</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="https://investors.sentinelone.com/overview/default.aspx" target>
+<div class="labels">
+<span class="title"><strong>Investor Relations</strong></span>
+<span class="subtitle">Financial Information & Events</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/labs/" target>
+<div class="labels">
+<span class="title"><strong>SentinelLABS</strong></span>
+<span class="subtitle">Threat Research for <br>the Modern Threat Hunter</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/careers/" target>
+<div class="labels">
+<span class="title"><strong>Careers</strong></span>
+<span class="subtitle">The Latest Job Opportunities</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/press/" target>
+<div class="labels">
+<span class="title"><strong>Press & News</strong></span>
+<span class="subtitle">Company Announcements</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/blog/" target>
+<div class="labels">
+<span class="title"><strong>Cybersecurity Blog</strong></span>
+<span class="subtitle">The Latest Cybersecurity Threats, News, & More</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/lp/f1-racing/" target>
+<div class="labels">
+<span class="title"><strong>F1 Racing</strong></span>
+<span class="subtitle">SentinelOne & <br>Aston Martin F1 Team</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/faq/" target>
+<div class="labels">
+<span class="title"><strong>FAQ</strong></span>
+<span class="subtitle">Get Answers to Our Most Frequently Asked Questions</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="https://www.dataset.com/" target>
+<div class="labels">
+<span class="title"><strong>DataSet</strong></span>
+<span class="subtitle">The Live Data Platform</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/s-foundation/" target>
+<div class="labels">
+<span class="title"><strong>S Foundation</strong></span>
+<span class="subtitle">Securing a Safer Future for All</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/lp/s-ventures/" target>
+<div class="labels">
+<span class="title"><strong>S Ventures</strong></span>
+<span class="subtitle">Investing in the Next Generation </br>of Security and Data</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/brand/" target>
+<div class="labels">
+<span class="title"><strong>Brand</strong></span>
+<span class="subtitle">SentinelOne Brand Guidelines</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="lang-select">
+<span class="label">en</span>
+<ul>
+<li class="current"><span data-subdomain="US" href="https://www.sentinelone.com/platform-packages/">English</span></li><li class><a data-subdomain="JP" href="https://jp.sentinelone.com">日本語</a></li><li class><a data-subdomain="DE" href="https://de.sentinelone.com">Deutsch</a></li><li class><a data-subdomain="ES" href="https://es.sentinelone.com">Español</a></li><li class><a data-subdomain="FR" href="https://fr.sentinelone.com">Français</a></li><li class><a data-subdomain="IT" href="https://it.sentinelone.com">Italiano</a></li><li class><a data-subdomain="NL" href="https://nl.sentinelone.com">Dutch</a></li><li class><a data-subdomain="KR" href="https://kr.sentinelone.com">한국어</a></li> </ul>
+</div>
+<div class="menu-toggle"><span></span></div>
+</div>
+<a class="demo fadein animated" href="/request-demo/"><span>Get a Demo</span></a>
+<div class="nav-bg"></div>
+<div class="nav-drawer">
+<div class="upper">
+<div class="logo fadein animated">
+<a href="/">
+<img class="lazy light" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='567.24' height='95.88'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/s1-logo-color-light.svg" alt="S1 Logo Color Light" width="567.24" height="95.88" />
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='567.24' height='95.88'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/s1-logo-color.svg" alt="S1 Logo Color" width="567.24" height="95.88" />
+</a>
+</div>
+<div class="toolbar">
+<div class="back"> <img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='8' height='12'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/navigation-arrow-left.svg" alt="Navigation Arrow Left" width="8" height="12" />
+<span>Back</span></div>
+<div class="close"> <img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='16'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/navigation-close.svg" alt="Navigation Close" width="18" height="16" />
+</div>
+</div>
+<div class="menu-wrapper">
+<div class="menu-carbine-primary-container">
+<div id="menu-carbine-primary" class="menu">
+<div class="marker"></div>
+<div class="mega-wrap"><div class="mega-wrap-inner"></div></div>
+<div class="menu-root-item active ">
+<a href="/platform/" target>Platform</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Platform Overview</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Platform</strong></span>
+<span class="subtitle">Welcome to Integrated<br>Enterprise Security</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-xdr-protection/" target>
+<div class="labels">
+<span class="title"><strong>Singularity XDR</strong></span>
+<span class="subtitle">Native & Open Protection, <br>Detection, and Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/data-lake/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Data Lake</strong></span>
+<span class="subtitle">AI-Powered,<br>Unified Data Lake</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/how-singularity-xdr-works/" target>
+<div class="labels">
+<span class="title"><strong>How It Works</strong></span>
+<span class="subtitle">The Singularity XDR Difference</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/partners/singularity-marketplace/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Marketplace</strong></span>
+<span class="subtitle">One-Click Integrations to Unlock the Power of XDR</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Surfaces</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/surfaces/endpoint/" target>
+<div class="labels">
+<span class="title"><strong>Endpoint</strong></span>
+<span class="subtitle">Autonomous Prevention, Detection, and Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/surfaces/cloud/" target>
+<div class="labels">
+<span class="title"><strong>Cloud</strong></span>
+<span class="subtitle">Autonomous Runtime Protection for Workloads</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/surfaces/identity/" target>
+<div class="labels">
+<span class="title"><strong>Identity</strong></span>
+<span class="subtitle">Autonomous Identity & Credential Protection</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Platform Packages</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-complete/" target>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Complete</span>
+<span class="subtitle">The Standard for Enterprise Cybersecurity</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-control/" target>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Control</span>
+<span class="subtitle">Organization-Wide <br>Protection and Control</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/platform/singularity-core/" target>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Core</span>
+<span class="subtitle">Cloud-Native NGAV</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 active">
+<a href="/platform-packages/" target>
+<div class="labels">
+<span class="title"><strong>Package Comparison</strong></span>
+<span class="subtitle">Our Platform at a Glance</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline icon cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Platform Products</div>
+<ul class="submenu twoline icon cols-2">
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-cloud-workload-security/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityCloud_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Cloud Workload Security</span>
+<span class="subtitle">Real-Time Cloud Workload Protection Platform</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/purple/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2023/11/Purple_AI@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Purple AI</strong></span>
+<span class="subtitle">Accelerate SecOps with Generative AI</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-mobile/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityMobile_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Mobile</span>
+<span class="subtitle">Mobile Threat Defense</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-threat-intelligence/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2023/11/Threat_Intel@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong><br/> Threat Intelligence</span>
+<span class="subtitle">Comprehensive adversary intelligence</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-cloud-data-security/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2023/07/Frame-61.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Cloud <br/>Data Security</span>
+<span class="subtitle">AI-Powered Threat Detection</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-remoteops-forensics/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityRemoteOps_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong><br/> RemoteOps Forensics</span>
+<span class="subtitle">Orchestrate Forensics at Scale</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-identity/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityIdentity_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Identity</span>
+<span class="subtitle">Identity Threat Detection<br> and Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-ranger-ad/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityRangerAD_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Ranger AD</span>
+<span class="subtitle">Active Directory Attack Surface Reduction</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-ranger-insights/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityRanger_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Ranger Insights</span>
+<span class="subtitle">Rogue Asset Discovery</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline icon cols-2 ">
+<a href="/platform/singularity-hologram/" target>
+<div class="iconbox lazy" data-bg="https://www.sentinelone.com/wp-content/uploads/2022/09/SingularityHologram_Icon_Nav_36x36@2x.png"></div>
+<div class="labels">
+<span class="title"><strong>Singularity </strong> Hologram</span>
+<span class="subtitle">Deception Protection</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/why-sentinelone/" target>Why SentinelOne?</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Why SentinelOne?</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/why-sentinelone/" target>
+<div class="labels">
+<span class="title"><strong>Why SentinelOne?</strong></span>
+<span class="subtitle">Cybersecurity Built<br>for What’s Next</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/customer-page/" target>
+<div class="labels">
+<span class="title"><strong>Our Customers</strong></span>
+<span class="subtitle">Trusted by the World’s Leading Enterprises</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/industry-recognition/" target>
+<div class="labels">
+<span class="title"><strong>Industry Recognition</strong></span>
+<span class="subtitle">Tested and Proven <br>by the Experts</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/company/" target>
+<div class="labels">
+<span class="title"><strong>About Us</strong></span>
+<span class="subtitle">The Industry Leader in Autonomous Cybersecurity</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Compare SentinelOne</div>
+<ul class="submenu twoline cols-2">
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/crowdstrike/" target>
+<div class="labels">
+<span class="title"><strong>CrowdStrike</strong></span>
+<span class="subtitle">Cyber Dependent <br>on a Crowd</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/mcafee/" target>
+<div class="labels">
+<span class="title"><strong>McAfee</strong></span>
+<span class="subtitle">Pale Performance, <br>More Maintenance</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/microsoft/" target>
+<div class="labels">
+<span class="title"><strong>Microsoft</strong></span>
+<span class="subtitle">Platform Coverage <br>That Compromises</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/trend-micro/" target>
+<div class="labels">
+<span class="title"><strong>Trend Micro</strong></span>
+<span class="subtitle">The Risk of DevOps Disruption</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/palo-alto-networks/" target>
+<div class="labels">
+<span class="title"><strong>Palo Alto Networks</strong></span>
+<span class="subtitle">Hard to Deploy, <br>Harder to Manage</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/carbon-black/" target>
+<div class="labels">
+<span class="title"><strong>Carbon Black</strong></span>
+<span class="subtitle">Adapt Only as Quickly <br>as Your Block Lists</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/vs/symantec/" target>
+<div class="labels">
+<span class="title"><strong>Symantec</strong></span>
+<span class="subtitle">Security Limited <br>to Signatures</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Verticals</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/platform/energy/" target>
+<div class="labels">
+<span class="title"><strong>Energy</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/federal-government/" target>
+<div class="labels">
+<span class="title"><strong>Federal Government</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/finance/" target>
+<div class="labels">
+<span class="title"><strong>Finance</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/healthcare/" target>
+<div class="labels">
+<span class="title"><strong>Healthcare</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/highereducation/" target>
+<div class="labels">
+<span class="title"><strong>Higher Education</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/platform-cybersecurity-for-k12-education/" target>
+<div class="labels">
+<span class="title"><strong>K-12 Education</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/manufacturing/" target>
+<div class="labels">
+<span class="title"><strong>Manufacturing</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/platform/retail/" target>
+<div class="labels">
+<span class="title"><strong>Retail</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/global-services/services-overview/" target>Services</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Strategic Services</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/pinnacle-one/" target>
+<div class="labels">
+<span class="title"><strong>PinnacleOne</strong></span>
+<span class="subtitle">Strategic Advisory Group</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href=" https://www.sentinelone.com/global-services/services-overview/" target>Services Overview</a>
+</li>
+<li class="menu-group twoline cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Threat Services</div>
+<ul class="submenu twoline cols-1">
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/watchtower/" target>
+<div class="labels">
+<span class="title"><strong>WatchTower </strong><br/> Threat Hunting</span>
+<span class="subtitle">Hunting for Emerging Threat Campaigns</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/vigilance-respond/" target>
+<div class="labels">
+<span class="title"><strong>Vigilance Respond </strong><br/> MDR</span>
+<span class="subtitle">Dedicated SOC <br>Expertise & Analysis</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-1 ">
+<a href="/global-services/vigilance-respond-pro/" target>
+<div class="labels">
+<span class="title"><strong>Vigilance Respond Pro </strong><br/> MDR + DFIR</span>
+<span class="subtitle">24x7 MDR with Full-Scale Investigation & Response</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="menu-group twoline cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Support, Deployment, & Health</div>
+<ul class="submenu twoline cols-2">
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/technical-account-management/" target>
+<div class="labels">
+<span class="title"><strong>Technical Account Management</strong></span>
+<span class="subtitle">Customer Success with Personalized Service</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/sentinelone-go/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne GO</strong></span>
+<span class="subtitle">Guided Onboarding & Deployment Advisory</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/university/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne University</strong></span>
+<span class="subtitle">Live and On-Demand Training</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/global-services/support-services/" target>
+<div class="labels">
+<span class="title"><strong>Support Services</strong></span>
+<span class="subtitle">Tiered Support Options for Every Organization</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="https://community.sentinelone.com/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne Community</strong></span>
+<span class="subtitle">Community Login</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/partners/partner-overview/" target>Partners</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-2">
+<div class="submenu-wrap">
+<div class="menu-label">Our Network</div>
+<ul class="submenu twoline cols-2">
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/mssp-partners/" target>
+<div class="labels">
+<span class="title"><strong>MSSP Partners</strong></span>
+<span class="subtitle">Succeed Faster <br>with SentinelOne</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/singularity-marketplace/" target>
+<div class="labels">
+<span class="title"><strong>Singularity Marketplace</strong></span>
+<span class="subtitle">Extend the Power <br>of S1 Technology</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/cyber-risk-partners/" target>
+<div class="labels">
+<span class="title"><strong>Cyber Risk <br/> Partners</strong></span>
+<span class="subtitle">Enlist Pro Response <br>and Advisory Teams</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/partners/technology-alliance/" target>
+<div class="labels">
+<span class="title"><strong>Technology Alliances</strong></span>
+<span class="subtitle">Integrated, Enterprise-Scale Solutions</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="/sentinelone-for-aws/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne for AWS</strong></span>
+<span class="subtitle">Hosted in AWS Regions Around the World</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-2 ">
+<a href="https://partners.sentinelone.com/English/" target>
+<div class="labels">
+<span class="title"><strong>Channel Partners</strong></span>
+<span class="subtitle">Deliver the Right <br>Solutions, Together</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href="https://www.sentinelone.com/partners/partner-overview/" target>Program Overview</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/resources/" target>Resources</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Resource Center</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/case-study/" target>
+<div class="labels">
+<span class="title"><strong>Case Studies</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/data-sheet/" target>
+<div class="labels">
+<span class="title"><strong>Data Sheets</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/ebooks/" target>
+<div class="labels">
+<span class="title"><strong>eBooks</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/report/" target>
+<div class="labels">
+<span class="title"><strong>Reports</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/video/" target>
+<div class="labels">
+<span class="title"><strong>Videos</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/webinars/" target>
+<div class="labels">
+<span class="title"><strong>Webinars</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/resources/category/white-paper/" target>
+<div class="labels">
+<span class="title"><strong>White Papers</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href="https://www.sentinelone.com/resources/" target>View All Resources</a>
+</li>
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Blog</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/cyber-response/" target>
+<div class="labels">
+<span class="title"><strong>Cyber Response</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/spotlight/" target>
+<div class="labels">
+<span class="title"><strong>Feature Spotlight</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/for-ciso-cio/" target>
+<div class="labels">
+<span class="title"><strong>For CISO/CIO</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/from-the-front-lines/" target>
+<div class="labels">
+<span class="title"><strong>From the Front Lines</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/identity/" target>
+<div class="labels">
+<span class="title"><strong>Identity</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/cloud/" target>
+<div class="labels">
+<span class="title"><strong>Cloud</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/category/macos-security-sentinelone/" target>
+<div class="labels">
+<span class="title"><strong>macOS</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/blog/" target>
+<div class="labels">
+<span class="title"><strong>SentinelOne Blog</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+<a class="sublink" href="/blog/" target>Blog</a>
+</li>
+<li class="menu-group single cols-1">
+<div class="submenu-wrap">
+<div class="menu-label">Tech Resources</div>
+<ul class="submenu single cols-1">
+<li class="menu-item single cols-1 ">
+<a href="/labs/" target>
+<div class="labels">
+<span class="title"><strong>SentinelLABS</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/anthology/" target>
+<div class="labels">
+<span class="title"><strong>Ransomware Anthology</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item single cols-1 ">
+<a href="/cybersecurity-101/" target>
+<div class="labels">
+<span class="title"><strong>Cybersecurity 101</strong></span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+<div class="menu-root-item  ">
+<a href="/company/" target>About</a>
+<div class="mega">
+<div class="container">
+<ul class="menu-groups">
+<li class="menu-group twoline cols-3">
+<div class="submenu-wrap">
+<div class="menu-label">About SentinelOne</div>
+<ul class="submenu twoline cols-3">
+<li class="menu-item twoline cols-3 ">
+<a href="/company/" target>
+<div class="labels">
+<span class="title"><strong>About SentinelOne</strong></span>
+<span class="subtitle">The Industry Leader in Cybersecurity</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="https://investors.sentinelone.com/overview/default.aspx" target>
+<div class="labels">
+<span class="title"><strong>Investor Relations</strong></span>
+<span class="subtitle">Financial Information & Events</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/labs/" target>
+<div class="labels">
+<span class="title"><strong>SentinelLABS</strong></span>
+<span class="subtitle">Threat Research for <br>the Modern Threat Hunter</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/careers/" target>
+<div class="labels">
+<span class="title"><strong>Careers</strong></span>
+<span class="subtitle">The Latest Job Opportunities</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/press/" target>
+<div class="labels">
+<span class="title"><strong>Press & News</strong></span>
+<span class="subtitle">Company Announcements</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/blog/" target>
+<div class="labels">
+<span class="title"><strong>Cybersecurity Blog</strong></span>
+<span class="subtitle">The Latest Cybersecurity Threats, News, & More</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/lp/f1-racing/" target>
+<div class="labels">
+<span class="title"><strong>F1 Racing</strong></span>
+<span class="subtitle">SentinelOne & <br>Aston Martin F1 Team</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/faq/" target>
+<div class="labels">
+<span class="title"><strong>FAQ</strong></span>
+<span class="subtitle">Get Answers to Our Most Frequently Asked Questions</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="https://www.dataset.com/" target>
+<div class="labels">
+<span class="title"><strong>DataSet</strong></span>
+<span class="subtitle">The Live Data Platform</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/s-foundation/" target>
+<div class="labels">
+<span class="title"><strong>S Foundation</strong></span>
+<span class="subtitle">Securing a Safer Future for All</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/lp/s-ventures/" target>
+<div class="labels">
+<span class="title"><strong>S Ventures</strong></span>
+<span class="subtitle">Investing in the Next Generation </br>of Security and Data</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+<li class="menu-item twoline cols-3 ">
+<a href="/brand/" target>
+<div class="labels">
+<span class="title"><strong>Brand</strong></span>
+<span class="subtitle">SentinelOne Brand Guidelines</span>
+</div>
+<div class="bg"></div>
+</a>
+</li>
+</ul>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="hover-underlay"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lower">
+<a class="demo fadein animated" href="/request-demo/">Get a Demo</a>
+<div class="secondary-links">
+<div class="menu-top-bar-container"><ul id="menu-top-bar-1" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16921"><a href="tel:18558683733">1-855-868-3733</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-25727"><a href="/contact/">Contact</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16923"><a href="https://www.sentinelone.com/blog/">Cybersecurity Blog</a></li>
+</ul></div><span class="breach">Experiencing a Breach?</span><div class="menu-top-bar-container"><ul id="menu-top-bar-2" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-16921"><a href="tel:18558683733">1-855-868-3733</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-25727"><a href="/contact/">Contact</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16923"><a href="https://www.sentinelone.com/blog/">Cybersecurity Blog</a></li>
+</ul></div> </div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<div class="main  with-footer with-short-header">
+<div id="singularity-platform" class="section-wrap header block-0">
+<section id="page_head_v2_baba139e15d1429916227ba8a837d24b" class="page_head_v2 baba139e15d1429916227ba8a837d24b light s7030 none     " style="background-color:#020202;">
+<div class="background desktop lazy" style="background-position:50% 50%;background-color:#020202;background-size:cover;" data-bg-multi="url( https://www.sentinelone.com/wp-content/uploads/2023/10/PlatformPackages_Hero.png )"></div>
+<div class="background mobile lazy" style="background-position:50% 50%;background-color:#020202;background-size:cover;" data-bg-multi="url( https://www.sentinelone.com/wp-content/uploads/2023/10/PlatformPackages_Hero.png )"></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="context">
+<div class="heading">
+<h1 class="title bold h1 wow fadeInDown">Singularity™ Platform</h1>
+<h2 class="title thin h1 wow fadeInUp" data-wow-delay=".3s">Solutions</h2>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="featured-packages" class="section-wrap  block-1">
+<section id="card_grid_f65abdb60d1429581b9cf00805c48909" class="card_grid side_side x3 f65abdb60d1429581b9cf00805c48909 grid-Array light  " style="background-color:;">
+<div class="background desktop lazy" style="background-position: 50% 50%;background-color:;background-size: cover;" data-bg-multi></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="heading">
+<h2 class="h2 bold wow fadeInDown">Featured Packages</h2>
+</div>
+<div class="swiper-object_bork">
+<div class="swiper-container_bork">
+<div class="entries swiper-wrapper_bork">
+</div>
+</div>
+<div class="carbine-swiper-button-prev_bork"></div>
+<div class="carbine-swiper-button-next_bork"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="section-2" class="section-wrap  block-2">
+<section id="packages_table_33297e4bd463f42a1083d9dc997aed3c" class="packages_table 33297e4bd463f42a1083d9dc997aed3c">
+<div class="container">
+<div class="inner">
+<div class="heading">
+<h2 class="h2">Compare All SentinelOne Packages</h2>
+<h3 class="h4 thin">Offering Feature-Rich, Autonomous Security Across the Enterprise</h3>
+</div>
+<div class="table-wrapper dt">
+<div class="table-heading row">
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin ">Core</h4>
+<div class="blurb">Cloud-Native NGAV</div>
+</div>
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin ">Control</h4>
+<div class="blurb">Security +<br/>Suite Features</div>
+</div>
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin ">Complete</h4>
+<div class="blurb">Best-in-class EPP<br/>and EDR</div>
+</div>
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin gradient">Commercial</h4>
+<div class="blurb">Foundational security</div>
+</div>
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin gradient">Enterprise</h4>
+<div class="blurb">Comprehensive security</div>
+</div>
+</div>
+<div class="table-body">
+<div class="row-heading">
+<div class="row-label">Price Per Endpoint<span>Price Displayed for <br>5-100 Workstations</span></div>
+<div class="row-label">Role-Based Access Control</div>
+<div class="row-label">Multi-Tenant
+Management</div>
+<div class="row-label">Endpoint Protection
+Platform (EPP)</div>
+<div class="row-label">Advanced EPP Controls (Device and Firewall Control, Remote Shell)</div>
+<div class="row-label">Endpoint Prevention, Detection, Response, and Remediation</div>
+<div class="row-label">Extended Detection and Response (XDR)</div>
+<div class="row-label">Data Retention</div>
+<div class="row-label">Threat-Hunting</div>
+<div class="row-label">Identity Threat Detection and Response (ITDR)</div>
+<div class="row-label">Network and Vulnerability Management</div>
+<div class="row-label">Digital Forensics and Incident Response (DFIR)</div>
+<div class="row-label">Guided Onboarding and Deployment Services</div>
+<div class="row-label">Training Services</div>
+</div>
+<div class="rows">
+<div class="row">
+<div class="col">$69.99</div>
+<div class="col">$79.99</div>
+<div class="col">$159.99</div>
+<div class="col">$209.99</div>
+<div class="col">call for pricing</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col">14 day</div>
+<div class="col">30 day</div>
+<div class="col">30 day</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+</div>
+</div>
+</div>
+</div>
+<div class="table-wrapper m accordion">
+<div class="group">
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin ">Core</h4>
+<div class="blurb">Cloud-Native NGAV</div>
+<svg class="toggle" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1.80676L7 7.80676L13 1.80676" stroke="#9193A8" stroke-width="2" stroke-linecap="round" />
+</svg>
+</div>
+<div class="rows">
+<div class="row">
+<div class="col">$69.99</div>
+<div class="row-label">Price Per Endpoint<span>Price Displayed for <br>5-100 Workstations</span></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Role-Based Access Control</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Multi-Tenant
+Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Protection
+Platform (EPP)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Advanced EPP Controls (Device and Firewall Control, Remote Shell)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Endpoint Prevention, Detection, Response, and Remediation</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Extended Detection and Response (XDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Data Retention</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Threat-Hunting</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Identity Threat Detection and Response (ITDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Network and Vulnerability Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Digital Forensics and Incident Response (DFIR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Guided Onboarding and Deployment Services</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Training Services</div>
+</div>
+</div>
+</div>
+<div class="group">
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin ">Control</h4>
+<div class="blurb">Security +<br/>Suite Features</div>
+<svg class="toggle" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1.80676L7 7.80676L13 1.80676" stroke="#9193A8" stroke-width="2" stroke-linecap="round" />
+</svg>
+</div>
+<div class="rows">
+<div class="row">
+<div class="col">$79.99</div>
+<div class="row-label">Price Per Endpoint<span>Price Displayed for <br>5-100 Workstations</span></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Role-Based Access Control</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Multi-Tenant
+Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Protection
+Platform (EPP)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Advanced EPP Controls (Device and Firewall Control, Remote Shell)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Prevention, Detection, Response, and Remediation</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Extended Detection and Response (XDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Data Retention</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Threat-Hunting</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Identity Threat Detection and Response (ITDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Network and Vulnerability Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Digital Forensics and Incident Response (DFIR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Guided Onboarding and Deployment Services</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Training Services</div>
+</div>
+</div>
+</div>
+<div class="group">
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin ">Complete</h4>
+<div class="blurb">Best-in-class EPP<br/>and EDR</div>
+<svg class="toggle" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1.80676L7 7.80676L13 1.80676" stroke="#9193A8" stroke-width="2" stroke-linecap="round" />
+</svg>
+</div>
+<div class="rows">
+<div class="row">
+<div class="col">$159.99</div>
+<div class="row-label">Price Per Endpoint<span>Price Displayed for <br>5-100 Workstations</span></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Role-Based Access Control</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Multi-Tenant
+Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Protection
+Platform (EPP)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Advanced EPP Controls (Device and Firewall Control, Remote Shell)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Prevention, Detection, Response, and Remediation</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Extended Detection and Response (XDR)</div>
+</div>
+<div class="row">
+<div class="col">14 day</div>
+<div class="row-label">Data Retention</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Threat-Hunting</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Identity Threat Detection and Response (ITDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Network and Vulnerability Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Digital Forensics and Incident Response (DFIR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Guided Onboarding and Deployment Services</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Training Services</div>
+</div>
+</div>
+</div>
+<div class="group">
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin gradient">Commercial</h4>
+<div class="blurb">Foundational security</div>
+<svg class="toggle" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1.80676L7 7.80676L13 1.80676" stroke="#9193A8" stroke-width="2" stroke-linecap="round" />
+</svg>
+</div>
+<div class="rows">
+<div class="row">
+<div class="col">$209.99</div>
+<div class="row-label">Price Per Endpoint<span>Price Displayed for <br>5-100 Workstations</span></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Role-Based Access Control</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Multi-Tenant
+Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Protection
+Platform (EPP)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Advanced EPP Controls (Device and Firewall Control, Remote Shell)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Prevention, Detection, Response, and Remediation</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Extended Detection and Response (XDR)</div>
+</div>
+<div class="row">
+<div class="col">30 day</div>
+<div class="row-label">Data Retention</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Threat-Hunting</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Identity Threat Detection and Response (ITDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Network and Vulnerability Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Digital Forensics and Incident Response (DFIR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Guided Onboarding and Deployment Services</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.0104 8.11087L15.8891 5.98955L12 9.87864L8.11091 5.98955L5.98959 8.11087L9.87868 12L5.98959 15.889L8.11091 18.0104L12 14.1213L15.8891 18.0104L18.0104 15.889L14.1213 12L18.0104 8.11087Z" fill="#B8BACC" /></svg></div>
+<div class="row-label">Training Services</div>
+</div>
+</div>
+</div>
+<div class="group">
+<div class="column-header">
+<h4 class="h5">Singularity</h4>
+<h4 class="h5 thin gradient">Enterprise</h4>
+<div class="blurb">Comprehensive security</div>
+<svg class="toggle" width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 1.80676L7 7.80676L13 1.80676" stroke="#9193A8" stroke-width="2" stroke-linecap="round" />
+</svg>
+</div>
+<div class="rows">
+<div class="row">
+<div class="col">call for pricing</div>
+<div class="row-label">Price Per Endpoint<span>Price Displayed for <br>5-100 Workstations</span></div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Role-Based Access Control</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Multi-Tenant
+Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Protection
+Platform (EPP)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Advanced EPP Controls (Device and Firewall Control, Remote Shell)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Endpoint Prevention, Detection, Response, and Remediation</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Extended Detection and Response (XDR)</div>
+</div>
+<div class="row">
+<div class="col">30 day</div>
+<div class="row-label">Data Retention</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Threat-Hunting</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Identity Threat Detection and Response (ITDR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Network and Vulnerability Management</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Digital Forensics and Incident Response (DFIR)</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Guided Onboarding and Deployment Services</div>
+</div>
+<div class="row">
+<div class="col"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.6042L9.59408 17L19 8" stroke="#6B0AEA" stroke-width="3" /></svg></div>
+<div class="row-label">Training Services</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script type="text/javascript">
+		const groups = $( '.accordion .group');
+		const rows = $( '.accordion .rows');
+		var current;
+		var navHeight;
+
+		groups.on( 'click', function(e) {
+			var index = groups.index( this );
+			navHeight = $( '.navigation' ).height();
+			if ( $( rows[index] ).hasClass( 'active' ) ) {
+				$( this ).removeClass( 'active' );
+				$( rows[index] ).removeClass( 'active' );
+			} else {
+				$( this ).addClass( 'active' );
+				$( rows[index] ).addClass( 'active' );
+			}
+		});
+	</script>
+</section> </div>
+<div id="built-to-scale" class="section-wrap  block-3">
+<section id="card_grid_3ed2e87a3ebe1a6cfcb80846acce4248" class="card_grid side_side x3 3ed2e87a3ebe1a6cfcb80846acce4248 grid-007 dark  " style="background-color:#ffffff;">
+<div class="background desktop lazy" style="background-position: 50% 50%;background-color:#ffffff;background-size: cover;" data-bg-multi></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="heading">
+<h2 class="h2 bold wow fadeInDown">Built to Scale</h2>
+<h3 class="sub thin wow fadeInUp" data-wow-delay=".3s">A Flexible Management Platform for SOC and IT Operations <br/>
+of All Sizes Designed to Be Effective at Enterprise Scale</h3>
+</div>
+<div class="swiper-object_bork">
+<div class="swiper-container_bork">
+<div class="entries swiper-wrapper_bork">
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_scalability.svg" alt="Icon Scalability" width="48" height="48" />
+<h6 class="h6 bold">Extreme <br/>
+Scalability</h6>
+<p>The Singularity Platform is built with elastic cloud compute components designed to dynamically and massively scale to 500,000+ agents per cluster.</p>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.1s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_flexibility.svg" alt="Icon Flexibility" width="48" height="48" />
+<h6 class="h6 bold">Hosting <br/>
+Flexibility</h6>
+<p>Pick the hosting theatre of your choice to meet compliance and data storage requirements. SentinelOne supports hosting in North America, Europe, and Asia as well as on-premises.</p>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.2s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_ease.svg" alt="Icon Ease" width="48" height="48" />
+<h6 class="h6 bold">Management <br/>
+Ease</h6>
+<p>Your organization is uniquely structured. SentinelOne’s unparalleled multi-tenant / multi-site / multi-group customization gives you the tools to craft a customized and flexible management hierarchy.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="carbine-swiper-button-prev_bork"></div>
+<div class="carbine-swiper-button-next_bork"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="built-for-control" class="section-wrap  block-4">
+<section id="card_grid_51445cccd9331679b0d4b5776e7a16ee" class="card_grid side_side x3 51445cccd9331679b0d4b5776e7a16ee grid-007 light  " style="background-color:#0b0c1b;">
+<div class="background desktop lazy" style="background-position: 50% 50%;background-color:#0b0c1b;background-size: cover;" data-bg-multi></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="heading">
+<h2 class="h2 bold wow fadeInDown">Built for Control</h2>
+</div>
+<div class="swiper-object_bork">
+<div class="swiper-container_bork">
+<div class="entries swiper-wrapper_bork">
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/Icon_administration.svg" alt="Icon Administration" width="48" height="48" />
+<h6 class="h6 bold">Flexible<br/>
+Administration</h6>
+<p>Singularity’s SOC2, Type 2 certified platform offers multiple authentication mechanisms including SSO and MFA as well as role-based access control for proper authorization depending on the user’s role.</p>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.1s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_granularity.svg" alt="Icon Granularity" width="48" height="48" />
+<h6 class="h6 bold">Policy<br/>
+Granularity</h6>
+<p>Centralized policy administration is as simple or specific as needed to reflect environment requirements. Policy inheritance, exclusion catalog, and centralized JSON agent controls are just a few of the tools at your disposal.</p>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.2s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_ease.svg" alt="Icon Ease" width="48" height="48" />
+<h6 class="h6 bold">Controlled<br/>
+Updates</h6>
+<p>Stay in complete control. Unlike other security vendors, SentinelOne doesn’t push agent updates without your knowledge. Instead we offer controlled agent upgrade tools and maintenance window support.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="carbine-swiper-button-prev_bork"></div>
+<div class="carbine-swiper-button-next_bork"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="built-for-you" class="section-wrap  block-5">
+<section id="card_grid_86cdc17121fb932d7cf3b3d3500fdeeb" class="card_grid side_side x3 86cdc17121fb932d7cf3b3d3500fdeeb grid-007 dark  " style="background-color:#ffffff;">
+<div class="background desktop lazy" style="background-position: 50% 50%;background-color:#ffffff;background-size: cover;" data-bg-multi></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="heading">
+<h2 class="h2 bold wow fadeInDown">Built for You</h2>
+</div>
+<div class="swiper-object_bork">
+<div class="swiper-container_bork">
+<div class="entries swiper-wrapper_bork">
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_xdr.svg" alt="Icon Xdr" width="48" height="48" />
+<h6 class="h6 bold">Open XDR <br/>
+Data Ingestion</h6>
+<p>Singularity XDR lets you augment our native endpoint, cloud, and identity telemetry with security & IT data from any outside source. This coalesced data enables deeper visibility, investigation, and threat mitigation capabilities.</p>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.1s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_marketplace.svg" alt="Icon Marketplace" width="48" height="48" />
+<h6 class="h6 bold">Singularity <br/>
+Marketplace</h6>
+<p>Singularity Marketplace is an ecosystem of one-click applications for intelligence, automation, and data integrations extending SentinelOne across the security and IT stack. No massive time investment, custom business logic, code, or complex configuration necessary.</p>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.2s">
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/icon_os_support.svg" alt="Icon Os Support" width="48" height="48" />
+<h6 class="h6 bold">Broad OS <br/>
+Support</h6>
+<p>SentinelOne offers support for nearly 20 years of Windows releases from everything modern back through to legacy EOL versions, macOS including the new Apple kextless OS security model, and 13 distributions of Linux. Cloud-native containerized workloads are also supported.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="carbine-swiper-button-prev_bork"></div>
+<div class="carbine-swiper-button-next_bork"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="backed-by-the-industry" class="section-wrap  block-6">
+<section id="card_grid_9e3dc8bb41e538127a4c9dd8a59fc510" class="card_grid side_side x3 9e3dc8bb41e538127a4c9dd8a59fc510 grid-002 dark  " style="background-color:#ffffff;">
+<div class="background desktop lazy" style="background-position: 50% 50%;background-color:#ffffff;background-size: cover;" data-bg-multi></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="heading">
+<h2 class="h2 bold wow fadeInDown">Backed by the Industry</h2>
+<h3 class="sub thin wow fadeInUp" data-wow-delay=".3s">Tried and Trusted by the Industry’s Leading Authorities, <br/>
+Analysts, and Associations.</h3>
+</div>
+<div class="swiper-object_bork">
+<div class="swiper-container_bork">
+<div class="entries swiper-wrapper_bork">
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0s">
+<a class="link-cover" href="/lp/mitre/" target></a>
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='278' height='54'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/06/MITRE_Engenuity_Logo_WHT.svg" alt="MITRE Engenuity Logo WHT" width="278" height="54" />
+<h6 class="h6 bold">Record Breaking ATT&CK Evaluation</h6>
+<p><ul><li>No missed detections. 100% visibility. </li><li>Most Analytic Detections 2 yrs running. </li><li>Zero Delays. Zero Config Changes.</li></ul></p>
+</div>
+<div class="cta-wrap">
+<a class="cta wow fadeInRight  " href="/lp/mitre/" target>
+<span>Learn More</span>
+</a>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.1s">
+<a class="link-cover" href="https://www.gartner.com/reviews/market/endpoint-protection-platforms/vendor/sentinelone/product/singularity-xdr/reviews" target="_blank"></a>
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='155' height='54'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/10/gartner-peer-insights-dark.svg" alt="Gartner Peer Insights Dark" width="155" height="54" />
+<h6 class="h6 bold">96% WOULD RECOMMEND FOR CWPP</h6>
+<p><ul><li>4.8/5 Rating for Cloud Workload Protection Platforms.</li></ul></p>
+</div>
+<div class="cta-wrap">
+<a class="cta wow fadeInRight  " href="https://www.gartner.com/reviews/market/endpoint-protection-platforms/vendor/sentinelone/product/singularity-xdr/reviews" target="_blank">
+<span>Learn More</span>
+</a>
+</div>
+</div>
+</div>
+<div class="entry swiper-slide_bork wow fadeInUp" data-wow-delay="0.2s">
+<a class="link-cover" href="/lp/gartnermq/" target></a>
+<div class="entry-inner">
+<div class="upper">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='278' height='54'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/uploads/2023/06/Gartner_Primary_Logo_WHT.svg" alt="Gartner Primary Logo WHT" width="278" height="54" />
+<h6 class="h6 bold">Endpoint Protection Platforms</h6>
+<p><ul><li>A Leader in the 2023 Magic Quadrant for Endpoint Protection Platforms.</li></ul></p>
+</div>
+<div class="cta-wrap">
+<a class="cta wow fadeInRight  " href="/lp/gartnermq/" target>
+<span>Learn More</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="carbine-swiper-button-prev_bork"></div>
+<div class="carbine-swiper-button-next_bork"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="purpose-built-to-prevent-tomorrows-threats" class="section-wrap block-9999">
+<div class="blackout"></div>
+<section id="page_footer_c47d423c5e230d6dd3e72e5bb33f4bdb" class="light s5050 none merge-titles" style="background-color:#0b0c1b;">
+<div class="background desktop lazy" style="background-position:50% 50%;background-color:#0b0c1b;background-size:cover;" data-bg-multi="url( https://www.sentinelone.com/wp-content/uploads/2019/10/Footer_BG@2x.jpg )"></div>
+<div class="background mobile lazy" style="background-position:50% 50%;background-color:#0b0c1b;background-size:cover;" data-bg-multi="url( https://www.sentinelone.com/wp-content/uploads/2019/10/Footer_BG@2x.jpg )"></div>
+<div class="underlay video"></div>
+<div class="container">
+<div class="inner">
+<div class="context">
+<div class="heading">
+<h3 class="title bold h2 wow fadeInDown">Purpose Built to Prevent Tomorrow’s Threats. Today.</h3>
+<h4 class="title thin h2 wow fadeInUp" data-wow-delay=".3s"></h4>
+</div>
+<div class="blurb normal regular wow fadeIn" data-wow-delay=".5s">
+Your most sensitive data lives on the endpoint and in the cloud. Protect what matters most from cyberattacks. Fortify the edges of your network with realtime autonomous protection. </div>
+<div class="cta-wrap wow fadeInRight">
+<a class="cta white" href="/request-demo/" target>
+<span>Get a Demo</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div> <script>
+		$( function() {
+			var vbg = new VideoBG();
+			vbg.uid( "#page_footer_c47d423c5e230d6dd3e72e5bb33f4bdb" );
+			vbg.video( "/wp-content/uploads/2019/11/S1_FooterVideo_BG.mp4" );
+			vbg.draw();
+		} );
+	</script>
+</div>
+<div class="footer-wrap">
+<footer class="footer">
+<div class="container-wide">
+<div class="links">
+<div class="site-nav-holder"><div class="column"><strong class="opener-footer">Company</strong><ul class="slide"><li><a href="https://www.sentinelone.com/customer-page/">Our Customers</a></li><li><a href="https://www.sentinelone.com/why-sentinelone/">Why SentinelOne</a></li><li><a href="https://www.sentinelone.com/platform/">Platform</a></li><li><a href="https://www.sentinelone.com/company/">About</a></li><li><a href="https://www.sentinelone.com/partners/partner-overview/">Partners</a></li><li><a href="https://www.sentinelone.com/global-services/get-support-now">Support</a></li><li><a href="https://www.sentinelone.com/careers/">Careers</a></li><li><a href="https://www.sentinelone.com/legal/">Legal &#038; Compliance</a></li><li><a href="https://www.sentinelone.com/security-compliance/">Security & Compliance</a></li><li><a href="https://www.sentinelone.com/contact/">Contact Us</a></li><li><a href="https://investors.sentinelone.com/overview/default.aspx">Investor Relations</a></li></ul></div><div class="column"><strong class="opener-footer">Resources</strong><ul class="slide"><li><a href="https://www.sentinelone.com/blog/">Blog</a></li><li><a href="https://www.sentinelone.com/labs/">Labs</a></li><li><a href="https://www.sentinelone.com/lp/hackchat/">Hack Chat</a></li><li><a href="https://www.sentinelone.com/press/">Press</a></li><li><a href="https://www.sentinelone.com/news/">News</a></li><li><a href="https://www.sentinelone.com/faq/">FAQ</a></li><li><a href="https://www.sentinelone.com/resources/">Resources</a></li><li><a href="https://www.sentinelone.com/anthology/">Ransomware Anthology</a></li></ul></div></div> </div>
+<div class="about">
+<strong>Global Headquarters</strong>
+<div class="blurb">
+<p>
+444 Castro Street
+<br/>
+Suite 400
+<br/>
+Mountain View, CA 94041
+</p>
+<p class="phone">+1-855-868-3733</p>
+<p><a href="/cdn-cgi/l/email-protection#1a697b767f695a697f746e73747f7675747f34797577"><span class="__cf_email__" data-cfemail="a6d5c7cac3d5e6d5c3c8d2cfc8c3cac9c8c388c5c9cb">[email&#160;protected]</span></a></p>
+</div> </div>
+<div class="signup">
+<div class="form-holder">
+<strong class="heading">Sign Up For Our Newsletter</strong>
+<form id="mktoForm_2816"></form>
+<div style="display:none">
+Thank you! You will now receive our weekly newsletter with all recent blog posts. See you soon! </div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+						MktoForms2.loadForm( "//go.sentinelone.com", "327-MNM-087", 2816, function( form ){
+							form.onSuccess( function( values, followUpUrl ) {
+								form.getFormElem().hide();
+								form.getFormElem().next().show();
+								return false;
+							} );
+						} );
+					</script>
+</div>
+<div class="lang-select">
+<span class="label">English</span>
+<ul>
+<li class="current"><span data-subdomain="US" href="https://www.sentinelone.com/platform-packages/">English</span></li><li class><a data-subdomain="JP" href="https://jp.sentinelone.com">日本語</a></li><li class><a data-subdomain="DE" href="https://de.sentinelone.com">Deutsch</a></li><li class><a data-subdomain="ES" href="https://es.sentinelone.com">Español</a></li><li class><a data-subdomain="FR" href="https://fr.sentinelone.com">Français</a></li><li class><a data-subdomain="IT" href="https://it.sentinelone.com">Italiano</a></li><li class><a data-subdomain="NL" href="https://nl.sentinelone.com">Dutch</a></li><li class><a data-subdomain="KR" href="https://kr.sentinelone.com">한국어</a></li> </ul>
+</div>
+</div>
+</div>
+</footer>
+<footer class="copyright">
+<div class="container-wide">
+<div class="hline"></div>
+<div class="links">
+<div class="copy">
+©2024 SentinelOne, All Rights Reserved. </div>
+<a href="/legal/privacy-policy/">Privacy Policy</a>
+<a href="/legal/master-subscription-agreement/">Master Subscription Agreement</a> </div>
+<img class="lazy logomark" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='31' height='38'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/footer-logo.svg" alt="Footer Logo" width="31" height="38" />
+<div class="icons">
+<a href="https://twitter.com/SentinelOne" rel="noopener noreferrer" target="_blank">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='19' height='15'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/social-twitter-white.svg" alt="Social Twitter White" width="19" height="15" />
+</a>
+<a href="https://www.facebook.com/SentinelOne/" rel="noopener noreferrer" target="_blank">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='8' height='16'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/social-facebook-white.svg" alt="Social Facebook White" width="8" height="16" />
+</a>
+<a href="https://www.linkedin.com/company/sentinelone/" rel="noopener noreferrer" target="_blank">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='17' height='17'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/social-linkedin-white.svg" alt="Social Linkedin White" width="17" height="17" />
+</a>
+<a href="https://goo.gl/e5C9f4" rel="noopener noreferrer" target="_blank">
+<img class="lazy " src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='21' height='16'><rect width='100%' height='100%' fill='none'/></svg>" style data-src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/svg/social-youtube-white.svg" alt="Social Youtube White" width="21" height="16" />
+</a>
+</div>
+</div>
+</footer>
+</div>
+<script>
+		MktoForms2.onFormRender(function( form ) {
+			var button_row = form.getFormElem().find( '.mktoButtonRow' );
+			var label      = button_row.find( 'button' ).html();
+			var legalese   = 'By clicking {{LABEL}}, I agree to the use of my personal data in accordance with SentinelOne <a href=\"/legal/privacy-policy/\">Privacy Policy</a>. SentinelOne will not sell, trade, lease, or rent your personal data to third parties. This site is protected by reCAPTCHA and the <a href=\"https://policies.google.com/privacy\" target=\"_blank\">Google Privacy Policy</a> and <a href=\"https://policies.google.com/terms\" target=\"_blank\">Terms of Service</a> apply.';
+			if ( button_row.data( 'inited' ) ) {
+				return;
+			}
+			button_row.data( 'inited', true );
+			button_row.after( '<div class="marketo-legal">' + legalese.split( '{{LABEL}}' ).join( label )  + '</div>' );
+		} );
+	</script>
+<div id="global-media-viewer">
+<div class="underlay"></div>
+<div class="display-wrap">
+<div class="display">
+<div class="modalbar">
+<div class="title"></div>
+<div class="close">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 18"><path d="m4.243 13.243 8.485-8.486M12.728 13.243 4.243 4.757" stroke="currentColor" /></svg>
+</div>
+</div>
+<video controls><source src type="video/mp4"></video>
+<div class="image-renderer"></div>
+</div>
+</div>
+</div>
+
+<script type="text/javascript" src="https://www.sentinelone.com/wp-content/themes/sentinelone/carbine/assets/js/global.min.js?ver=1707918399" id="carbine-script-global-js"></script>
+<script type="text/javascript" src="https://cdn.onesignal.com/sdks/OneSignalSDK.js?ver=d2053d8b356e963a0e7b36e76e133f07&#039; async=&#039;async" id="remote_sdk-js"></script>
+
+<script type="text/plain" class="optanon-category-C0004">
+_linkedin_partner_id = "2225260";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(){var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})();
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=2225260&fmt=gif" />
+</noscript>
+
+
+<script type="text/plain" class="optanon-category-C0003" src="https://a.omappapi.com/app/js/api.min.js" data-account="87916" data-user="78190" async></script>
+
+
+<script type="text/javascript" src="https://cdn.calibermind.com/js/identifyEmail.latest.js"></script>
+<script type="text/javascript">
+
+function getUrlParameter(name) {
+  name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]");
+  var regex = new RegExp("[\\?&]" + name + "=([^&#]*)");
+  var results = regex.exec(location.search);
+  return results === null ? "" : decodeURIComponent(results[1].replace(/\+/g, " "));
+}
+  
+MktoForms2.whenReady( function ( form ) {
+  var gclidValue = getUrlParameter('gclid');
+  form.addHiddenFields( {
+    dataString: '',
+    GCLID__c: gclidValue
+  } );
+});
+  
+ 
+</script> <script>
+	jQuery( document ).ready( function() {
+		jQuery( 'pre' ).each( function ( i, block ) {
+			hljs.highlightBlock( block );
+		} );
+	} );
+	</script>
+<script>VideoBG=function(){var _$container;var _uid='';var _src='';function videoBG_load(){_$container.find(".underlay.video").html('<video autoplay muted loop><source src="'+_src+'" type="video/mp4"></video>');var vid=_$container.find(".underlay.video video");vid.on("play",function(){$(this).addClass('fadein').addClass('animated');});}
+this.uid=function(str){_uid=str;_$container=$(_uid);};this.video=function(src){_src=src;};this.draw=function(){window.addEventListener('load',videoBG_load);};};</script> <script>$( '.block-1 .entries' ).append( '<div class="entry"><div class="upper"><h4 class="h5">Singularity<span class="h5 thin gradient"> Commercial</span></h4><div class="blurb">Foundational security</div><div class="cta-wrap"><a class="cta boxed purple" href="/request-demo/"><span>Get a Demo</span><svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.03912 1.20837L7.03912 6.20837L1.03912 11.2084" stroke="#fff"></path></svg></a></div></div><div class="lower"><p>Package Includes</p><div class="bullet">Singularity Commercial, powered by AI, provides foundational protection for identities, endpoints, and the cloud.</div><div class="bullet">Helps to build a solid foundation for your security infrastructure, ensuring that you have the necessary tools to stay secure.</div></div></div>' );	 
+$( '.block-1 .entries' ).append( '<div class="entry"><div class="upper"><h4 class="h5">Singularity<span class="h5 thin gradient"> Enterprise</span></h4><div class="blurb">Comprehensive security</div><div class="cta-wrap"><a class="cta boxed purple" href="/request-demo/"><span>Get a Demo</span><svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.03912 1.20837L7.03912 6.20837L1.03912 11.2084" stroke="#fff"></path></svg></a></div></div><div class="lower"><p>Package Includes</p><div class="bullet">Singularity Enterprise, powered by AI, provides comprehensive protection for identities, endpoints, and the cloud.</div><div class="bullet">Coupled with deployment services and threat intelligence, it offers a cost-effective solution that safeguards your business.</div></div></div>' );
+$( '.table-wrapper.m' ).after('<div class="legal">All pricing is in U.S. dollars and may not include taxes and other additional charges. Price displayed for 5-100 workstations.<br /><br />All purchases will be made through an authorized third-party partner. As a result the prices contained here do not reflect final pricing which will be agreed to and purchased through an authorized partner. Where pricing, payment terms, and other associated details provided here and pricing provided by the authorized partner conflict, the authorized partner pricing shall control.<br /><br />All prices and offers are subject to availability and may not be available in your region or through a specific authorized partner.</div>');
+$('.table-wrapper.m .group:last-of-type .row:first-of-type .col').text('Call for Pricing');
+$('.table-wrapper.dt .row:first-of-type .col:last-of-type').text('Call for Pricing');</script>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"NRJS-7f7a0b93139dcf56f90","applicationID":"773889139","transactionName":"ZlwDMkMCWxJQUkdYXF8WIAVFCloPHkVWXENdWBUDHBUH","queueTime":0,"applicationTime":1003,"atts":"ShsARAsYSBw=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>

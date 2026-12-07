@@ -1,0 +1,219 @@
+Crowdstrike drops Next-Gen MDR label, renames plan to Falcon Complete — Oct 12, 2026 · PricingSaaS Pulse
+Skip to content
+Home
+Workspace
+Agent
+Community
+Advisory
+About us
+Sign in
+⌘K
+Sign in
+Get started
+Home
+/
+Crowdstrike
+/
+All changes
+/
+Falcon Complete Next-Gen MDR plan renamed Falcon Complete
+C
+Crowdstrike
+Packaging change
+Plan renamed
+Oct 5 → Oct 12, 2026 UTC
+Crowdstrike drops Next-Gen MDR label, renames plan to Falcon Complete
+Detected Oct 11, 2026,
+8:58 PM ET
+Cybersecurity & Identity Management
+The change
+Falcon Complete Next-Gen MDR plan renamed
+Before
+·
+Oct 5 UTC
+Falcon
+Complete
+Next-Gen
+MDR
+plan
+After
+·
+Oct 12 UTC
+Falcon
+Complete
+renamed
+1 change
+2 captures
+Oct 5 → Oct 12, 2026 UTC
+What happened
+Between the Oct 5, 2026 and Oct 12, 2026 captures of Crowdstrike's pricing page, Pulse recorded one change: Falcon Complete Next-Gen MDR plan renamed to Falcon Complete; bundle features and Contact sales pricing unchanged. Pulse files it as a packaging change (plan renamed). Pulse's latest capture (Nov 30, 2026) lists Falcon Go at $5, Falcon Pro at $8.33 and Falcon Enterprise at $15.42.
+Crowdstrike's previous recorded change was "Crowdstrike removes bundle comparison table and add-on module listings" (week of Feb 2, 2026). Before that Pulse recorded "Crowdstrike Introduces 15-Day Free Trial for Falcon, Enhancing Access to Next-Gen Antivirus and Device Protection" (Q3 2025) and "Crowdstrike Removes Falcon Elite Plan from Pricing Page, Enhancing Falcon Go and Pro Plans with New Features" (Dec 2024). Crowdstrike has been tracked since 2024-11-17.
+In the same window Microsoft and Sentinelone also changed their Cybersecurity & Identity Management pricing pages. Those moves are listed further down, and the Pulse Agent can compare them side by side.
+Show more
+Falcon Complete Next-Gen MDR
+Plan
+Renamed
+Before
+Falcon Complete Next-Gen MDR plan
+After
+Falcon Complete
+Plan
+Field
+Before
+After
+Change
+Falcon Complete Next-Gen MDR
+Plan
+Falcon Complete Next-Gen MDR plan
+Falcon Complete
+Renamed
+Values as written on
+Crowdstrike's
+public pricing page in the two captures Pulse compared; where the page states no number, the cells give the wording before and after.
+Evidence
+The two captures Pulse compared
+Full-page captures of Crowdstrike's pricing page (crowdstrike.com) from Oct 5, 2026 and Oct 12, 2026; the change is marked near the top of the page, where "Falcon Complete Next-Gen MDR plan" becomes "Falcon Complete".
+Oct 5, 2026 UTC
+Falcon Complete Next-Gen MDR plan
+Oct 12, 2026 UTC
+Falcon Complete
+Sign in to see the evidence
+The two full-page captures with this change marked up are free with an account.
+Sign up free
+Log in
+Crowdstrike
+,
+pricing history
+Full history
+Dates are the day each change was detected, Eastern time.
+Nov 29, 2026
+Discount added
+Crowdstrike offers 50% off first year of Falcon through
+Dec 4
+Oct 11, 2026
+Packaging
+Crowdstrike drops Next-Gen MDR label, renames plan to Falcon Complete
+This change
+Apr 3, 2026
+Packaging
+Crowdstrike Adds Monthly Billing Option Across All Falcon Plans
+Week of Feb 2, 2026
+Packaging
+Crowdstrike removes bundle comparison table and add-on module listings
+Q3 2025
+Packaging
+Crowdstrike Introduces 15-Day Free Trial for Falcon, Enhancing Access to Next-Gen Antivirus and Device Protection
+Dec 2024
+Packaging
+Crowdstrike Removes Falcon Elite Plan from Pricing Page, Enhancing Falcon Go and Pro Plans with New Features
+Across Cybersecurity & Identity Management in the same window
+All
+Cybersecurity & Identity Management
+changes
+Microsoft
+Oct 12
+Microsoft Teams Home cuts Family and Premium storage from 6 TB to 2 TB shared
+Sentinelone
+Aug 17
+SentinelOne switches default Compare Packages view from Core to Complete tier
+Microsoft
+Sep 28
+Microsoft Speech: batch enhanced-feature no-extra-charge note removed
+Microsoft
+Sep 21
+Teams Premium now needs a Teams Enterprise license; Buy now removed
+Microsoft
+Aug 31
+Microsoft Speech: Voice Live Pro Cached Input $40→$0.40; GPT Realtime 2 added
+Questions about this change
+Did Crowdstrike raise prices in October 2026?
+No list-price increase was recorded between Oct 5, 2026 and Oct 12, 2026 UTC. The change Pulse detected was a packaging change: plan renamed.
+What changed on Crowdstrike's pricing page between Oct 5, 2026 and Oct 12, 2026 UTC?
+Falcon Complete Next-Gen MDR plan: Falcon Complete Next-Gen MDR plan → Falcon Complete, renamed. Pulse compared the captures it took on Oct 5, 2026 and Oct 12, 2026 UTC; the before/after table above lists each item as written on the page.
+How often does Crowdstrike change its pricing?
+Pulse recorded 0 other pricing-page changes for Crowdstrike in the 90 days before this one; the previous change was "Crowdstrike removes bundle comparison table and add-on module listings" in the week of Feb 2, 2026; Crowdstrike has been tracked since 2024-11-17.
+Crowdstrike
+plans today
+All plans
+Falcon Free Trial
+Free
+Falcon Go
+$5
+Falcon Pro
+$8.33
+Falcon Enterprise
+$15.42
+Falcon Complete Next-Gen MDR
+Contact
+Tracked alongside
+M
+Microsoft
+T
+Trend Micro
+A
+Ava
+B
+Bitdefender
+S
+Sentinelone
+I
+IXL Learning (Canada)
+Things change. Pulse catches them.
+PricingSaaS
+is part of
+Willingness to Pay
+.
+©
+2026
+PricingSaaS
+.
+All rights reserved.
+Pulse
+Home
+Workspace
+Agent
+Companies
+Sitemap
+Content
+Good, Better, Best
+Pricing Page unPacked
+Community
+YouTube
+Company
+About
+FAQs
+Advisory
+Legal
+Terms of Use
+Privacy
+Cookies
+Brand
+Things change. Pulse catches them.
+Pulse
+Home
+Workspace
+Agent
+Companies
+Sitemap
+Content
+Good, Better, Best
+Pricing Page unPacked
+Community
+YouTube
+Company
+About
+FAQs
+Advisory
+Legal
+Terms of Use
+Privacy
+Cookies
+Brand
+PricingSaaS
+is part of
+Willingness to Pay
+.
+©
+2026
+PricingSaaS
+. All rights reserved.

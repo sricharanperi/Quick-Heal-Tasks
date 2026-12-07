@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Case Study Explained</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:16mm 15mm 16mm 15mm}
+:root{--red:#DA343A;--deep:#941A1D;--ink:#231F20;--g:#5A5A5A;--g2:#6D6E70;--p:#F4F4F4;--line:#E2E2E2;--ok:#2E8540;--part:#B7791F}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.55;background:#fff}
+h1{font-size:30pt;line-height:1.1;margin:0 0 10px}
+h2{font-size:18pt;margin:0 0 4px;line-height:1.2}
+h3{font-size:12pt;margin:16px 0 6px}
+p{margin:0 0 8px}
+.page{page-break-after:always}
+.page:last-child{page-break-after:auto}
+.eb{font-weight:600;font-size:8.5pt;letter-spacing:.16em;color:var(--red);text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.eb:before{content:"";width:9px;height:9px;background:var(--red);display:inline-block}
+.lead{font-size:12pt;color:var(--g);margin-bottom:14px}
+.red{color:var(--red)}
+.box{background:var(--p);border-radius:10px;padding:12px 14px;margin:10px 0}
+.box.r{background:#FDECEC;border-left:4px solid var(--red)}
+.box.dark{background:var(--ink);color:#fff}
+.box.dark .red{color:#FF8A8E}
+.quote{font-size:14pt;font-weight:600;line-height:1.35}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:9.5pt}
+th{background:var(--ink);color:#fff;text-align:left;padding:6px 8px;font-weight:600}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:#FAFAFA}
+.flow{display:flex;align-items:stretch;gap:0;margin:10px 0}
+.flow .s{flex:1;background:var(--p);border-radius:8px;padding:8px 9px;font-size:8.8pt;line-height:1.35}
+.flow .s b{display:block;font-size:9.5pt;margin-bottom:2px}
+.flow .s.hot{background:var(--red);color:#fff}
+.flow .s.ink{background:var(--ink);color:#fff}
+.flow .ar{width:18px;display:flex;align-items:center;justify-content:center;color:var(--red);font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.card{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.card h4{margin:0 0 4px;font-size:10.5pt}
+.tag{display:inline-block;font-size:7.5pt;font-weight:700;letter-spacing:.08em;padding:2px 7px;border-radius:4px;text-transform:uppercase}
+.t-gap{background:#FDE8E8;color:var(--deep)}
+.t-ws{background:var(--red);color:#fff}
+.t-ok{background:#EAF6EA;color:var(--ok)}
+.t-unk{background:#EEE;color:var(--g2)}
+ul{margin:4px 0 8px 18px;padding:0}
+li{margin-bottom:3px}
+.num{font-size:22pt;font-weight:700;color:var(--red);line-height:1}
+.small{font-size:8.5pt;color:var(--g2)}
+.step{display:grid;grid-template-columns:34px 1fr;gap:10px;margin:8px 0}
+.step .n{width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ladder{display:flex;flex-direction:column-reverse;gap:4px}
+.rung{padding:6px 10px;border-radius:6px;font-size:9pt;color:#fff}
+.cover{height:262mm;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#231F20 0%,#231F20 55%,#941A1D 100%);color:#fff;margin:-16mm -15mm;padding:26mm 22mm}
+.cover .eb{color:#FF8A8E}.cover .eb:before{background:#FF8A8E}
+.cover h1{font-size:36pt}
+.toc{columns:2;font-size:10pt}
+.toc div{margin-bottom:5px}
+.vs td:first-child{font-weight:600;width:22%}
+.callout{font-size:9pt;color:var(--g);border-left:3px solid var(--line);padding-left:10px;margin:8px 0}
+</style></head><body>
+
+<!-- COVER -->
+<section class="page cover">
+  <div>
+    <div class="eb">Your study guide · not for presenting</div>
+    <h1>The Seqrite case study,<br><span style="color:#FF8A8E">explained end to end.</span></h1>
+    <p style="font-size:13pt;opacity:.85;max-width:150mm">What the task was, what we did, how we researched it, how our thinking changed, what we learned, and what the presentation argues as one story.</p>
+  </div>
+  <div class="box" style="background:rgba(255,255,255,.08);color:#fff">
+    <div class="small" style="color:#ddd;margin-bottom:6px">THE WHOLE CASE IN ONE SENTENCE</div>
+    <div class="quote">Seqrite has already built most of the endpoint security stack. What it hasn't done is package it so an Indian buyer can see it, try it, price it and prove it to an auditor, and two of those four (a rupee price and auditor proof) are things no competitor offers either.</div>
+  </div>
+  <div class="toc">
+    <div>1 · The crux in one page</div>
+    <div>2 · What was our task</div>
+    <div>3 · The words you must know</div>
+    <div>4 · What we did (deliverables)</div>
+    <div>5 · Our process</div>
+    <div>6 · How we researched</div>
+    <div>7 · How our thinking changed</div>
+    <div>8 · What we learned</div>
+    <div>9 · The presentation as one story</div>
+    <div>10 · The recommendation</div>
+    <div>11 · What we still don't know</div>
+    <div>12 · What comes next</div>
+  </div>
+</section>
+
+<!-- 1 CRUX -->
+<section class="page">
+  <div class="eb">1 · The crux</div>
+  <h2>If you remember only one page, remember this one</h2>
+  <p class="lead">The presentation makes one argument in four moves.</p>
+
+  <div class="flow">
+    <div class="s"><b>1. The market moved</b>Buyers no longer buy just antivirus. They buy a <i>platform</i> plus <i>someone watching it</i> for them.</div>
+    <div class="ar">→</div>
+    <div class="s"><b>2. Competitors package it</b>CrowdStrike and Trend Micro make their platform easy to see, try and buy, with a managed tier on top.</div>
+    <div class="ar">→</div>
+    <div class="s"><b>3. We have the parts, not the package</b>Seqrite owns EPP, EDR, XDR and MDR, but sells them as a list of modules behind "Enquire".</div>
+    <div class="ar">→</div>
+    <div class="s hot"><b>4. So: catch up, then lead</b>Catch up on the first look. Lead on what nobody gives Indian buyers: a rupee price and proof for the auditor.</div>
+  </div>
+
+  <h3>The problem statement (the heart of the deck)</h3>
+  <div class="box r">
+    <p style="margin:0">CrowdStrike and Trend Micro make their platforms easy to <b>see and try</b>, and both sell a <b>packaged managed tier</b>, so they win the buyer's first look. But neither gives an Indian 50–1,000-seat firm an <b>affordable public rupee price</b> or an <b>auditor-ready report</b> (CERT-In 6-hour report, DPDP evidence, 1-year logs). Seqrite is behind on the first part and hasn't claimed the second, even though, as the Indian vendor, we're best placed to own it.</p>
+  </div>
+  <p><b>The question we ask the room:</b> <span class="red">How might we make Seqrite the endpoint platform an Indian firm can see, try, price and prove in its first week?</span></p>
+
+  <h3>Why this matters to Quick Heal right now</h3>
+  <div class="grid3">
+    <div class="card"><div class="num">−4%</div>Enterprise revenue fell year on year in Q2 FY27, while enterprise is now about half the company.</div>
+    <div class="card"><div class="num">"Breadth"</div>The CEO said the plan is to protect the install base and <i>monetise the breadth of the portfolio</i>, i.e. sell the next product to existing customers.</div>
+    <div class="card"><div class="num">May 2027</div>DPDP rules take full effect. Indian firms will need proof they protect data, which creates an urgent buying moment.</div>
+  </div>
+
+  <h3>The answer in two halves</h3>
+  <div class="grid2">
+    <div class="card"><span class="tag t-gap">Catch up</span><h4 style="margin-top:6px">Where competitors are ahead</h4>
+      <ul><li>Give the platform one name</li><li>Show a clear 4-step ladder</li><li>One 30-day trial, no card</li><li>A priced "Seqrite Managed" tier</li><li>Say publicly where our data is hosted</li></ul></div>
+    <div class="card" style="border-color:var(--red)"><span class="tag t-ws">Lead</span><h4 style="margin-top:6px">Where nobody is yet (open ground)</h4>
+      <ul><li>Publish "from" prices in rupees</li><li>Build a <b>Compliance Evidence Pack</b>: a one-click CERT-In report, India-held logs, and a DPDP safeguards map</li><li>Rewrite "What sets us apart" around India strengths</li></ul></div>
+  </div>
+</section>
+
+<!-- 2 TASK -->
+<section class="page">
+  <div class="eb">2 · What was our task</div>
+  <h2>The brief from Quick Heal</h2>
+  <p class="lead">A product-round case study for Quick Heal Technologies (enterprise brand: Seqrite), to be presented to senior director Prachi Nayyar.</p>
+
+  <table class="vs">
+    <tr><th>Part of the brief</th><th>What it meant for us</th></tr>
+    <tr><td>Topic</td><td>Competitive analysis of <b>endpoint security</b>: protecting laptops, desktops and servers, from basic prevention up to detection and response (EPP → EDR → XDR → MDR).</td></tr>
+    <tr><td>Competitors</td><td><b>CrowdStrike</b> and <b>Trend Micro</b> only. We deliberately left out Microsoft Defender and others to keep the comparison clean.</td></tr>
+    <tr><td>What to cover</td><td>How each company tells its story · its "connection ladder" (how one product leads to the next) · market trends · strategic direction · where Seqrite can be different.</td></tr>
+    <tr><td>The lens</td><td>Think like a <b>product head</b>: product strategy, packaging, onboarding, sales, retention, marketing, and who the audience is.</td></tr>
+    <tr><td>Format</td><td>A presentation of about <b>10 minutes</b>, in Quick Heal / Seqrite design language, voiced as Quick Heal's own PM ("we", "our").</td></tr>
+    <tr><td>Extra (our choice)</td><td>A concept landing page that shows the recommendation built for real. <span class="small">(Not built yet: the slide 11 button points to it.)</span></td></tr>
+  </table>
+
+  <h3>How we narrowed the scope</h3>
+  <div class="flow">
+    <div class="s"><b>Start</b>All of Quick Heal: consumer + enterprise, every product</div>
+    <div class="ar">→</div>
+    <div class="s"><b>Narrowed</b>Enterprise (Seqrite) only</div>
+    <div class="ar">→</div>
+    <div class="s"><b>Narrowed again</b>Endpoint only: EPP, EDR, XDR, MDR and what connects them</div>
+    <div class="ar">→</div>
+    <div class="s hot"><b>Final lens</b>One buyer: an Indian firm of 50–1,000 seats with no security team</div>
+  </div>
+  <p class="callout">Why one buyer? A case study that tries to serve everyone says nothing. Picking the Indian mid-market firm without a SOC is where Seqrite's strengths (India, price, partners) matter most, and it matches what Quick Heal's leadership says: they target small and mid-sized firms, not "Gartner-driven" large enterprises.</p>
+
+  <h3>The buyer we picture throughout</h3>
+  <div class="box">"IT Head at a 300-seat NBFC in Pune." No security team, a small IT team, an audit coming, a regulator (CERT-In, RBI, DPDP) asking for proof. They're comparing CrowdStrike, Trend and Seqrite. The cover slide shows their question typing itself.</div>
+</section>
+
+<!-- 3 TERMS -->
+<section class="page">
+  <div class="eb">3 · The words you must know</div>
+  <h2>The vocabulary, in plain language</h2>
+  <p class="lead">You'll be asked about these. Each is one step on the "ladder" from basic protection to a fully managed service.</p>
+
+  <div class="grid2">
+    <div>
+      <div class="ladder">
+        <div class="rung" style="background:#6D6E70"><b>EPP</b> · Endpoint Protection Platform: antivirus+ that <i>blocks</i> known threats</div>
+        <div class="rung" style="background:#5A2E30"><b>EDR</b> · Endpoint Detection &amp; Response: <i>records</i> activity, spots attacks that got through, lets you investigate</div>
+        <div class="rung" style="background:#941A1D"><b>XDR</b> · Extended Detection &amp; Response: joins endpoint data with email, network, cloud for one view</div>
+        <div class="rung" style="background:#DA343A"><b>MDR</b> · Managed Detection &amp; Response: a <i>vendor's team watches</i> for you, 24×7</div>
+        <div class="rung" style="background:#231F20"><b>Platform / agentic SOC</b> · one agent, one console, credits across modules, AI doing triage</div>
+      </div>
+      <p class="small" style="margin-top:6px">Read bottom to top: each rung is more value and more revenue per customer.</p>
+    </div>
+    <table>
+      <tr><th>Term</th><th>Meaning</th></tr>
+      <tr><td><b>SOC</b></td><td>Security Operations Centre: the team that watches alerts. Most Indian mid-size firms don't have one.</td></tr>
+      <tr><td><b>Connection ladder</b></td><td>How a customer climbs from the first product to the next. Good ladders = a licence switch, not a new project.</td></tr>
+      <tr><td><b>Attach rate</b></td><td>Share of customers who buy more than the base product. Our main success metric.</td></tr>
+      <tr><td><b>Agent</b></td><td>The small program installed on each laptop. "One agent" means every module uses the same one.</td></tr>
+      <tr><td><b>MSSP</b></td><td>Managed Security Service Provider: a partner who runs security for clients.</td></tr>
+      <tr><td><b>CERT-In</b></td><td>India's cyber agency. Rules (2022): report incidents within <b>6 hours</b>, keep logs <b>180 days in India</b>.</td></tr>
+      <tr><td><b>DPDP</b></td><td>Digital Personal Data Protection Act + Rules 2025. Safeguards, <b>1-year logs</b>, penalties up to <b>₹250 crore</b>. Full effect May 2027.</td></tr>
+      <tr><td><b>Falcon / Vision One</b></td><td>CrowdStrike's platform / Trend Micro's platform (Trend now brands itself TrendAI).</td></tr>
+      <tr><td><b>Flex credits</b></td><td>Both competitors sell credits customers can move between modules, which makes trying the next rung easy.</td></tr>
+      <tr><td><b>GRR</b></td><td>Gross revenue retention: how much revenue renews. Seqrite: 97% (FY26).</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 4 WHAT WE DID -->
+<section class="page">
+  <div class="eb">4 · What we did</div>
+  <h2>Everything we produced, and why each piece exists</h2>
+  <p class="lead">Each output fed the next. The deck is the tip; everything under it is the evidence you can fall back on in Q&amp;A.</p>
+
+  <table>
+    <tr><th style="width:4%">#</th><th style="width:28%">Output</th><th>What it is</th><th style="width:30%">Where</th></tr>
+    <tr><td>1</td><td><b>Deep research report</b></td><td>Six research streams on the market, Seqrite, CrowdStrike, Trend, India regulation and benchmarks. Every fact has a source link.</td><td class="small">reports/Endpoint security competitive deep dive.md + research_notes/</td></tr>
+    <tr><td>2</td><td><b>Gap audit</b></td><td>What Seqrite promises vs what it actually delivers, across 8 areas (claims, ladder, products, packaging, trial, compliance, go-to-market, proof). Ends in 7 ranked gaps.</td><td class="small">research/05_endpoint_gap_audit.md</td></tr>
+    <tr><td>3</td><td><b>Gap-challenger agent</b></td><td>A "toughest reviewer in the room" that questions every claim through 9 lenses. Built because you asked for an agent that questions like you.</td><td class="small">.claude/agents/gap-challenger.md</td></tr>
+    <tr><td>4</td><td><b>Two challenge reviews</b></td><td>The agent's red-team of the audit, then of the deck. Found real errors; all fixed. Contains the 8 hardest interview questions with answers.</td><td class="small">research/06_… and 07_deck_challenge_review.md</td></tr>
+    <tr><td>5</td><td><b>Live proof screenshots</b></td><td>The real homepages, trial forms and tier tables of all three vendors, captured 27 Nov 2026.</td><td class="small">presentation/seqrite-deck/assets/proof/</td></tr>
+    <tr><td>6</td><td><b>The deck</b></td><td>13 animated slides in Seqrite's design, with speaker notes and a timer.</td><td class="small">presentation/Seqrite_Endpoint_CaseStudy.html</td></tr>
+    <tr><td>7</td><td><b>PDF of the deck</b></td><td>The same 13 slides with every build shown.</td><td class="small">presentation/Seqrite_Endpoint_CaseStudy.pdf</td></tr>
+    <tr><td>8</td><td><b>What to Show / What to Say</b></td><td>The visual script and the word-for-word spoken script (~10 minutes).</td><td class="small">presentation/02_… and 03_…</td></tr>
+  </table>
+
+  <h3>The order things happened</h3>
+  <div class="flow">
+    <div class="s"><b>Research</b>Deep, cited, 6 streams</div><div class="ar">→</div>
+    <div class="s"><b>Audit</b>Promise vs delivery</div><div class="ar">→</div>
+    <div class="s ink"><b>Symmetry test</b>Do competitors do it?</div><div class="ar">→</div>
+    <div class="s"><b>Red-team</b>Agent challenges it</div><div class="ar">→</div>
+    <div class="s"><b>Problem</b>Statement that survives</div><div class="ar">→</div>
+    <div class="s"><b>Fix + GTM</b>Catch up / lead</div><div class="ar">→</div>
+    <div class="s hot"><b>Deck</b>Then red-teamed again</div>
+  </div>
+</section>
+
+<!-- 5 PROCESS -->
+<section class="page">
+  <div class="eb">5 · Our process</div>
+  <h2>Seven steps, each with a check before moving on</h2>
+  <p class="lead">The key idea: never call something a "gap" until we've checked whether the competitors actually do it.</p>
+
+  <div class="step"><div class="n">1</div><div><b>Understand the market.</b> Where is endpoint security going? We traced the shift EPP → EDR → XDR → MDR → platform → AI-run SOC, and where the money goes (multi-module customers, credit licensing, managed services).</div></div>
+  <div class="step"><div class="n">2</div><div><b>Study each company the same way.</b> For Seqrite, CrowdStrike and Trend: financials, every product and tier, pricing, trials, homepage story, partners, India presence, test results, reviews.</div></div>
+  <div class="step"><div class="n">3</div><div><b>Map the connection ladders.</b> For each vendor: what's the first product, what's the next one, and is moving up a licence switch or a new project?</div></div>
+  <div class="step"><div class="n">4</div><div><b>Audit Seqrite's own promises.</b> Take every claim on the website ("What sets us apart") and check what's really delivered. Stamp each one: true, partly, unproven or overstated.</div></div>
+  <div class="step"><div class="n">5</div><div><b>Run the symmetry test.</b> For each possible gap, ask: does CrowdStrike do it for an Indian buyer? Does Trend? Then sort into four boxes (below).</div></div>
+  <div class="step"><div class="n">6</div><div><b>Red-team with the gap-challenger.</b> The agent attacks the evidence, checks for contradictions, asks what the director would ask, and rewrites the problem statement until it passes 7 tests.</div></div>
+  <div class="step"><div class="n">7</div><div><b>Turn it into a recommendation and a story.</b> Product, packaging, onboarding, sales, retention, marketing, a 90-day plan and 5 metrics, built into a visual deck where the screen shows proof and the voice explains.</div></div>
+
+  <h3>The symmetry test: the four boxes</h3>
+  <div class="grid2">
+    <div class="card"><span class="tag t-gap">Competitive gap</span><p style="margin-top:6px">We lack it and at least one competitor has it in India. <b>→ Catch up.</b><br><span class="small">e.g. a clear ladder, a self-start trial, a managed tier, India hosting (Trend).</span></p></div>
+    <div class="card" style="border-color:var(--red)"><span class="tag t-ws">White space / open ground</span><p style="margin-top:6px">Nobody does it. Not a gap, an <b>opportunity → Lead.</b><br><span class="small">e.g. a public rupee price, an auditor-ready report.</span></p></div>
+    <div class="card"><span class="tag t-unk">Table stakes</span><p style="margin-top:6px">Everyone has it. Not a differentiator for anyone.<br><span class="small">e.g. AI-based detection, cloud console.</span></p></div>
+    <div class="card"><span class="tag t-ok">True differentiator</span><p style="margin-top:6px">We have it, they don't. Check we actually claim it.<br><span class="small">e.g. on-prem option, India malware lab, local partners.</span></p></div>
+  </div>
+</section>
+
+<!-- 6 RESEARCH -->
+<section class="page">
+  <div class="eb">6 · How we researched</div>
+  <h2>Where the facts came from</h2>
+  <p class="lead">Public information only. Every number in the deck traces back to a source with a link.</p>
+
+  <div class="grid3">
+    <div class="card"><h4>Company filings</h4>Quick Heal annual report FY26 and quarterly results and call transcripts; CrowdStrike 10-K and earnings; Trend Micro investor materials. <span class="small">→ revenue, segments, staff count, CEO quotes</span></div>
+    <div class="card"><h4>Vendor websites</h4>Homepages, product pages, datasheets, pricing pages, trial forms, partner pages, India pages. <span class="small">→ story, ladder, pricing, trial terms</span></div>
+    <div class="card"><h4>Live screenshots</h4>Captured on 27 Nov 2026 so every claim about a website has a picture. <span class="small">→ the proof images in the deck</span></div>
+    <div class="card"><h4>Docs &amp; marketplaces</h4>Product documentation, knowledge-base articles (e.g. Trend's Mumbai hosting), AWS Marketplace listings. <span class="small">→ hosting, specs, the $24.99 price</span></div>
+    <div class="card"><h4>Analysts &amp; tests</h4>Gartner forecasts and Peer Insights, AV-TEST, MITRE evaluations, G2. <span class="small">→ market growth, proof, reviews</span></div>
+    <div class="card"><h4>Regulation</h4>CERT-In Directions (Apr 2022), DPDP Act and Rules 2025, sector rules. <span class="small">→ the compliance opportunity</span></div>
+  </div>
+
+  <h3>The rules we followed</h3>
+  <table>
+    <tr><th>Rule</th><th>Why</th></tr>
+    <tr><td><b>Cite everything</b>, flag conflicts</td><td>A director can ask "where's that from?" on any number. Where sources disagreed (e.g. staff count), we said so.</td></tr>
+    <tr><td><b>Look from an Indian buyer's seat</b></td><td>A feature that exists in the US but not in India doesn't count. We checked India sites, INR, India hosting.</td></tr>
+    <tr><td><b>Only CrowdStrike and Trend</b></td><td>Keeps the comparison focused and symmetric.</td></tr>
+    <tr><td><b>Mark opinions as opinions</b></td><td>The positioning map is labelled as judgement. Facts are stated plainly with a source.</td></tr>
+    <tr><td><b>Say what we couldn't find</b></td><td>Things only Quick Heal knows (hosting, attach rate) are shown as "to validate", not guessed.</td></tr>
+  </table>
+
+  <h3>The research streams (each saved as its own notes file)</h3>
+  <div class="flow">
+    <div class="s"><b>Market + India regulation</b></div><div class="ar">·</div>
+    <div class="s"><b>Quick Heal corporate + GTM</b></div><div class="ar">·</div>
+    <div class="s"><b>Seqrite products + positioning</b></div><div class="ar">·</div>
+    <div class="s"><b>CrowdStrike</b></div><div class="ar">·</div>
+    <div class="s"><b>Trend Micro</b></div><div class="ar">·</div>
+    <div class="s"><b>Benchmarks + landscape</b></div>
+  </div>
+</section>
+
+<!-- 7 THINKING -->
+<section class="page">
+  <div class="eb">7 · How our thinking changed</div>
+  <h2>The problem statement went through four versions</h2>
+  <p class="lead">This is the most important part to understand. Each version was corrected by evidence, and you can tell this story if asked "how did you get here?"</p>
+
+  <div class="step"><div class="n">1</div><div><b>First guess: "Seqrite sells features, competitors sell platforms."</b><br>True, but too vague. It doesn't tell a PM what to build.</div></div>
+  <div class="step"><div class="n">2</div><div><b>Second version: "Indian buyers can't see, try, price or prove Seqrite."</b><br>Sharper. But you challenged it: <i>can they do that with CrowdStrike and Trend?</i> We checked, and the answer was <b>only partly</b>. CrowdStrike prices only in dollars, Trend has no public price, and neither gives auditor proof. So we were blaming Seqrite for things nobody does. <span class="red">It failed the symmetry test.</span></div></div>
+  <div class="step"><div class="n">3</div><div><b>Third version: split into "behind" and "open ground".</b><br>See, try and managed tier = competitors ahead (catch up). Rupee price, India hosting, auditor report = nobody does it (lead).</div></div>
+  <div class="step"><div class="n">4</div><div><b>Final version, after the red-team.</b><br>The gap-challenger found that <b>Trend already hosts Vision One in Mumbai</b>. So India hosting moved from "open ground" to "catch up". The open ground is now narrower but defensible: <b>a public rupee price and an auditor-ready report</b>.</div></div>
+
+  <h3>Other corrections the evidence forced</h3>
+  <table>
+    <tr><th>We first thought…</th><th>Evidence showed…</th><th>What we changed</th></tr>
+    <tr><td>On-prem is a clean Seqrite advantage</td><td>On-prem EDR needs a large server (the datasheet lists 64 cores / 16 TB) and is a separate stack from cloud</td><td>Shown as "two ladders"; the XDR Connector becomes a hybrid step</td></tr>
+    <tr><td>"1,000+ experts" is a strength</td><td>The annual report says 956 staff in total, consumer included ("900+")</td><td>Flagged as overstated; fix it first</td></tr>
+    <tr><td>Seqrite has no managed service</td><td>MDR exists, just with no tier, SLA or warranty; CrowdStrike's top tier is also "contact sales"</td><td>Scored "partly", not "missing"</td></tr>
+    <tr><td>Quotes could be paraphrased</td><td>A director may have heard the call</td><td>CEO and Katkar quotes now word for word</td></tr>
+    <tr><td>Zscaler deal is done</td><td>Agreed, announced 23 Nov, not yet closed</td><td>Shown as pending, with the SEC filing as source</td></tr>
+  </table>
+  <div class="box dark"><b>The lesson behind all of this:</b> <span class="red">a gap only counts if a competitor closes it.</span> If nobody closes it, it's an opportunity, and that's a stronger story.</div>
+</section>
+
+<!-- 8 LEARNED -->
+<section class="page">
+  <div class="eb">8 · What we learned</div>
+  <h2>The key facts about the market and each company</h2>
+
+  <h3>The market</h3>
+  <div class="grid2">
+    <div class="card"><div class="num">52%</div>of CrowdStrike's subscription customers use 6 or more modules (excluding Falcon Go). Selling the <i>next</i> module is where growth is.</div>
+    <div class="card"><div class="num">$2.29B+</div>annual revenue from CrowdStrike customers on Falcon Flex credits (Q2 FY27). Credits make the next rung easy to try.</div>
+    <div class="card"><div class="num">+66%</div>India was Trend's fastest-growing named country. Competitors are coming for Indian buyers.</div>
+    <div class="card"><div class="num">+15.1%</div>India managed security services spending growth in 2026 (Gartner forecast). Buyers want someone to watch for them.</div>
+  </div>
+
+  <h3>The three companies side by side</h3>
+  <table class="vs">
+    <tr><th></th><th>CrowdStrike</th><th>Trend Micro (TrendAI)</th><th>Seqrite (us)</th></tr>
+    <tr><td>Story</td><td>"One unified platform to secure the agentic enterprise." Enemy → hero → proof → trial and warranty</td><td>"Thrive in the AI age, securely." Board-level risk</td><td>"AI-driven cybersecurity on a single, unified platform", then 17 acronyms and 13 product cards</td></tr>
+    <tr><td>Ladder</td><td>One sensor: Go → Pro → Enterprise → Complete. Each step a licence switch</td><td>Worry-Free → XDR → Managed → Vision One, via partners</td><td>Two ladders (on-prem and cloud). "EDR" is both a tier and a product. MDR is "contact our expert"</td></tr>
+    <tr><td>Try</td><td>15-day trial, no card, access in 24 h</td><td>30-day trial + free attack-surface scan</td><td>8 separate gated forms, no trial length stated</td></tr>
+    <tr><td>Price</td><td>Public, but in USD ($59.99–184.99/device)</td><td>Quote and credits</td><td>"Enquire" on every tier (only $24.99 on AWS)</td></tr>
+    <tr><td>India</td><td>India cloud announced Jan 2026, go-live unconfirmed; no India site</td><td>Vision One hosted in Mumbai; India pages serve UK content</td><td>Indian vendor, 35,000+ partners, India malware lab, but hosting not stated publicly</td></tr>
+    <tr><td>Direction</td><td>Up and away: SIEM, identity, AI agents, agreed Zscaler deal; priced in dollars</td><td>Up into AI security and exposure management</td><td>Leadership targets SMB and mid-market, "commercial execution"</td></tr>
+  </table>
+
+  <h3>About Quick Heal itself</h3>
+  <ul>
+    <li><b>Enterprise vs consumer revenue (₹ crore):</b> FY24 120 vs 204 · FY25 121 vs 186 · FY26 148 vs 140. Enterprise is now about half, mainly because consumer shrank.</li>
+    <li><b>Enterprise fell 4%</b> year on year in Q2 FY27. We say honestly that we <i>can't prove</i> the ladder caused this; there are other reasons (lumpy government orders, channel credit, hardware costs).</li>
+    <li><b>Strong base:</b> 97% gross revenue retention, 35,000+ partners, a real India malware lab, AV-TEST awards. Weak public proof: about 13 peer reviews, no MITRE result.</li>
+  </ul>
+</section>
+
+<!-- 9 STORY -->
+<section class="page">
+  <div class="eb">9 · The presentation as one story</div>
+  <h2>Not slide by slide: the argument from start to finish</h2>
+  <p class="lead">Think of it as five acts. Each act answers the question the previous one raises.</p>
+
+  <div class="step"><div class="n">I</div><div><b>Set-up: the buyer and the stakes.</b> We open with one buyer, an Indian firm with a few hundred people, no security team and an audit coming, comparing three vendors. Our one-line answer: <i>we built the stack; we haven't packaged the proof.</i> Then the market: buyers now buy a platform and someone to watch it, money follows multi-module customers, and our own enterprise revenue just fell 4%. The CEO wants to sell the breadth of the portfolio. <b>So the PM question is how to sell the next rung, not just renew the first.</b></div></div>
+  <div class="step"><div class="n">II</div><div><b>Diagnosis: how we compare.</b> Three proofs, all shown on screen. (1) <i>Story:</i> their homepages answer "what happens to me?"; ours answers "what do you sell?". (2) <i>Ladder:</i> their upgrade is a licence switch; ours is often a new project, with 5 tiers and 5 "Enquire" buttons. (3) <i>Direction:</i> both competitors are moving up-market and away from the Indian mid-market, which leaves that corner open, and it's closest to us.</div></div>
+  <div class="step"><div class="n">III</div><div><b>Honesty: test ourselves fairly.</b> We audit our own "What sets us apart" claims, which are mostly partly true, and one is overstated. Then the symmetry test: on see, try, managed tier and India hosting, competitors are ahead. On a rupee price and an auditor-ready report, nobody is. <b>This act is what makes the case credible:</b> we don't blame ourselves for things nobody does.</div></div>
+  <div class="step"><div class="n">IV</div><div><b>The problem and the fix.</b> The problem statement (dark slide) and the How-Might-We question. Then the fix: one named platform with four rungs (Protect → Detect → Respond → Managed), each a licence switch on what we already built. Catch up on the first look; lead with rupee prices and the Compliance Evidence Pack, shown as a concept panel inside our real XDR console.</div></div>
+  <div class="step"><div class="n">V</div><div><b>Making it real: go-to-market, plan, close.</b> Find buyers where the deadline is (DPDP, CERT-In audits, our India Cyber Threat Report) → land with a rupee price and a 30-day trial → expand on triggers (first detection, audit date, incident) → manage through MSSP partners → renew, tracking the share of customers on 2+ rungs. A 90-day plan: validate, package, launch. We close with <span class="red">"Catch up on the first look. Lead on the proof."</span></div></div>
+
+  <div class="box">
+    <b>How the deck is built:</b> "the screen proves, the voice explains". Each slide has one visual proof (a real screenshot, a ladder, a grid), and the speaker comments on it rather than reading it. Three dark slides mark the moments to remember: the cover, the problem and the close.
+  </div>
+</section>
+
+<!-- 10 RECOMMENDATION -->
+<section class="page">
+  <div class="eb">10 · The recommendation</div>
+  <h2>What we propose, across the six PM lenses</h2>
+
+  <h3>The new ladder</h3>
+  <div class="flow">
+    <div class="s ink"><b>① Protect · EPP</b>Rupee from-price, self-serve up to ~50 seats</div><div class="ar">→</div>
+    <div class="s" style="background:#5A2E30;color:#fff"><b>② Detect · EDR</b>+ Compliance Evidence Pack</div><div class="ar">→</div>
+    <div class="s" style="background:#941A1D;color:#fff"><b>③ Respond · XDR</b>+ AI analyst, published unlock rules</div><div class="ar">→</div>
+    <div class="s hot"><b>④ Managed · MDR</b>"Seqrite Managed": per endpoint per month, published SLA, via partners</div>
+  </div>
+  <p class="small">All on the Universal Agent and central console we already have. On-prem customers keep their server and add cloud detection via the XDR Connector (the "hybrid rung").</p>
+
+  <table>
+    <tr><th style="width:18%">Lens</th><th>What we recommend</th></tr>
+    <tr><td><b>Product strategy</b></td><td>One named platform, four rungs, each a licence switch. The main new build is the Compliance Evidence Pack: a CERT-In incident report drafted for the 6-hour window, India-held logs for 180 days / 1 year, and a DPDP safeguards map, exportable for the auditor.</td></tr>
+    <tr><td><b>Packaging</b></td><td>Public INR "from" prices for Protect and Detect. A priced Managed tier. Retire confusing legacy names.</td></tr>
+    <tr><td><b>Onboarding</b></td><td>One 30-day trial, no card, with value in 24 hours: the first India-specific detection and a compliance score.</td></tr>
+    <tr><td><b>Sales</b></td><td>Move up on triggers, not calendars: a first detection, an audit date, an incident or a renewal.</td></tr>
+    <tr><td><b>Retention</b></td><td>Track the share of customers on 2+ rungs (our attach metric, like CrowdStrike's "6+ modules").</td></tr>
+    <tr><td><b>Marketing &amp; audience</b></td><td>Target 50–1,000-seat firms in regulated sectors with no SOC. Reach them through auditors, the DPDP deadline and our India Cyber Threat Report. Rewrite "What sets us apart" around India strengths.</td></tr>
+  </table>
+
+  <h3>90-day plan and the 5 numbers to watch</h3>
+  <div class="grid3">
+    <div class="card"><h4>Days 0–30 · Validate</h4>Confirm hosting and retention, real attach rate, whether CERT-In export exists, whether a public price is allowed.</div>
+    <div class="card"><h4>Days 30–60 · Package</h4>Name the platform, publish the ladder and rupee prices, one trial.</div>
+    <div class="card"><h4>Days 60–90 · Launch</h4>Evidence Pack beta with 10 customers; Seqrite Managed with 5 partners.</div>
+  </div>
+  <p><b>KPIs:</b> share of customers on 2+ rungs (headline) · trial-to-paid · time to first value · Managed tier adoption · 150+ peer reviews (from ~13 today).</p>
+</section>
+
+<!-- 11 UNKNOWNS -->
+<section class="page">
+  <div class="eb">11 · What we still don't know</div>
+  <h2>Be honest about these in the room</h2>
+  <p class="lead">They can only be answered from inside Quick Heal. That's why they're the first 30 days of the plan, not facts in the deck.</p>
+  <table>
+    <tr><th>Unknown</th><th>Why it matters</th><th>If the answer is yes…</th></tr>
+    <tr><td>Where is our cloud data hosted, and for how long?</td><td>Decides whether India hosting is a quick "publish it" or a build</td><td>We catch up with Trend just by saying it publicly</td></tr>
+    <tr><td>What is our real attach rate?</td><td>Proves (or disproves) the ladder problem</td><td>Gives the baseline for the headline KPI</td></tr>
+    <tr><td>Can XDR already export a CERT-In report?</td><td>Sizes the Evidence Pack build</td><td>The Evidence Pack is mostly packaging</td></tr>
+    <tr><td>Is a public rupee price allowed (channel)?</td><td>35,000 partners might see it as a threat</td><td>"From" prices plus partner margin protect the channel</td></tr>
+    <tr><td>Is the 64-core server a minimum or a large-estate size?</td><td>Decides how bad the on-prem ladder break really is</td><td>The "new project" problem is smaller</td></tr>
+    <tr><td>What do our MDR SLAs look like? What does "1,000+ experts" count?</td><td>Managed tier design and claim accuracy</td><td>We can publish an SLA and fix the claim</td></tr>
+  </table>
+
+  <h3>The weak spots a director may press on</h3>
+  <ul>
+    <li><b>"Prove the ladder caused the 4% drop."</b> We can't, and we say so. Other causes exist. The ladder is the part a PM can fix.</li>
+    <li><b>"CrowdStrike's managed tier is contact-sales too."</b> True. That's why our managed cell is "partly" and the issue is no tier, SLA or warranty.</li>
+    <li><b>"Public prices will upset partners."</b> "From" prices set expectations; partners still quote and earn margin.</li>
+    <li><b>"Who builds the Evidence Pack?"</b> Our rough estimate: a PM and 2–4 engineers for a quarter (an estimate, not sourced).</li>
+  </ul>
+  <p class="small">All 8 hard questions with answers are in research/07_deck_challenge_review.md.</p>
+</section>
+
+<!-- 12 NEXT -->
+<section class="page">
+  <div class="eb">12 · What comes next</div>
+  <h2>Before you present</h2>
+
+  <div class="step"><div class="n">1</div><div><b>Read this guide until you can tell the five-act story without slides.</b> If you can say the crux page from memory, you're ready for most questions.</div></div>
+  <div class="step"><div class="n">2</div><div><b>Next session: how to present and what to say.</b> We'll go slide by slide: what's on screen, what you say, where to point, and where to pause.</div></div>
+  <div class="step"><div class="n">3</div><div><b>Rehearse with the timer.</b> Open the HTML deck, press T, aim for about 10 minutes. Cut slides 2, 5 and 10 first if long.</div></div>
+  <div class="step"><div class="n">4</div><div><b>Practise the 8 hard questions</b> out loud.</div></div>
+
+  <h3>Open items</h3>
+  <table>
+    <tr><th>Item</th><th>Status</th></tr>
+    <tr><td>Slide 9 heading "Catch up · behind both": India hosting is behind Trend only</td><td>Small fix pending (rename to "where they lead")</td></tr>
+    <tr><td>Concept landing page (slide 11 button)</td><td>Not built yet: build it or soften the button</td></tr>
+    <tr><td>PowerPoint version</td><td>Not made: HTML and PDF exist</td></tr>
+    <tr><td>Angle from your interview with Prachi Nayyar</td><td>Not yet factored in</td></tr>
+  </table>
+
+  <div class="box dark" style="margin-top:18px">
+    <div class="small" style="color:#bbb">THE CLOSING LINE</div>
+    <div class="quote">Catch up on the first look. <span class="red">Lead on the proof.</span></div>
+  </div>
+</section>
+
+</body></html>

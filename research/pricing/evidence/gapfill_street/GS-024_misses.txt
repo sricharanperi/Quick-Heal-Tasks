@@ -1,0 +1,9 @@
+Misses log, 2026-12-07
+- Reddit (all subs): Claude in Chrome navigate to https://www.reddit.com/r/msp/search/?q=crowdstrike%20price%20per%20endpoint returned "This site is not allowed due to safety restrictions." Fallback WebSearch then hit account rate limit ("You've hit your 5-hour limit"). No Reddit thread captured this round.
+- SHI: https://www.shi.com/search?q=crowdstrike%20falcon -> "Page Not Found | SHI" (URL search route not valid; did not use search form).
+- Connection (connection.com): not attempted - session tool budget/time.
+- Capterra, Gartner Peer Insights pricing tabs: not attempted (time; WebSearch quota exhausted).
+- Presidio DIR-CPO-4859 Appendix C (2023 URL) -> HTTP 404.
+- CDW product pages do not state device quantity per unit for CrowdStrike Falcon Enterprise bundles.
+- GSA tier band definitions (T1..T17) for CrowdStrike/SentinelOne are not shown on listing or detail pages.
+- Two G2 tabs (SentinelOne, Seqrite pricing) dropped out of the MCP tab group after the first tab was closed and could not be closed by the agent; user may close them manually.

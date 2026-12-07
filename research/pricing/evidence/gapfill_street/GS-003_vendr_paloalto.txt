@@ -1,0 +1,13 @@
+Capture: get_page_text via Claude in Chrome, 2026-12-07
+URL: https://www.vendr.com/marketplace/palo-alto-networks
+--- excerpts (verbatim) ---
+$47,025 Avg Contract Value | 108 Deals handled | 14.39% Avg Savings
+Median buyer pays $47,025 per year. Based on data from 143 purchases, with buyers saving 14% on average.
+Median: $47,025  $10,188 Low  $278,086 High   (vendor-wide: NGFW, Prisma, Cortex - not Cortex-only)
+PA vs CS table: "Endpoint protection (per endpoint, annual) $40-$100 per endpoint [Cortex XDR] | $50-$120 per endpoint [Falcon]"; "Estimated 3-year total (2,000 endpoints) $300,000-$550,000 | $350,000-$650,000"
+"CrowdStrike typically commands 10-20% higher per-endpoint pricing than Palo Alto Networks Cortex XDR"
+"Multi-year commitments (typically 3 years) commonly yield 20-35% off list pricing"
+"Volume discounts for large deployments (... 5,000+ endpoints) often achieve 25-40% below list."
+"buyers who combine multiple levers ... often achieve 30-45% total discount from initial quotes."
+"Palo Alto Networks operates on a fiscal year ending July 31"
+"Last updated: February 2026."

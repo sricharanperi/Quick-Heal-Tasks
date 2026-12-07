@@ -1,0 +1,580 @@
+CrowdStrike, Inc. [Private Offer Only] | AWS Marketplace
+Agent Mode
+English
+Sign in
+or
+Create a new account
+About
+Categories
+Delivery Methods
+Solutions
+Resources
+Become a Channel Partner
+Sell in AWS Marketplace
+Amazon Web Services Home
+Help
+AWS Marketplace
+...
+Security
+Software as a Service (SaaS)
+CrowdStrike, Inc. [Private Offer Only]
+AWS Marketplace
+Security
+Software as a Service (SaaS)
+CrowdStrike, Inc. [Private Offer Only]
+CrowdStrike, Inc. [Private Offer Only]
+Info
+Sold by:
+Carahsoft Technology Corp.
+Deployed on AWS
+CrowdStrike is the leader in cloud-delivered next-gen endpoint protection. CrowdStrike is the first and only company to unify next-generation antivirus (AV), endpoint detection and response (EDR), and a 24/7 managed hunting service - all delivered via a single lightweight agent.
+4.3
+(10)
+View purchase options
+Overview
+Features
+Pricing
+Legal
+Usage
+Resources
+Support
+Similar products
+Reviews
+Overview
+Try agent mode
+Create proposal
+Ask question
+Product video
+CrowdStrike, Inc. [Private Offer]  combines the benefits of the Private Offer feature along with Carahsoft's contract vehicles in providing customers a seamless acquisition process for their cloud-based products and solutions from AWS Marketplace.
+Stop breaches with unified endpoint protection delivered from the cloud. CrowdStrike aims to revolutionize endpoint protection by unifying next-generation antivirus (AV), endpoint detection and response (EDR), and a 24/7 managed hunting service - all delivered via a single lightweight agent.
+The CrowdStrike Falcon® enterprise protection platform is powered by cloud-scale AI running on the proprietary Threat Graph database and patented smart-filtering technology.
+This listing is for Private Offers ONLY. Please reach out for more details. Thank you.
+Highlights
+Better Protection: Protects against all threat vectors, not just malware - even when computers and servers aren't connected to the internet.
+Better Performance: Cloud-based architecture and no need for signature updates.
+Immediate Time to Value: No fine-tuning or costly infrastructure. Receive unmatched prevention from the moment you deploy.
+Details
+Sold by
+Carahsoft Technology Corp.
+Categories
+Security
+Backup & Recovery
+Cloud Operations
+Delivery method
+Software as a Service (SaaS)
+Deployed on AWS
+Yes
+Features and programs
+Buyer guide
+Gain valuable insights from real users who purchased this product, powered by PeerSpot.
+Get the buyer guide
+Financing for AWS Marketplace purchases
+AWS Marketplace now accepts line of credit payments through the PNC Vendor Finance program. This program is available to select AWS customers in the US, excluding NV, NC, ND, TN, & VT.
+View financing details
+Pricing
+CrowdStrike, Inc. [Private Offer Only]
+Info
+View purchase options
+Pricing is based on the duration and terms of your contract with the vendor. This entitles you to a specified quantity of use for the contract duration. If you choose not to renew or replace your contract before it ends, access to these entitlements will expire.
+Additional AWS infrastructure costs may apply. Use the
+AWS Pricing Calculator
+to estimate your infrastructure costs.
+12-month contract
+(2)
+Info
+Dimension
+Description
+Cost/12 months
+Endpoint Protection
+Per Unit of the Complete Platform
+$393.99
+Cloud Security
+Per Unit of Cloud Security Reserved
+$208.70
+AI Insights
+Info
+Dimensions summary
+This listing is a private offer available through a contract term. You choose from two independent pricing dimensions, each billed per unit measured in Gbps. The Endpoint Protection dimension covers units of the Complete Platform, which protects endpoints against threats. The Cloud Security dimension covers units of Cloud Security Reserved, which secures cloud workloads. These are separate options, not tiers, so you can buy either or both based on your needs. Pricing scales with the number of Gbps units you commit to for each dimension.
+Top-of-mind questions for buyers
+What does one Gbps unit measure for the Endpoint Protection and Cloud Security dimensions?
+Both dimensions bill per unit of throughput measured in Gbps rather than per device or per host. The Endpoint Protection unit covers the Complete Platform, which protects endpoints. The Cloud Security unit covers reserved cloud workload protection. You commit to the number of Gbps units each dimension needs.
+If I buy both dimensions, how do the charges combine on my bill?
+The two dimensions bill independently. Endpoint Protection charges apply per Gbps unit of the Complete Platform. Cloud Security charges apply per Gbps unit of Cloud Security Reserved. Each is metered separately, so your total combines both. You can also buy just one dimension without the other.
+What capabilities does each dimension protect?
+The Endpoint Protection dimension secures endpoints such as servers, laptops, and mobile devices, with detection, response, and antivirus features. The Cloud Security dimension protects cloud workloads, including containers and cloud infrastructure, with posture management and runtime detection. Each covers a distinct security area.
+www.crowdstrike.com
++1
+Helpful?
+Vendor refund policy
+All Orders are non-cancellable and all fees and other amounts you pay under this Agreement are non-refundable.
+How can we make this page better?
+Tell us how we can improve this page, or report an issue with this product.
+Give us feedback
+Report a problem with this product or seller
+Legal
+Vendor terms and conditions
+Upon subscribing to this product, you must acknowledge and agree to the terms and conditions outlined in the vendor's
+End User License Agreement (EULA)
+.
+Content disclaimer
+Vendors are responsible for their product descriptions and other product content. AWS does not warrant that vendors' product descriptions or other product content are accurate, complete, reliable, current, or error-free.
+Usage information
+Info
+Delivery details
+Software as a Service (SaaS)
+SaaS delivers cloud-based software applications directly to customers over the internet. You can access these applications through a subscription model. You will pay recurring monthly usage fees through your AWS bill, while AWS handles deployment and infrastructure management, ensuring scalability, reliability, and seamless integration with other AWS services.
+Resources
+Vendor resources
+Links
+Videos
+Falcon Endpoint Protection
+Falcon Cloud Security
+Support
+Vendor support
+Basic support services such as email communications to the CrowdStrike Support team, access to the support portal, basic troubleshooting and technical assistance.
+cloudmarketplaceoffers@crowdstrike.com
+AWS infrastructure support
+AWS Support is a one-on-one, fast-response support channel that is staffed 24x7x365 with experienced and technical support engineers. The service helps customers of all sizes and technical abilities to successfully utilize the products and features provided by Amazon Web Services.
+Get support
+Similar products
+CrowdStrike Falcon Cloud Security for AWS (pay-as-you-go)
+By
+CrowdStrike
+Secure your cloud workloads and accelerate your AWS cloud journey with CrowdStrike Falcon® for AWS. CrowdStrike provides pay-as-you-go consumption billing for CrowdStrike Falcon® platform modules designed to stop cloud breaches, improve time-to-response, and reduce the operational overhead for cloud security and security operations teams.
+View product
+Tenable One [Private Offer Only]
+By
+Tenable, Inc.
+This listing combines the benefits of the Private Offer feature along with Tenable partner contract vehicles in providing customers a seamless acquisition process for their cloud-based products and solutions from AWS Marketplace.With Tenable One, you can now translate technical asset, vulnerability and threat data across hybrid and multi-cloud environments into clear business insights and actionable intelligence. Combine broad exposure coverage spanning IT assets, cloud resources, containers, web apps and identity platforms, with threat intelligence and data science from Tenable Research. Gain deep visibility into hybrid apps spanning on-prem and public clouds with custom exposure cards that track and prioritize exposure remediation and accurately communicate cyber risk to support optimal business performance.
+View product
+The Carbyne Platform [Private Offer Only]
+By
+Carbyne
+Carbyne's cloud-native emergency response platform unifies voice, live video, text, real-time location, and data in one intuitive interface. Features include AI-powered call triage for faster prioritization, live audio transcription and real-time translation to support multilingual and noisy environments, and silent instant messaging to protect callers in unsafe situations. Built-in precise location tracking ensures responders reach the right place quickly. Seamless integrations with CAD, RMS, and GIS streamline coordination from dispatch to field operations. Zero-trust architecture and 99.999% call handling uptime deliver unmatched resilience. Carbyne helps agencies and enterprises improve situational awareness, reduce response times, and save lives because every second matters, and every person counts.
+View product
+Atinary SDLabs [Private Offer Only]
+By
+Atinary
+Atinary SDLabs revolutionizes R&D with its no-code AI platform, accelerating the discovery of new materials for a healthier and more sustainable future. Scientists use SDLabs to optimize experimentation and uncover breakthrough materials from billions of molecular combinations - faster, smarter, and at a fraction of the cost.
+View product
+Tenable Cloud Security [Private Offer Only]
+By
+Tenable, Inc.
+Tenable Cloud Security is an integrated cloud-native application protection (CNAPP) and infrastructure security platform that automates asset discovery, risk analysis, runtime threat detection, compliance and least-privilege remediation.
+View product
+Customer reviews
+Leave a review
+Ratings and reviews
+Info
+4.3
+10 ratings
+5 star
+4 star
+3 star
+2 star
+1 star
+50%
+50%
+0%
+0%
+0%
+5 AWS reviews
+|
+5 external reviews
+External reviews are from
+PeerSpot
+.
+Balasundaran Ranjan
+Security has improved with real-time threat hunting and remote access works smoothly
+Reviewed on
+Nov 20, 2026
+Review provided by PeerSpot
+What is our primary use case?
+Our major use cases for CrowdStrike, Inc. [Private Offer Only] span multiple features. One is EDR, Endpoint Detection and Response, with Falcon. We also use Spotlight for vulnerability management and assessment, particularly its expert rating, based on which we do our patching. We also do attack surface management. Apart from that, we use CrowdStrike, Inc. [Private Offer Only] Identity Protection. We are also currently evaluating CrowdStrike, Inc. [Private Offer Only] AI Security.
+Falcon's threat hunting tools are part of CrowdStrike, Inc. [Private Offer Only], and it is our primary EDR.
+We rely on CrowdStrike, Inc. [Private Offer Only] threat hunting tools in real time. We place a great deal of stress on security, so we monitor on a day-to-day basis. We visit the dashboards frequently and look for any anomalies, deviations, or threats. The threat analysis and threat hunting activity we do is almost real-time.
+We use Zscaler for multiple purposes, as we do CrowdStrike, Inc. [Private Offer Only]. Primarily, we use ZIA, Zscaler Internet Access, for internet security. We also use ZPA, Private Access, which allows people to connect from home. In addition, we use ZDX, which covers the end-user experience. These three are the primary components. We also use Zscaler browser isolation technology, which allows us to expose some of our applications in a very controlled manner. Very recently, we started using the air-gapped network and the decoy system, which is a honeypot, to lure threat actors. These are the things we currently use.
+How has it helped my organization?
+Falcon endpoint protection within CrowdStrike, Inc. [Private Offer Only] improves incident response quite a lot. The time to detect and act is very minimal. It detects instantaneously, acts based on the pre-configured policies, and isolates the system. Incident response is quite quick.
+The internet security advantage of Zscaler is very strong, with a lot of categories. Zscaler recently added AI and ML categories as well, which allows us to tailor our internet security to our needs at a granular level. That is point number one. Private Access is serving us very well and allowing us to expand our home user base. People do not come to the office as much nowadays, and productivity has increased because people start earlier when sitting at home and start working. These two are the very prominent benefits we get from Zscaler.
+Another benefit is that we can securely expose our critical applications to the internet with all the security in place, which helps our security posture. The recent addition of the decoy and the air-gap also serves its purpose for us. It allows us to isolate some environments and provide access only to certain customers or certain people. This granular level of control is very good with Zscaler and is helping us.
+Advanced analytics help improve our operational efficiency. The dashboards and analytics allow us to present our current posture, internet accesses, and other information to the board and our leaders. This helps us give a picture of how security is upheld with respect to internet access, private access, and other exposed URLs.
+Zscaler encrypted threat detection has improved several metrics. The number of anonymous accesses has definitely dropped. For the internet websites that we have exposed through Zscaler, any anonymous or unnecessary access that comes from unauthorized attempts has been protected against. On multiple occasions, we have ensured that customer data is not leaked through our web channel because of ZIA.
+With ZPA, only corporate managed devices are allowed to connect to our network and the applications that are available to them, which gives adequate protection. It has improved all these access metrics in all channels.
+What is most valuable?
+The biggest advantage of CrowdStrike, Inc. [Private Offer Only] is that it is a real-time threat protection platform, not a traditional antivirus where we need to wait for signatures. It is all real-time, and there is adequate protection. The detection and response is quite effective. Even if only an anomaly is detected, it isolates the affected machines or assets. It serves us well.
+Falcon real-time threat intelligence in CrowdStrike, Inc. [Private Offer Only] works instantaneously. If there are IOCs, an indication of a threat, or malware coming in, CrowdStrike, Inc. [Private Offer Only] acts immediately and isolates within two seconds. This protects the entire environment and prevents any lateral movement. The vulnerability assessment package also identifies and allows us to prioritize vulnerabilities. We get many patches per month, including everything Microsoft releases on every Patch Tuesday. With CrowdStrike, Inc. [Private Offer Only] expert rating, we can choose which patches are a priority for us, as opposed to relying on the CVSS score. This helps us a lot.
+AI in CrowdStrike, Inc. [Private Offer Only] Falcon is still under evaluation. AI is very prominent today, and everyone has to use it. We use Claude, Copilot, and Gemini, and we have given them to people. People can use them, put corporate data into them, and execute prompts with sensitive information.
+Today, CrowdStrike, Inc. [Private Offer Only] looks at all the prompts from the web channel whenever we use the AI tools. It gives us visibility into what types of prompts are used and how sensitive they are, including whether any corporate data is being uploaded to the prompts or tools. It allows us to make decisions based on that and also apply some restrictions.
+Whether behavioral analytics in CrowdStrike, Inc. [Private Offer Only] Falcon reduces false positives is a debatable question. It depends on how much log data is collected. We also use CrowdStrike, Inc. [Private Offer Only] NG-SIEM, which correlates data from multiple assets and sources and gives us more focused data to act on. False positives still exist, but they are within an acceptable and tolerable limit.
+The entire Zscaler platform is built on a Zero Trust network by default, and that is why we receive all these security benefits. The Zero Trust network is definitely very strong.
+Real-time traffic analysis is definitely helpful for us to mitigate real-time threats and security issues. Today, we do not do SSL inspection.
+We have very stringent policies on internet access because our customer data is very sensitive, and we have many master service agreements with customers that place stress on data protection. With all this real-time traffic visibility, ZIA helps us detect if anyone is exfiltrating or sharing sensitive customer-related data over the internet and other channels, and it blocks that activity. It restricts access as well. These capabilities help us keep up our security as per customer requirements.
+Automated policy configuration is definitely important for our security management. Although there is an option to configure policies manually, we still rely on automatic configuration, which automatically adjusts the policies to suit new requirements and user behavioral patterns. We rely on it apart from manual configuration. We often review the configurations so that even the automatic configuration does not hamper or fail at times. We have a review process in place.
+What needs improvement?
+As far as I have used CrowdStrike, Inc. [Private Offer Only], I do not see any drawbacks so far. The only exception is the incident that brought a global outage. Barring that, one place where they may need a backup mechanism is in that area. Apart from that, the tool works very well and is helping us a lot. It is also very reliable, and the effectiveness is very good. It allows us to keep our environment protected.
+There are definitely negative parts of Zscaler that could still be improved. We still have some issues with Zscaler. When people change networks between office and home, Zscaler sometimes has a problem and does not connect or does not log in the user. Sometimes it does not take the user's SSO, single sign-on, features, and users have to reach out to the help desk. From the end-user perspective, a slight improvement may be required for seamless transition between networks. People sit inside a corporate network and then go home or go on travel, and the seamless transition sometimes does not happen, which affects the end-user experience. Sometimes the user has to call the help desk and get things fixed, so some support intervention is required.
+It would be good if this were addressed to give a seamless transition without any manual intervention. If a person sitting at the corporate office goes to a hotel, goes home, or is traveling in an airport, I would like them to still be able to connect with all the security enabled and transitioned properly in the back end. This is one area where we feel there is an issue. Sometimes our C-level people, when they keep traveling with Zscaler on, lose connectivity if there is a change in the network, and they have to call our help desk to get things fixed. They just have to log off and then log in to Zscaler once, but it takes some time.
+I would deduct two points from Zscaler. Scalability is there, but since there are some glitches here and there, I would use the two points for that improvement.
+For how long have I used the solution?
+Our work with CrowdStrike, Inc. [Private Offer Only] began almost five years ago.
+We have used Zscaler for over five years. It all started when COVID came into the picture.
+What do I think about the stability of the solution?
+I would rate the stability of CrowdStrike, Inc. [Private Offer Only] 8 out of 10 because of the one global incident that happened. Apart from that, we did not experience anything with respect to CrowdStrike, Inc. [Private Offer Only]. Stability is good.
+I would rate Zscaler stability eight.
+What do I think about the scalability of the solution?
+I also rate the scalability of CrowdStrike, Inc. [Private Offer Only] 8 out of 10 because they have a scalable solution. That is not the issue.
+I also rate Zscaler scalability eight. They definitely have a scalable solution.
+How are customer service and support?
+I would rate technical support for CrowdStrike, Inc. [Private Offer Only] about 8 out of 10.
+We like technical support for Zscaler. We have 24/7 support with them, and they have been quite efficient at supporting us.
+On the 10-point scale, we would rate Zscaler eight.
+For Zscaler in the support area, I would give nine. They are always available, and we have 24/7 support.
+Which solution did I use previously and why did I switch?
+Our journey with these tools started before Zscaler. Earlier, we used VPN. When COVID started, we all moved to Zscaler to support the remote workforce.
+How was the initial setup?
+The installation of CrowdStrike, Inc. [Private Offer Only] was manageable and smooth.
+Onboarding for Zscaler was smooth for us.
+What was our ROI?
+CrowdStrike, Inc. [Private Offer Only] is a premium product. It is doing its job and securing the environment. I would be contradicting my earlier statement if I said it is serving the purpose for the price. While I still stand by that, my expectation is that it could do the same job, or a much-improved job, at slightly more competitive pricing.
+What's my experience with pricing, setup cost, and licensing?
+Price-wise, CrowdStrike, Inc. [Private Offer Only] is quite premium compared with some competitors. I would like them to re-look at the prices. I know they offer a lot of features, and with the volume that we have, which is over 25,000 licenses, almost 25k, the price is okay for us. However, as everyone would like, much cheaper pricing would help us a lot. We look forward to any price reduction.
+The licensing and pricing model for Zscaler is okay. I think they have changed the pricing model from SKU-based to packaging some of the things together. I think it is fine, and it is fine for our volume.
+Which other solutions did I evaluate?
+I do not want to give any feedback on whether CrowdStrike, Inc. [Private Offer Only] is leading among similar products. There are competitors, and some people use those competitors. We are using CrowdStrike, Inc. [Private Offer Only]. Rather than calling it a market leader, I would say CrowdStrike, Inc. [Private Offer Only] fits our environment, and we are happy with that.
+When comparing Zscaler to similar products on the market, I would give the same answer that I gave for CrowdStrike, Inc. [Private Offer Only]. There are definitely competitors such as Netskope, and there are a lot of others. Zscaler fits us, and we are happy with Zscaler.
+What other advice do I have?
+With CrowdStrike, Inc. [Private Offer Only], we are more of a customer. We just consume the product.
+Our deployment is over the cloud, as CrowdStrike, Inc. [Private Offer Only] uses a cloud model. That is how we use CrowdStrike, Inc. [Private Offer Only].
+I would rate CrowdStrike, Inc. [Private Offer Only] 8.5 out of 10 because it suits the current environment and landscape. There are more things to come. With AI becoming very prominent everywhere, I want to see how CrowdStrike, Inc. [Private Offer Only] is going to mitigate those challenges in the future. I would rate it 8.5 out of 10, leaving the 1.5 for improvement in that area.
+As a Zscaler customer, we are more of consumers of these tools. We do not resell any of them anywhere. We only use them.
+Our deployment model for Zscaler is a hybrid environment because we have the collectors present in our on-prem data centers for people inside the office. We also use a GRE tunnel, which is why we have a hybrid setup. However, all the policies are configured on the cloud.
+For our cloud provider setup for Zscaler, most of our vendors are direct, so we work with Zscaler directly.
+There are glitches and other issues, but I would still give nine because I experience more benefits than glitches with them.
+Moses Dayanand Kondepogu
+Security monitoring has improved incident response and still needs better reliability and support
+Reviewed on
+Nov 18, 2026
+Review provided by PeerSpot
+What is our primary use case?
+The core use cases for CrowdStrike, Inc. [Private Offer Only] span several security areas. We use it for EDR, Endpoint Detection and Response. We also use the SIEM module of CrowdStrike, Inc. [Private Offer Only]. Identity Protection manages identity and access. Cloud Security covers cloud security posture, workload protection, and other capabilities within that module. Another module is Guardian, where we try to solve the Shadow AI problem, monitor the AI tools or agents that we work with on a daily basis, and stop malicious prompts and similar threats.
+How has it helped my organization?
+The UEBA capabilities in CrowdStrike, Inc. [Private Offer Only] reduce a lot of false positives at our organization. They do so because our data is already connected to EDR and I can monitor the identities and entities of our environment. I can see every process running and the risk score of each entity. A risk score is tagged to each and every entity and user in the IDP module of CrowdStrike, Inc. [Private Offer Only]. Based on the user's activities and how strong their security is, it marks them with a number. Based on that number, I can identify whether something that happened on an account is legitimate or not legitimate. I can also see the activities performed on that account and the security measures enabled, such as password length. In addition, there are login-related details and an indication of whether that particular account has privileged access. That gives an extra advantage over the current models we have.
+I think CrowdStrike, Inc. [Private Offer Only] Endpoint Protection has enhanced our incident response because it monitors each and every process of the system. It observes everything. The response part is a good feature, because I can see the incidents when something bad happens. In the response part, I can take actions on the endpoint directly, such as containing the device from the network and disabling the user. There are a lot of options there. There is also RTR functionality on the EDR, where I can directly open the backend shell of the device and run a couple of commands to see or execute things, which I think is handy for analysts and IT teams.
+What is most valuable?
+The best feature of CrowdStrike, Inc. [Private Offer Only], I would say, is speed. The speed of the search is good. I also appreciate the ease of looking at the data, such as correlating EDR data, SIEM data, and other modular data in one unified platform where I can look into the data and come to a conclusion as a security consultant. That is it.
+There are a couple of areas where AI works in CrowdStrike, Inc. [Private Offer Only] for identifying threats. One is agents, where I can program, prompt, or generate my own agents on the platform, and each of those agents can take up one or a couple of use cases that they can handle by themselves. They come in during threat detection. Once a detection rule is run, they go through the alert, correlate it with the other modular data and threat intel they have access to, and come to a preliminary conclusion, which is the initial investigation part. They then hand off to the actual SOC analyst. That covers the correlation part, which is continuous work we do as humans. With AI, that part of the work becomes very easy for SOC analysts.
+Another place where AI is used in CrowdStrike, Inc. [Private Offer Only] is building the SIEM parser. I have an AI that generates parsers for customized data or whatever data I fetch into the SIEM module. There is also an AI module where I can try to create SOAR playbooks just from prompts. That is the part of the detection area where things work very efficiently. Apart from those, there are some inner blocks of machine learning, which are part of EDR as well as the Identity module, and which give user behavior analysis of users and identities.
+What needs improvement?
+There are a couple of areas for improvement in CrowdStrike, Inc. [Private Offer Only] that made me feel bad. I have been working as an engineer and consultant for the past one and a half years. The first issue is that the environment breaks. They push updates very frequently to the products or modules that customers purchase without any prior notice. We receive the updates on the modules, which sometimes gives a very new feel to the UI, and I have to fumble for the new options. The most recent instance was for Identity Protection. The second issue was with the NG-SIEM module. I logged into a customer's environment where the search for the SIEM module had stopped, everything was queued, none of the searches were running, and no detection happened for more than four or five hours. The third issue is that the documentation is less updated or less meaningful, in the sense that not everything present in the product is available in the documentation. I know there is some idea of proprietary property, but exposing the functionality would give engineers the ability to understand the product and take it to a better place. That is the third thing that I feel should be improved.
+Another disadvantage was one particular module within CrowdStrike, Inc. [Private Offer Only] called Onum, which is a data pipeline solution. There were a lot of bugs in that data pipeline solution. They pushed it into production mode and made it available for customers to use, but the way they built the product is very incomplete, and there are a hell of a lot of bugs. When we were serving customers' expectations, it just shattered. The bugs became a headache for us because the product was not well built. That was one of the worst experiences I have had.
+Beyond the Onum data pipeline product, there are also missing features in CrowdStrike, Inc. [Private Offer Only]. There are cases in Falcon CrowdStrike, Inc. [Private Offer Only], where I write the description and other details around the case. There is less room for customization there. One particular thing I ran into and wanted as a feature release is that the module currently supports only text-based descriptions and text-based comments. It would be better if there were a markdown file format that I could include so that I can graphically represent tables, points, and colored levels of investigation findings. Another possible feature is adding attachments to the case, so that anyone looking into the case can come back and look at the full history of the case.
+For how long have I used the solution?
+I have been working with CrowdStrike, Inc. [Private Offer Only] for one and a half years.
+How are customer service and support?
+When I evaluate the customer service and technical support team of CrowdStrike, Inc. [Private Offer Only], I think it is still at the elementary level. I won't say they are fully equipped to deal with issues at the moment. There are a lot of SLA breaches. Whenever we try to raise a P1 or any other important issue with the support team, we either receive a bad response or do not receive any reply. We have to wait a couple of days for them to get back to us. The experience I had with customer service was very poor, and I don't feel they are technically equipped.
+On a scale of one to 10 for CrowdStrike, Inc. [Private Offer Only] tech support, I would say somewhere around five out of 10.
+How was the initial setup?
+The initial setup of CrowdStrike, Inc. [Private Offer Only] was smooth, and I didn't feel any complexities there. It was smooth.
+What other advice do I have?
+I think Falcon is not specific to particular cloud providers that you can choose. It is delivered directly from Falcon. I think they host it on their own cloud platform, either AWS or GCP, which is not known to the public. We usually work with the cloud version, not the on-premises one. There is no self-hosting or specific cloud service hosting option. I think that is entirely handled by the Falcon team in generating the platform.
+There is an issue with certain customers, such as UK customers or other customers around the globe, when it comes to data residency. Their data should not be stored outside of their country borders. It can be on servers inside their country, but it should not cross their borders. Take Indian customers, such as banking or finance customers. Because Falcon is hosted in the US region, with US1 and US2, and in the EU region, which makes three regions to my knowledge, the data crosses boundaries. A lot of customers are backing off because of data residency.
+My advice for organizations considering CrowdStrike, Inc. [Private Offer Only] is to try to have first-hand experience of how the product works. The product is good to my knowledge, and it solves a fair number of problems. However, there are definitely bugs in every piece of software. I would say to have a first-hand or sample experience of the product, which gives you a taste of it. You can then better choose whether or not to step into CrowdStrike, Inc. [Private Offer Only].
+The second point is that you need to plan everything properly. Most of the customers I deal with are from India. Some customers, such as CISOs or C-suite people, come in a hurry and say that their contract is ending next month and want me to finish the work in 15 days. That is not something a security professional does. Plan your migration or the bringing up of the new product very clearly, months ahead of when you need it. A clear plan will always give you better visibility, a better view of the product, and a good experience. I have been in situations where CISOs or C-suite level people come and say that they need this product implemented in 15 days or one month, which in security terms is nothing. The reason is that the product needs to tune into your environment, work its own way, learn about the environment, and give you the full benefit of its capabilities. That is the aspect I want to convey to customers coming to CrowdStrike, Inc. [Private Offer Only].
+In CrowdStrike, Inc. [Private Offer Only], you can integrate, add, or set up things faster. However, there are certain ML models and other moving parts within CrowdStrike, Inc. [Private Offer Only] that require some amount of learning period. For example, the IDP module needs a learning time of two weeks to fully understand your environment, analyze the behavior of users, and form an individual profile of each user and each computer, which is an ample amount of time for the module. After that, you can start enabling policies and taking action on it. I would like to say that you should plan things and allow ample time, which will give you a good experience with CrowdStrike, Inc. [Private Offer Only].
+Mohammad Habib
+Centralized threat hunting has improved visibility and has strengthened our hybrid security posture
+Reviewed on
+Nov 16, 2026
+Review provided by PeerSpot
+What is our primary use case?
+For our primary use cases, we are using CrowdStrike Falcon as an EDR. We are also using CrowdStrike Falcon as a kind of SIEM to have visibility into our entire infrastructure, which is hybrid, meaning SaaS plus on-premises.
+We are using Falcon Insight tools across our environment, which now includes more and more companies and domains. We have around 12-plus domains, with some of them having endpoints and servers, totaling up to 1,100 endpoints and almost 600 servers. These servers and applications are on-premises and in the cloud.
+How has it helped my organization?
+CrowdStrike Falcon has helped our security strategies, as we have Threat Intelligence enabled for our endpoints, our server environment, and our SaaS systems. We have almost 1,100 endpoints, and we have pushed the CrowdStrike Falcon agent to them, where it works as an EDR, or endpoint detection and response solution. We are using it on our servers as well, whether they are in the cloud or on-premises, and for the SaaS solutions. It is a good amount of environment. We have a minimum of 268 servers on-premises, so the volume where it has been pushed is significant. It gives us visibility, so we are able to see and address the threats that we are getting. We are also keeping our protections up to date to avoid any kind of incident in our environment.
+Falcon Prevent and Falcon Insight have enhanced our incident response. We are getting information related to vulnerabilities and loopholes within the endpoints, and it helps us take action accordingly, whether it is a patch update, a security update, or something else. Previously, we had only Microsoft endpoints, but now we have development going on Linux as well, so we have Linux and Unix-based endpoints too. It is helping us.
+Behavioral analytics has helped reduce false positives in our environment. By keeping our cloud security posture and our endpoint postures up to date, we can identify any application that has an issue. For example, a very common PHP vulnerability was identified by CrowdStrike Falcon in our environment, and it helped us.
+What is most valuable?
+We are using Falcon’s real-time Threat Intelligence from CrowdStrike Falcon.
+Threat AI in Falcon is now helping us identify potential threats. Instead of going to the interface and writing long queries, we can simply use Threat AI, which helps us create alerts, alerts us, and takes actions as well.
+What needs improvement?
+For CrowdStrike Falcon, our expectation is that we may be able to get some more insights. For example, when a certain service is running within the system, we expect CrowdStrike Falcon to share the audit logs of the service, including when it was started, which process started it, and which process caused it to malfunction, stop, or pause at a certain point in time.
+We are trying to configure LLMs within a machine, or, for example, a newly built application that we activate as a service inside Windows. I am specifically talking about Windows because my environment is mostly Windows. We are expecting it to give us some more insight, and I believe it can be improved to fetch those details as well.
+For how long have I used the solution?
+I have been working with CrowdStrike Falcon for many years, maybe five or six years.
+How are customer service and support?
+CrowdStrike Falcon technical support is very good. It is really easy to approach them and tell them your issues, and we keep raising issues with them. Technical support is very good.
+What's my experience with pricing, setup cost, and licensing?
+I understand that the pricing is high because of the level of detail CrowdStrike Falcon provides. We get more insights than from any other tool that we were using previously or that is available in the market. There is always room to get things better if that is possible. Otherwise, considering the features we get, that seems to be the reason the pricing is high.
+What other advice do I have?
+I would rate my experience with CrowdStrike Falcon a nine. The level of detail that we get from CrowdStrike Falcon is very helpful in taking actions and making decisions as well.
+Nikhil Narang
+Security operations have improved for cloud workloads but AI automation still needs refinement
+Reviewed on
+Nov 09, 2026
+Review provided by PeerSpot
+What is our primary use case?
+My major use case for CrowdStrike, Inc. [Private Offer Only] is CNAPP.
+The SOC team mostly uses CrowdStrike, Inc. [Private Offer Only] for threat detection, but since I am not a part of the SOC team, I cannot give specific details on how they use it.
+I work with all types of customers, from small businesses to enterprise-level clients.
+How has it helped my organization?
+The biggest positive impact of CrowdStrike, Inc. [Private Offer Only] on customers' environments is its heavy usage in security operations, which I see as a major benefit.
+What is most valuable?
+What stands out to me about CrowdStrike, Inc. [Private Offer Only] is its Falcon component, which is good. Its use case can be built into CrowdStrike, Inc. [Private Offer Only] for cloud-specific and AI-specific use cases, and those are some of the major areas that we are exploring.
+The real-time threat intelligence feature in CrowdStrike, Inc. [Private Offer Only] helps in security operations, but I am not part of how they are using it or the extent of its application.
+We have tried the behavioral analytics side for identity management and have conducted a couple of use cases, but I can't share more details as they are confidential and vary based on customer-specific use cases.
+There would be some benefits to reducing false positives, but it depends entirely on the customer and their specific use cases and problems. It is also not only about CrowdStrike, Inc. [Private Offer Only], since we have multiple products for CNAPP.
+What needs improvement?
+Regarding disadvantages, I mainly work on the CNAPP part, where security policies are implemented, and I feel that if they could enhance their AI component to be more automated, that would be an area for improvement.
+To improve to a 10, they might need to enhance their SOC area and improve significantly in AI security.
+For how long have I used the solution?
+I started dealing with CrowdStrike, Inc. [Private Offer Only] about two years back.
+What do I think about the stability of the solution?
+CrowdStrike, Inc. [Private Offer Only] seems to be very stable, and I have not observed any downtime.
+What do I think about the scalability of the solution?
+It is scalable, especially in the PaaS model, though I am not sure about the IaaS model.
+How are customer service and support?
+I think the technical support from CrowdStrike, Inc. [Private Offer Only] is good.
+I would rate the support from CrowdStrike, Inc. [Private Offer Only] at 7.5 out of 10.
+How was the initial setup?
+For deploying CNAPP, it is mostly agentless, but if there is an agent for CrowdStrike, Inc. [Private Offer Only], it is easy to install by placing the devices and installing the agent.
+Which other solutions did I evaluate?
+In comparison to other CNAPP tools, I believe Wiz is better than CrowdStrike, Inc. [Private Offer Only], and Cortex Cloud also has its strengths, but it all depends on the use cases we aim to solve for customers.
+What other advice do I have?
+In general, I am a partner of CrowdStrike, Inc. [Private Offer Only], as it is one of our esteemed partners.
+We manage both hybrid and cloud environments, so it ultimately depends on the customer's requirements, whether they prefer a cloud-based or hybrid model where CrowdStrike, Inc. [Private Offer Only] is installed on their on-premises server.
+I deal with all major cloud service providers: AWS, GCP, Azure, and Oracle.
+From the CNAPP perspective, I would give CrowdStrike, Inc. [Private Offer Only] a rating of 7 or 7.5, but I cannot provide an overall rating as the SOC use cases are in a different category.
+Sydney D'Souza
+Unified security platform has streamlined incident workflows and improved endpoint protection
+Reviewed on
+Nov 05, 2026
+Review from a verified AWS customer
+What is our primary use case?
+I use CrowdStrike, Inc. [Private Offer Only] for endpoint, identity, and exposure management. Whatever security stack we have around Microsoft, the same stack is now being provided by CrowdStrike, Inc. [Private Offer Only]. I use it for everything, but mostly for cloud workload, endpoint, identity, and exposure.
+How has it helped my organization?
+Falcon Endpoint Protection enhances incident response without a doubt. We have workflow in Falcon, which is very helpful in defining how we are going to deal with a particular incident and what the flow should be. When a trigger belongs to a specific category, I can ensure it takes the right route, and before an engineer even engages with it, it is ready to be troubleshot, discussed, closed, or even escalated.
+What is most valuable?
+The module of CrowdStrike, Inc. [Private Offer Only] stands out. Initially, it was just a normal antivirus with next-gen or EDR protection, but now it has expanded its capability to cloud workload, identity, and more.
+CrowdStrike, Inc. [Private Offer Only] Threat Intelligence helps with security strategy, as it is continuously updated to assist CSOs. It is a good option to go ahead with.
+Behavior analytics in CrowdStrike, Inc. [Private Offer Only] helps to reduce false positives across all security stacks; it is similar across different solutions. Behavior monitoring, as we have for Defender, Trend Micro, or any other product serving as an antivirus solution, remains largely the same. The behavior analytics in CrowdStrike, Inc. [Private Offer Only] has been developed and improved compared to what we saw five or seven years ago, becoming comparable or even superior to other antivirus products.
+Threat hunting with CrowdStrike, Inc. [Private Offer Only] is quite reliable. We had some use cases, and we configured some queries using CrowdStrike query language based on customer demand. When it comes to a particular incident, CrowdStrike query language is 1.5x faster than any other query language. It allows us to dive deep and correlate across different products, so if we enable the sensor on the domain controller or any tenant, it is able to pull up all the telemetry. We can bring all the related, associated, and correlated data for the particular incident to one place, which is a significant plus point.
+What needs improvement?
+For CrowdStrike, Inc. [Private Offer Only], improvement is needed.
+The dashboard for CrowdStrike, Inc. [Private Offer Only] is not too generic, but the modules they have covered are quite limited compared to what Microsoft does. DLP, AI, and DevOps are the three areas I believe they could have improved upon.
+When comparing CrowdStrike, Inc. [Private Offer Only] with Microsoft or some other competitors, the biggest difference is in deeper refinement, particularly in data loss prevention, where Microsoft always stands at the top. For example, the file integrity monitoring and encryption control Microsoft has are more comprehensive and effective when it comes to data loss. Logging and some control safeties around DevOps could also be improved a bit in CrowdStrike, Inc. [Private Offer Only], along with some task-specific improvements related to AI.
+For how long have I used the solution?
+It has been three and a half years since we started working with CrowdStrike, Inc. [Private Offer Only].
+I have been working with Microsoft since 2019, and with CrowdStrike, Inc. [Private Offer Only], it has been three and a half years.
+What do I think about the stability of the solution?
+I have not experienced any latency problems with CrowdStrike, Inc. [Private Offer Only]. So far, I have not seen any issues around it.
+What do I think about the scalability of the solution?
+CrowdStrike, Inc. [Private Offer Only] is scalable. I would not say it has any limitations in scaling.
+How are customer service and support?
+Technical support from CrowdStrike, Inc. [Private Offer Only] is absolutely fine; I have no doubts there.
+If I had to rate the support from CrowdStrike, Inc. [Private Offer Only] from zero to ten points, I would give a nine.
+How was the initial setup?
+CrowdStrike, Inc. [Private Offer Only] installation is quite easy. The documentation they have spread across their platform is comprehensive and easy to follow, making it quite good to use, especially when I first started following up on CrowdStrike, Inc. [Private Offer Only].
+What was our ROI?
+I see some value for money with CrowdStrike, Inc. [Private Offer Only]. Even though it is a bit expensive, it is still reasonable, and as it evolves, I believe the pricing will justify its cost.
+What's my experience with pricing, setup cost, and licensing?
+I find the pricing of CrowdStrike, Inc. [Private Offer Only] a bit expensive.
+We have it for multiple customers as standalone.
+What other advice do I have?
+We are a partner for CrowdStrike, Inc. [Private Offer Only], and we are also a seller, so we sell licenses as well.
+As of now, we have not deployed AI for any customer using Falcon, but I recall there was a particular case around AI.
+Our setup with CrowdStrike, Inc. [Private Offer Only] is hybrid; we have everything: cloud, on-prem, and a mixed environment.
+Overall, I would rate CrowdStrike, Inc. [Private Offer Only] an eight out of ten.
+Which deployment model are you using for this solution?
+Hybrid Cloud
+If public cloud, private cloud, or hybrid cloud, which cloud provider do you use?
+Amazon Web Services (AWS)
+View all reviews
+Loading content
+AWS Marketplace Blog
+AWS Partners LinkedIn
+AWS on X
+Solutions
+AI Agents & Tools
+AWS Well-Architected
+Business Applications
+CloudOps
+Data & Analytics
+Data Products
+DevOps
+Digital Sovereignty
+Generative AI
+Infrastructure Software
+Internet of Things
+Machine Learning
+Managed Services Providers
+Migration
+Security
+Advertising & Marketing
+Energy
+Financial Services
+Healthcare
+Industrial
+Life Sciences
+Media & Entertainment
+Nonprofit
+Public Health
+Public Sector
+Retail
+Sustainability
+Telecommunications
+AWS Control Tower
+AWS PrivateLink
+Pre-trained Amazon SageMaker Models
+Ad Tech
+Ad Verification
+Brand Safety
+Curation
+Data Enrichment
+Fraud Detection
+Traffic Shaping
+AI Agents & Tools
+AI Security
+Content Creation
+Customer Experience Personalization
+Customer Support
+Data Analysis
+Finance & Accounting
+IT Support
+Legal & Compliance
+Observability
+Procurement & Supply Chain
+Quality Assurance
+Research
+Sales & Marketing
+Scheduling & Coordination
+Software Development
+Business Applications
+Blockchain
+Collaboration & Productivity
+Contact Center
+Content Management
+CRM
+eCommerce
+eLearning
+Human Resources
+IT Business Management
+Project Management
+Cloud Operations
+Cloud Financial Management
+Cloud Governance
+Data Products
+Automotive Data
+Environmental Data
+Financial Services Data
+Gaming Data
+Healthcare & Life Sciences Data
+Manufacturing Data
+Media & Entertainment Data
+Public Sector Data
+Resources Data
+Retail, Location & Marketing Data
+Telecommunications Data
+DevOps
+Agile Lifecycle Management
+Application Development
+Application Servers
+Application Stacks
+Continuous Integration and Continuous Delivery
+Infrastructure as Code
+Issue & Bug Tracking
+Log Analysis
+Monitoring
+Source Control
+Testing
+Industries
+Automotive
+Education & Research
+Energy
+Financial Services
+Healthcare & Life Sciences
+Industrial
+Media & Entertainment
+Infrastructure Software
+Backup & Recovery
+Data Analytics
+High Performance Computing
+Migration
+Network Infrastructure
+Operating Systems
+Security
+Storage
+IoT
+Analytics
+Applications
+Device Connectivity
+Device Management
+Device Security
+Industrial IoT
+Smart Home & City
+Machine Learning
+Audio
+Computer Vision
+Data Labeling Services
+Generative AI
+Human Review Services
+Image
+Intelligent Automation
+ML Solutions
+Natural Language Processing
+Speech Recognition
+Structured
+Text
+Video
+Professional Services
+Assessments
+Implementation
+Managed Services
+Premium Support
+Training
+Resources
+All resources
+Developer tools & tutorials
+Blog
+Events & webinars
+Analyst reports
+Customer success stories
+Buyer guide
+Frequently asked questions
+Sell in AWS Marketplace
+Management Portal
+Sign up as a Seller
+Seller Guide
+Partner Application
+Partner Success Stories
+About
+What is AWS Marketplace?
+Why AWS Marketplace?
+Get started in AWS Marketplace
+Procurement options
+Cost management tools
+Governance & control features
+Free trials
+Sell in AWS Marketplace
+Featured Categories
+SaaS Subscriptions
+Windows Server
+Manage Your Account
+Management Console
+Billing & Cost Management
+Subscribe to Updates
+Personal Information
+Payment Method
+AWS Identity & Access Management
+Security Credentials
+Request Service Limit Increases
+Contact Us
+AWS Marketplace is hiring!
+Amazon Web Services (AWS) is a dynamic, growing business unit within Amazon.com. We are currently hiring Software Development Engineers, Product Managers, Account Managers, Solutions Architects, Support Engineers, System Engineers, Designers and more. Visit our
+Careers page
+to learn more.
+Amazon Web Services is an Equal Opportunity Employer.
+AWS Terms
+Privacy Policy
+Cookie Consent
+©2012-2026, Amazon Web Services, Inc. or its affiliates. All rights reserved.

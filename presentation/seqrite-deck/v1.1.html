@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seqrite Endpoint Case Study v1.1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   Seqrite design language (from seqrite.com theme CSS)
+   Red = Seqrite / what to notice · Ink = structure · Grey = everyone else
+   Poppins only · 18px radius · angled red/charcoal bands · red square tab
+   ========================================================= */
+:root{
+  --red:#DA343A; --core:#D71920; --deep:#941A1D; --hover:#C02128; --redbg:#FCEBEC; --redline:#F4C5C7;
+  --ink:#231F20; --g1:#5A5A5A; --g2:#6D6E70; --rule:#CCCCCC; --panel:#F4F4F4; --white:#fff;
+  --ok:#2E8540; --okbg:#E8F4EA; --part:#B7791F; --partbg:#FFF4E0; --unk:#6D6E70; --unkbg:#EEEEEE;
+  --f:"Poppins","Avenir Next","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#120F10;overflow:hidden}
+body{font-family:var(--f);color:var(--ink);-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:0 0;overflow:hidden;background:#fff}
+.slide{position:absolute;inset:0;background:#fff;overflow:hidden;visibility:hidden;will-change:opacity}
+.slide.vis{visibility:visible}
+.slide>.dim{position:absolute;inset:0;background:#120F10;opacity:0;pointer-events:none;z-index:40}
+.slide.dark{background:radial-gradient(90% 110% at 85% 10%,#5a0f13 0%,#2a1012 38%,#120F10 75%);color:#fff}
+/* Seqrite angled band motif on light slides */
+.slide.light::before{content:"";position:absolute;right:-150px;top:-70px;width:440px;height:160px;background:linear-gradient(115deg,transparent 0 30%,var(--red) 30% 33%,transparent 33% 38%,var(--ink) 38% 39.5%,transparent 39.5% 44%,rgba(218,52,58,.18) 44% 60%,transparent 60%);opacity:.9;pointer-events:none}
+.slide.light::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--red) 0 18%,var(--ink) 18% 22%,transparent 22%);pointer-events:none}
+.body{position:absolute;left:72px;right:72px;top:96px;bottom:64px;display:flex;flex-direction:column;gap:16px}
+.eyebrow{font:600 14px var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:14px;height:14px;background:var(--red);border-radius:2px;flex:none}
+.dark .eyebrow{color:#FF8A8E}.dark .eyebrow::before{background:#FF5A60}
+h1{font:600 44px/1.12 var(--f);color:var(--ink);margin:0;letter-spacing:-.015em}
+h1 em{font-style:normal;color:var(--red)}
+.dark h1{color:#fff}.dark h1 em{color:#FF5A60}
+.row{display:flex;gap:22px;flex:1;min-height:0}
+.col{display:flex;flex-direction:column;gap:16px;min-height:0}
+.card{background:#fff;border-radius:18px;border:1px solid #E7E7E7;box-shadow:0 1px 2px rgba(35,31,32,.05),0 10px 28px rgba(35,31,32,.07);padding:20px 22px;position:relative}
+.card.panel{background:var(--panel);border:none;box-shadow:none}
+.ch{font:600 13px var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--g2);margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.ch b{color:var(--red);font-weight:700}
+.take{font:500 21px/1.35 var(--f);color:var(--red);border-left:4px solid var(--red);padding:2px 0 2px 16px}
+.src{position:absolute;left:72px;right:380px;bottom:16px;font:400 11.5px/1.35 var(--f);color:#8A8A8A}
+.dark .src{color:rgba(255,255,255,.45)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;font:600 12px var(--f);letter-spacing:.04em;white-space:nowrap}
+.p-ok{background:var(--okbg);color:var(--ok)} .p-part{background:var(--partbg);color:var(--part)} .p-gap{background:var(--redbg);color:var(--red)} .p-unk{background:var(--unkbg);color:var(--unk)}
+.p-ink{background:var(--ink);color:#fff} .p-red{background:var(--red);color:#fff}
+.big{font:700 52px/1 var(--f);color:var(--ink);letter-spacing:-.02em}
+.big.r{color:var(--red)}
+.lab{font:400 14.5px/1.35 var(--f);color:var(--g1);margin-top:6px}
+.mini{font:400 12px/1.35 var(--f);color:var(--g2)}
+.q{font:400 15px/1.45 var(--f);color:var(--g1);font-style:italic}
+.q b{font-style:normal;color:var(--ink);font-weight:600}
+/* browser frame for proof screenshots */
+.bf{border-radius:14px;overflow:hidden;border:1px solid #DADADA;background:#fff;box-shadow:0 14px 34px rgba(35,31,32,.14);display:flex;flex-direction:column;position:relative}
+.bf .bar{height:30px;background:#F1F1F1;border-bottom:1px solid #E2E2E2;display:flex;align-items:center;gap:6px;padding:0 12px;flex:none}
+.bf .bar i{width:10px;height:10px;border-radius:50%;background:#D5D5D5}
+.bf .bar i:first-child{background:#F26B6B}.bf .bar i:nth-child(2){background:#F5C451}.bf .bar i:nth-child(3){background:#6BCB77}
+.bf .bar span{margin-left:10px;font:500 11.5px var(--f);color:#777;background:#fff;border-radius:6px;padding:3px 10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bf img{display:block;width:100%;flex:1;min-height:0;object-fit:cover;object-position:50% 0}
+.proof{position:absolute;top:38px;right:10px;font:700 10px var(--f);letter-spacing:.12em;color:#fff;background:var(--ink);padding:3px 8px;border-radius:4px;z-index:3}
+
+/* ---------- motion ---------- */
+.a{opacity:0}
+.slide.on .a{animation:rise .7s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i,0)*90ms + 150ms)}
+.slide.on .pop{animation:pop .55s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i,0)*140ms + 500ms)}
+.pop{opacity:0}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.4) rotate(-8deg)}100%{opacity:1;transform:scale(1) rotate(var(--rot,0deg))}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(218,52,58,.5)}50%{box-shadow:0 0 0 16px rgba(218,52,58,0)}}
+@keyframes bandin{from{transform:translateX(-110%) skewX(-24deg)}to{transform:translateX(0) skewX(-24deg)}}
+@keyframes travel{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:100%;opacity:0}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-4px)}40%{transform:translateX(4px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+@keyframes glow{0%,100%{opacity:.35}50%{opacity:.9}}
+@keyframes caret{50%{opacity:0}}
+.hbar{height:100%;width:0;border-radius:0 6px 6px 0;transition:width 1.1s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--k,0)*80ms + 300ms)}
+.slide.on .hbar{width:var(--w)}
+.vbar{width:100%;height:0;border-radius:6px 6px 0 0;transition:height 1.1s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--k,0)*90ms + 300ms)}
+.slide.on .vbar{height:var(--h)}
+.st{opacity:0;transition:opacity .6s ease .15s;pointer-events:none}
+.hide1{transition:filter .4s ease}.slide.s1 .hide1{filter:opacity(0);pointer-events:none}
+.slide.s1 .st1,.slide.s2 .st2,.slide.s3 .st3{opacity:1;pointer-events:auto}
+.still .lad.hide1{filter:none!important}.still .ov{display:none!important}
+.still .a,.still .st,.still .pop{opacity:1!important;animation:none!important;transform:none!important}
+.still .hbar{width:var(--w)!important;transition:none!important}.still .vbar{height:var(--h)!important;transition:none!important}
+
+/* ---------- Seqrite-style chrome ---------- */
+#hud{position:absolute;inset:0;pointer-events:none;z-index:50;transition:opacity .4s}
+#hud.off{opacity:0}
+.gnav{position:absolute;left:0;right:0;top:0;height:64px;display:flex;align-items:center;gap:20px;padding:0 28px 0 36px;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E5E5E5;pointer-events:auto;transition:background .4s,border-color .4s}
+.gnav .logo{height:24px}
+.gnav .app{font:500 13px var(--f);color:var(--g2);padding:0 18px 0 16px;border-left:1px solid #DDD;white-space:nowrap}
+.tabs{display:flex;gap:0;height:100%;align-items:stretch;margin-left:6px}
+.tabs span{display:flex;align-items:center;padding:0 13px;font:500 14px var(--f);color:#333;border-bottom:3px solid transparent;cursor:pointer;transition:color .3s,border-color .3s;white-space:nowrap}
+.tabs span.on{color:var(--red);border-bottom-color:var(--red);font-weight:600}
+.gnav .rt{margin-left:auto;display:flex;align-items:center;gap:10px}
+.btn-o{font:600 12.5px var(--f);color:var(--red);border:1.5px solid var(--red);border-radius:6px;padding:6px 12px;font-variant-numeric:tabular-nums;cursor:pointer;background:transparent;letter-spacing:.03em}
+.btn-o.over{background:var(--red);color:#fff}
+.btn-s{font:600 12.5px var(--f);color:#fff;background:var(--red);border-radius:6px;padding:7px 13px;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+#hud.ondark .gnav{backdrop-filter:none;background:rgba(18,15,16,.55);border-color:rgba(255,255,255,.1)}
+.gnav .lw{display:none}#hud.ondark .gnav .lw{display:block}#hud.ondark .gnav .lk{display:none}
+#hud.ondark .app,#hud.ondark .tabs span{color:rgba(255,255,255,.8);border-color:rgba(255,255,255,.15)}
+#hud.ondark .tabs span.on{color:#fff;border-bottom-color:#FF5A60}
+#hud.ondark .btn-o{color:#fff;border-color:rgba(255,255,255,.5)}
+.progress{position:absolute;left:0;right:0;top:64px;height:3px}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--deep));transition:width .8s cubic-bezier(.22,1,.36,1)}
+.nav{position:absolute;right:26px;bottom:14px;display:flex;gap:8px;pointer-events:auto}
+.nav button{height:36px;min-width:36px;padding:0 13px;border-radius:6px;border:1px solid #CFCFCF;background:#fff;color:var(--ink);font:600 14px var(--f);cursor:pointer}
+.nav button.brand{background:var(--red);border-color:var(--red);color:#fff}
+#hud.ondark .nav button{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff}
+#hud.ondark .nav button.brand{background:var(--red);border-color:var(--red)}
+#notes{position:absolute;left:72px;right:380px;bottom:62px;z-index:60;background:#fff;border-radius:14px;box-shadow:0 18px 50px rgba(0,0,0,.4);display:none;overflow:hidden}
+#notes.on{display:block}
+#notes .nh{display:flex;align-items:center;gap:10px;padding:10px 18px;background:var(--ink);color:#fff;font:600 12px var(--f);letter-spacing:.1em;text-transform:uppercase}
+#notes .nh::before{content:"";width:10px;height:10px;background:var(--red);border-radius:2px}
+#notes .nh .slot{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:0;opacity:.8}
+#notetext{display:block;padding:14px 20px;font:400 18px/1.5 var(--f);color:var(--ink);max-height:300px;overflow:auto}
+
+/* =================== slide-specific =================== */
+/* cover */
+.cover .bands{position:absolute;left:-200px;bottom:-40px;width:1100px;height:340px;pointer-events:none}
+.cover .bands i{position:absolute;bottom:0;height:100%;transform:skewX(-24deg)}
+.slide.on.cover .bands i{animation:bandin 1.1s cubic-bezier(.22,1,.36,1) both}
+.cover .bands i:nth-child(1){left:0;width:330px;background:var(--red);animation-delay:.1s!important}
+.cover .bands i:nth-child(2){left:350px;width:26px;background:#fff;opacity:.85;animation-delay:.25s!important}
+.cover .bands i:nth-child(3){left:396px;width:120px;background:rgba(218,52,58,.35);animation-delay:.4s!important}
+.cover .bands i:nth-child(4){left:540px;width:10px;background:#FF5A60;animation-delay:.55s!important}
+.cover .ttl{position:absolute;left:96px;top:150px;width:820px}
+.cover h1{font-size:68px;line-height:1.05;font-weight:700}
+.cover .sub{font:400 22px/1.45 var(--f);color:rgba(255,255,255,.8);margin-top:26px;max-width:720px}
+.cover .meta{position:absolute;left:96px;top:640px;left:auto;right:90px;text-align:right;font:500 14px var(--f);letter-spacing:.08em;color:rgba(255,255,255,.55);text-transform:uppercase}
+.chat{position:absolute;right:90px;top:170px;width:520px;background:#fff;color:var(--ink);border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.5);overflow:hidden}
+.chat .hd{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #EEE}
+.chat .av{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:600 14px var(--f)}
+.chat .who{font:600 15px var(--f)} .chat .who small{display:block;font:400 12.5px var(--f);color:var(--g2)}
+.chat .msg{padding:20px 22px 8px;font:500 19px/1.5 var(--f);min-height:150px}
+.caret{display:inline-block;width:2px;height:22px;background:var(--red);vertical-align:-4px;margin-left:2px;animation:caret 1s steps(1) infinite}
+.chat .vend{display:flex;gap:8px;padding:8px 22px 20px;flex-wrap:wrap}
+.chat .vend span{font:600 13px var(--f);padding:7px 14px;border-radius:999px;background:var(--panel);color:var(--ink)}
+.chat .vend span.s{background:var(--red);color:#fff}
+.chat .tests{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #EEE}
+.chat .tests div{padding:14px 0;text-align:center;font:600 13px var(--f);letter-spacing:.08em;color:var(--g2);border-right:1px solid #EEE}
+.chat .tests div:last-child{border-right:none}
+.chat .tests b{display:block;font:700 22px var(--f);color:var(--red);letter-spacing:0;margin-bottom:2px}
+
+/* market chevrons */
+.chev{display:flex;gap:6px;position:relative}
+.chev div{flex:1;height:118px;background:var(--panel);color:var(--g1);clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%,12% 50%);display:flex;flex-direction:column;justify-content:center;padding-left:28px;font:600 19px/1.15 var(--f);transition:background .5s,color .5s}
+.chev div small{font:400 13px/1.2 var(--f);opacity:.8;margin-top:3px}
+.chev div:first-child{clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%);padding-left:16px}
+.slide.on .chev div{animation:chevon .5s ease both;animation-delay:calc(var(--k)*260ms + 500ms)}
+@keyframes chevon{to{background:var(--c,#3A3536);color:#fff}}
+.still .chev div{background:var(--c,#3A3536);color:#fff}
+.stat{display:flex;flex-direction:column;padding:20px 18px;border-radius:14px;background:var(--panel)}
+.stat .n{font:700 46px/1 var(--f);color:var(--ink)} .stat .n.r{color:var(--red)}
+.stat .l{font:400 14.5px/1.4 var(--f);color:var(--g1);margin-top:6px}
+.vchart{display:flex;align-items:flex-end;gap:26px;height:250px;padding:0 6px;border-bottom:1.5px solid #DDD}
+.vchart .grp{flex:1;display:flex;align-items:flex-end;gap:8px;height:100%;position:relative}
+.vchart .bw{flex:1;height:100%;display:flex;align-items:flex-end;position:relative}
+.vchart .bw span{position:absolute;top:-22px;left:0;right:0;text-align:center;font:600 13px var(--f);color:var(--ink);opacity:0;transition:opacity .4s;transition-delay:1.2s}
+.slide.on .vchart .bw span,.still .vchart .bw span{opacity:1}
+.xl{display:flex;gap:26px;padding:6px 6px 0}.xl div{flex:1;text-align:center;font:600 13px var(--f);color:var(--g2)}
+
+/* story */
+.story .bf{height:350px}
+.formula{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.formula span{font:500 14px var(--f);padding:6px 11px;border-radius:8px;background:var(--panel)}
+.formula i{font-style:normal;color:#BBB}
+.formula.bad span{background:var(--redbg);color:var(--red)}
+.vq{font:600 20px/1.3 var(--f);color:var(--ink);margin-top:14px}
+.vq small{display:block;font:400 12.5px var(--f);color:var(--g2);margin-top:4px}
+
+/* ladders */
+.lad{flex:1;display:flex;flex-direction:column;border-radius:18px;padding:16px 16px 14px;position:relative}
+.lad h3{margin:0 0 10px;font:700 18px var(--f)} .lad h3 small{display:block;font:500 12px var(--f);color:var(--g2);margin-top:2px;letter-spacing:.04em}
+.rungs{display:flex;flex-direction:column-reverse;gap:7px;flex:1;justify-content:flex-start;position:relative;padding-left:20px}
+.rungs::before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:4px;border-radius:4px;background:var(--line,#2E8540);transform-origin:bottom;transform:scaleY(0);transition:transform 1.4s cubic-bezier(.22,1,.36,1) .3s}
+.slide.on .rungs::before,.still .rungs::before{transform:scaleY(1)}
+.rung{flex:1;max-height:84px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:8px 14px;font:600 16px/1.25 var(--f);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rung small{font:500 13px var(--f);color:var(--g2);text-align:right}
+.rung.top{border-color:var(--ink);background:var(--ink);color:#fff}.rung.top small{color:rgba(255,255,255,.75)}
+.rung.brk{border:1.5px dashed var(--red);background:var(--redbg);color:var(--red)}
+.rung.brk small{color:var(--red)}
+.slide.on .rung.brk{animation:rise .7s cubic-bezier(.22,1,.36,1) both,shake .5s ease 2.2s}
+.tracks{display:flex;gap:10px;flex:1}
+.tracks .rungs{padding-left:16px}
+.tlab{font:600 11px var(--f);letter-spacing:.12em;color:var(--g2);text-transform:uppercase;margin:0 0 6px 16px}
+
+/* quadrant */
+.quad{position:relative;flex:1;border-radius:18px;background:#fff;border:1px solid #E7E7E7}
+.quad svg{position:absolute;inset:0;width:100%;height:100%}
+.ws{fill-opacity:.1;animation:wsg 2.6s ease-in-out infinite}@keyframes wsg{0%,100%{fill-opacity:.06}50%{fill-opacity:.16}}
+
+/* audit */
+.apart{position:relative;border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.apart img{display:block;width:100%}
+.stamp{position:absolute;transform:translate(-50%,-50%) rotate(var(--rot,-4deg));background:#fff;border-radius:10px;padding:6px 10px 7px;box-shadow:0 8px 20px rgba(0,0,0,.35);border:2px solid var(--sc);min-width:150px;z-index:2}
+.stamp b{display:block;font:700 12px var(--f);letter-spacing:.06em;color:var(--sc);text-transform:uppercase}
+.stamp span{font:500 12px/1.3 var(--f);color:var(--ink)}
+.slide.on .stamp{animation:stampin .45s cubic-bezier(.34,1.56,.64,1) both;animation-delay:calc(var(--i)*380ms + 700ms)}
+.stamp{opacity:0}
+@keyframes stampin{0%{opacity:0;transform:translate(-50%,-50%) scale(1.8) rotate(var(--rot,-4deg))}100%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(var(--rot,-4deg))}}
+.still .stamp{opacity:1;animation:none}
+.miss{border:2px dashed var(--red);border-radius:14px;padding:16px 18px;background:var(--redbg)}
+.miss b{font:700 18px var(--f);color:var(--red);display:block}
+.miss span{font:400 14px/1.4 var(--f);color:var(--g1)}
+
+/* symmetry grid */
+.grid{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr 1.05fr;grid-template-rows:auto repeat(6,1fr);gap:7px}
+.grid .h{font:600 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--g2);padding:4px 8px}
+.grid .t{font:600 17px/1.2 var(--f);padding:9px 10px;background:var(--panel);border-radius:10px;display:flex;flex-direction:column;justify-content:center}
+.grid .t small{font:400 11.5px var(--f);color:var(--g2);margin-top:2px}
+.cell{border-radius:10px;padding:8px 12px;font:500 13.5px/1.3 var(--f);display:flex;flex-direction:column;justify-content:center;gap:2px}
+.cell b{font:700 15px var(--f)}
+.c-ok{background:var(--okbg);color:var(--ok)} .c-part{background:var(--partbg);color:var(--part)} .c-gap{background:var(--redbg);color:var(--red)} .c-unk{background:var(--unkbg);color:var(--unk)}
+.cell span{color:var(--g1)}
+.v-behind{background:var(--ink);color:#fff;border-radius:10px;padding:8px 12px;font:600 15px var(--f);display:flex;align-items:center}
+.v-open{background:var(--red);color:#fff;border-radius:10px;padding:8px 12px;font:600 15px var(--f);display:flex;align-items:center}
+.slide.on .grid .cell,.slide.on .grid .t{animation:rise .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--r)*170ms + var(--c,0)*60ms + 300ms)}
+.grid .cell,.grid .t{opacity:0}
+.still .grid .cell,.still .grid .t{opacity:1;animation:none}
+
+/* problem (dark) */
+.prob{position:absolute;left:120px;right:120px;top:150px}
+.prob p{font:400 32px/1.4 var(--f);color:rgba(255,255,255,.88);margin:0 0 22px;max-width:1240px}
+.prob p b{color:#fff;font-weight:600}.prob p em{font-style:normal;color:#FF6A70;font-weight:600}
+.hmw{margin-top:34px;padding:24px 30px;border-radius:18px;background:rgba(218,52,58,.16);border:1px solid rgba(255,90,96,.45);font:600 30px/1.35 var(--f);color:#fff;max-width:1240px}
+.hmw small{display:block;font:600 13px var(--f);letter-spacing:.14em;color:#FF8A8E;margin-bottom:8px}
+
+/* fix */
+.ladder4{display:flex;align-items:stretch;gap:0;position:relative}
+.r4{flex:1;border-radius:16px;padding:20px 18px 18px;color:#fff;position:relative;margin-right:26px}
+.r4:last-child{margin-right:0}
+.r4 .n{font:700 13px var(--f);letter-spacing:.14em;opacity:.8}
+.r4 .t{font:700 34px/1.1 var(--f);margin:4px 0 6px}
+.r4 .d{font:400 15px/1.4 var(--f);opacity:.9}
+.r4::after{content:"→";position:absolute;right:-22px;top:50%;transform:translateY(-50%);color:var(--g2);font:700 20px var(--f)}
+.r4:last-child::after{display:none}
+.agentbar{border-radius:12px;background:var(--panel);padding:9px 16px;font:600 13px var(--f);color:var(--ink);display:flex;align-items:center;gap:10px;position:relative;overflow:hidden}
+.agentbar .dot{position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(218,52,58,.2)}
+.slide.on .agentbar .dot{animation:travel 3.2s ease-in-out 1s infinite}
+.cu{border-radius:16px;padding:14px 16px;flex:1}
+.cu h4{margin:0 0 10px;font:700 16px var(--f);letter-spacing:.1em;text-transform:uppercase}
+.cu ul{margin:0;padding-left:20px;font:400 17px/1.75 var(--f)}
+.monitor{position:relative;flex:1;min-height:0}
+.monitor img{position:absolute;left:-30px;right:-30px;top:-20px;bottom:0;width:calc(100% + 60px);height:100%;object-fit:contain;object-position:50% 0}
+.evp{position:absolute;left:50%;top:50%;margin:-170px 0 0 -220px;width:440px;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.12);border:1px solid #EEE;overflow:hidden}
+.evp .eh{background:var(--red);color:#fff;padding:13px 16px;font:700 15px var(--f);letter-spacing:.06em;display:flex;justify-content:space-between}
+.evp .er{padding:12px 16px;border-bottom:1px solid #F0F0F0;font:500 14px/1.35 var(--f);display:flex;justify-content:space-between;gap:8px}
+.evp .er b{font-weight:700}
+.evp .er:last-child{border-bottom:none}
+.concept{font:700 10px var(--f);letter-spacing:.14em;background:#FFF4E0;color:#8A5A00;padding:2px 7px;border-radius:4px}
+
+/* gtm journey */
+.journey{display:flex;gap:14px;position:relative}
+.jn{flex:1;border-radius:16px;background:#fff;border:1px solid #E7E7E7;box-shadow:0 8px 22px rgba(35,31,32,.06);padding:16px 16px 14px;position:relative;display:flex;flex-direction:column}
+.jn .k{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.jn .k i{width:34px;height:34px;border-radius:9px;background:var(--red);color:#fff;display:grid;place-items:center;font:700 14px var(--f);font-style:normal}
+.jn .k b{font:700 20px var(--f)} .jn .k small{display:block;font:500 11.5px var(--f);color:var(--g2);letter-spacing:.06em;text-transform:uppercase}
+.jn ul{margin:0;padding-left:18px;font:400 15px/1.55 var(--f);color:var(--ink)}.jn .chip{margin-top:auto;border-radius:12px;background:var(--redbg);color:var(--red);padding:12px 14px;font:700 17px/1.25 var(--f)}.jn .chip small{display:block;font:500 12px var(--f);color:var(--g1);margin-top:3px}
+.jn ul li b{font-weight:600}
+.jline{position:absolute;left:30px;right:30px;top:31px;height:3px;background:var(--rule);z-index:-1}
+.jline i{display:block;height:100%;width:0;background:var(--red);transition:width 2s cubic-bezier(.22,1,.36,1) .4s}
+.slide.on .jline i,.still .jline i{width:100%}
+
+/* plan */
+.phase{display:flex;flex-direction:column;gap:6px}
+.phase .top{display:flex;justify-content:space-between;align-items:baseline}
+.phase .top b{font:700 20px var(--f)} .phase .top small{font:600 12px var(--f);color:var(--g2);letter-spacing:.08em}
+.phase .track{height:10px;border-radius:6px;background:#EEE;overflow:hidden}
+.phase ul{margin:4px 0 0;padding-left:20px;font:400 17.5px/1.7 var(--f)}
+.kpi{border-radius:14px;background:var(--panel);padding:16px 18px}
+.kpi .n{font:700 28px/1 var(--f);color:var(--red)} .kpi .l{font:500 15px/1.3 var(--f);margin-top:4px} .kpi .m{font:400 11.5px var(--f);color:var(--g2);margin-top:3px}
+.cta{display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;text-decoration:none;font:600 16px var(--f);padding:12px 20px;border-radius:10px;box-shadow:0 10px 24px rgba(218,52,58,.35)}
+.slide.on .cta{animation:rise .7s both .9s,pulse 2.4s ease-in-out 2s infinite}
+
+/* close */
+.close .lines{position:absolute;left:0;right:0;bottom:0;height:420px;pointer-events:none}
+.close .ttl{position:absolute;left:120px;top:210px;right:120px}
+.close h1{font-size:76px;line-height:1.05;font-weight:700}
+.close p{font:400 24px/1.5 var(--f);color:rgba(255,255,255,.78);max-width:1000px;margin-top:28px}
+
+/* sources */
+.srcs{columns:3;column-gap:28px;font:400 12.5px/1.5 var(--f);color:var(--g1)}
+.srcs h5{font:700 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:0 0 4px;break-after:avoid}
+.srcs div{break-inside:avoid;margin-bottom:12px}
+.srcs a{color:var(--g1);text-decoration:none;border-bottom:1px solid #DDD}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- ============ 1 · COVER ============ -->
+<section class="slide dark cover nohud" data-ch="Cover" data-tab="" data-sec="25" data-note="Good afternoon. I looked at one question from the point of view of one buyer: an Indian company with a few hundred people, no security team, and an audit coming. That buyer compares three vendors: CrowdStrike, Trend Micro, and us. My answer in one line: we have built the stack. We have not yet packaged the proof. Let me show you what I mean.">
+  <div class="bands"><i></i><i></i><i></i><i></i></div>
+  <div class="ttl">
+    <div class="eyebrow a" style="--i:0">Product case study · Endpoint security · Nov 2026</div>
+    <h1 class="a" style="--i:1;margin-top:22px">We built the stack.<br><em>We haven't packaged the proof.</em></h1>
+    <div class="sub a" style="--i:2">Seqrite endpoint security vs CrowdStrike and Trend Micro, seen through one Indian buyer.</div>
+  </div>
+  <div class="chat a" style="--i:3">
+    <div class="hd"><div class="av">IT</div><div class="who">IT Head, 300-seat NBFC, Pune<small>No security team · DPDP obligations from May 2027</small></div></div>
+    <div class="msg" id="typed"></div>
+    <div class="vend"><span>CrowdStrike</span><span>Trend Micro</span><span class="s">Seqrite</span></div>
+    <div class="tests"><div><b>1</b>SEE</div><div><b>2</b>TRY</div><div><b>3</b>PRICE</div><div><b>4</b>PROVE</div></div>
+  </div>
+  <div class="meta a" style="--i:4">Prepared for Quick Heal Technologies · Product round · Public sources only</div>
+</section>
+
+<!-- ============ 2 · MARKET + US ============ -->
+<section class="slide light" data-ch="Market" data-tab="Market" data-sec="55" data-note="Start with where the market is going. Along the top: buyers have moved from antivirus to detection, then correlation, then someone watching for them, and now a platform with credits and AI triage. The money follows. More than half of CrowdStrike's subscription customers use six or more modules. Its credit-model accounts carry over two billion dollars of annual revenue. And India is Trend's fastest-growing named country for its platform. Now the right side: us. Enterprise is now about half of Quick Heal, mostly because consumer shrank. And last quarter enterprise fell four percent. Our CEO's own words: protect the install base, and monetise the breadth of the portfolio. So the PM question is: how do we sell the next rung, not just renew the first one?">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">01 · Where the market is going, and where we stand</div>
+    <h1 class="a" style="--i:1">Buyers now buy a platform <em>and someone watching it</em></h1>
+    <div class="row">
+      <div class="card col a" style="--i:2;flex:1.35;justify-content:space-between">
+        <div class="ch">How endpoint security is bought: <b>value moves right</b></div>
+        <div class="chev">
+          <div style="--k:0">EPP<small>prevent</small></div>
+          <div style="--k:1">EDR<small>detect + respond</small></div>
+          <div style="--k:2">XDR<small>correlate</small></div>
+          <div style="--k:3;--c:#7A1F23">MDR<small>someone watching</small></div>
+          <div style="--k:4;--c:var(--red)">Platform<small>+ credits</small></div>
+          <div style="--k:5;--c:var(--red)">Agentic SOC<small>AI triage</small></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px">
+          <div class="stat a" style="--i:5"><span class="n r" data-count="52" data-suf="%">52%</span><span class="l">of CrowdStrike subscription customers use <b>6+ modules</b> (excl. Falcon Go)</span></div>
+          <div class="stat a" style="--i:6"><span class="n">$2.29B+</span><span class="l">ARR in CrowdStrike <b>Falcon Flex</b> (credit) accounts, Q2 FY27</span></div>
+          <div class="stat a" style="--i:7"><span class="n r" data-count="66" data-pre="+" data-suf="%">+66%</span><span class="l">Trend Vision One ARR in <b>India</b>, its fastest-growing named country</span></div>
+          <div class="stat a" style="--i:8"><span class="n">+15.1%</span><span class="l">India managed security services spend, 2026 (Gartner forecast)</span></div>
+        </div>
+        <div class="card panel a" style="--i:9;padding:14px 18px;display:flex;align-items:center;gap:14px"><span class="pill p-ink">LICENSING</span><span style="font:500 15px/1.4 var(--f)">Both competitors now sell <b>one licence, with credits moved across modules</b>: CrowdStrike Falcon Flex · TrendAI Flex ("One License. Infinite Access."). The next rung is a usage decision, not a new purchase.</span></div>
+        <div class="take a" style="--i:10">The market rewards attach: more rungs per customer, not more customers per rung.</div>
+      </div>
+      <div class="card col a" style="--i:3;flex:1">
+        <div class="ch">Quick Heal gross segment revenue, <b>₹ Cr</b></div>
+        <div style="display:flex;gap:14px;font:500 12.5px var(--f);color:var(--g1)"><span><i style="display:inline-block;width:10px;height:10px;background:var(--red);border-radius:2px"></i> Enterprise (Seqrite)</span><span><i style="display:inline-block;width:10px;height:10px;background:#C9C9C9;border-radius:2px"></i> Consumer</span></div>
+        <div class="vchart" style="margin-top:22px">
+          <div class="grp"><div class="bw"><span>120</span><div class="vbar" style="--h:58%;--k:0;background:var(--red)"></div></div><div class="bw"><span>204</span><div class="vbar" style="--h:98%;--k:1;background:#C9C9C9"></div></div></div>
+          <div class="grp"><div class="bw"><span>121</span><div class="vbar" style="--h:58%;--k:2;background:var(--red)"></div></div><div class="bw"><span>186</span><div class="vbar" style="--h:89%;--k:3;background:#C9C9C9"></div></div></div>
+          <div class="grp"><div class="bw"><span>148</span><div class="vbar" style="--h:71%;--k:4;background:var(--red)"></div></div><div class="bw"><span>140</span><div class="vbar" style="--h:67%;--k:5;background:#C9C9C9"></div></div></div>
+        </div>
+        <div class="xl"><div>FY24</div><div>FY25</div><div>FY26</div></div>
+        <div style="display:flex;gap:12px;align-items:center;margin-top:4px">
+          <div class="pop" style="--i:3"><span class="big r" style="font-size:44px">−4%</span></div>
+          <div class="lab" style="margin:0">Enterprise revenue, Q2 FY27 vs a year earlier (₹35 Cr)</div>
+        </div>
+        <div class="q a" style="--i:8">"In established categories, particularly endpoint security, the focus is on <b>protecting the install base, improving renewals</b>, and increasing profit." … "In enterprise, we need to <b>monetize the breadth of the portfolio</b>." <span class="mini">CEO Harish Kumar G S, Q2 FY27 call</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Sources: CrowdStrike Q3 FY27 8-K (23 Nov 2026) and Q2 FY27 call; Trend Micro Q2–Q3 2026 results; Gartner India security spend forecast 2026; Quick Heal Q2 FY26 deck, FY26 results, Q2 FY27 call transcript (28 Oct 2026). Segment revenue is gross, before deferred revenue.</div>
+</section>
+
+<!-- ============ 3 · STORY ============ -->
+<section class="slide light story" data-ch="Story" data-tab="Story" data-steps="1" data-sec="60" data-note="Next, how each of us tells the story. These are the actual homepages, captured this morning. CrowdStrike: one unified platform to secure the agentic enterprise, and a 'Start free trial' button in the header of every page. Trend: thrive in the AI age, securely. Again, start free trial. Ours: AI-driven cybersecurity on a single, unified platform, a wheel of product names, and Contact Sales. [click] Look at the pattern underneath. CrowdStrike tells a story: an enemy, a hero, proof, then risk reversal with a trial and a warranty. Trend talks about risk at board level. We list what we have. So the difference is not the product. Their homepage answers: what happens to me? Ours answers: what do you sell?">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">02 · How each one tells the story</div>
+    <h1 class="a" style="--i:1">They sell an outcome. <em>We list modules.</em></h1>
+    <div class="row" style="flex:none">
+      <div class="col a" style="--i:2;flex:1">
+        <div class="bf"><div class="bar"><i></i><i></i><i></i><span>crowdstrike.com</span></div><img src="assets/proof/p_cs_home.png" style="object-position:50% 84%" alt="CrowdStrike homepage"><div class="proof">LIVE · 27 NOV 2026</div></div>
+        <div class="vq">"One unified platform to secure the agentic enterprise"<small>Header CTA on every page: <b>Start free trial</b></small></div>
+        <div class="formula st st1"><span>Enemy: named adversaries</span><i>→</i><span>Hero: Falcon + humans</span><i>→</i><span>Proof: MITRE, analysts</span><i>→</i><span>Risk reversal: trial, warranty</span></div>
+      </div>
+      <div class="col a" style="--i:3;flex:1">
+        <div class="bf"><div class="bar"><i></i><i></i><i></i><span>trendaisecurity.com</span></div><img src="assets/proof/p_tm_home.png" alt="TrendAI homepage"><div class="proof">LIVE · 27 NOV 2026</div></div>
+        <div class="vq">"Thrive in the AI Age, Securely."<small>Header CTA: <b>Start Free Trial</b> · Proof: Gartner Leader 21×</small></div>
+        <div class="formula st st1"><span>Problem: risk exposure</span><i>→</i><span>Hero: proactive AI platform</span><i>→</i><span>Proof: Gartner 21×</span><i>→</i><span>Outcome: board-level risk</span></div>
+      </div>
+      <div class="col a" style="--i:4;flex:1">
+        <div class="bf" style="border:2px solid var(--red)"><div class="bar"><i></i><i></i><i></i><span>seqrite.com</span></div><img src="assets/proof/p_seq_platform.png" alt="Seqrite homepage platform wheel"><div class="proof" style="background:var(--red)">OUR SITE · 27 NOV 2026</div></div>
+        <div class="vq">"AI-Driven Cybersecurity on a Single, Unified Platform"<small>Header CTA: <b>Contact Sales</b> · 17 module acronyms · 13 product cards</small></div>
+        <div class="formula bad st st1"><span>17 acronyms</span><i>→</i><span>13 product cards</span><i>→</i><span>Unsourced stats</span><i>→</i><span>"Enquire"</span></div>
+      </div>
+    </div>
+    <div class="take st st1" style="margin-top:auto">Their homepage answers "what happens to me?". Ours answers "what do you sell?".</div>
+  </div>
+  <div class="src">Screenshots: crowdstrike.com/en-us, trendaisecurity.com, seqrite.com, all captured 27 Nov 2026. Narrative analysis: research report §Storytelling.</div>
+</section>
+
+<!-- ============ 4 · LADDERS ============ -->
+<section class="slide light" data-ch="Ladder" data-tab="Ladder" data-steps="1" data-sec="65" data-note="Now the connection ladder: how a customer climbs from basic protection to a managed service. CrowdStrike: one sensor and one console, so every step up is a licence switch, with public prices and a breach warranty at the top. Trend: Worry-Free, then XDR, then managed, then the full platform, through partners. Now ours. We have two ladders. On the cloud side it works: one Universal Agent, and EDR and XDR are licence switches. But on-prem, the top tier is called EDR, and so is a separate product. And for on-prem EDR the datasheet lists two servers, the big one with sixty-four cores and sixteen terabytes. What unlocks XDR is not published, and MDR is 'contact our expert'. [click] And this is our tier table today: five tiers, five Enquire buttons. Their upgrade is a licence switch. Ours is often a new project, so the customer just renews what they have.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">03 · The connection ladder</div>
+    <h1 class="a" style="--i:1">Their upgrade is a licence switch. <em>Ours is often a new project.</em></h1>
+    <div class="row">
+      <div class="lad card a hide1" style="--i:2;--line:var(--ok)">
+        <h3>CrowdStrike<small>ONE SENSOR · ONE CONSOLE · PUBLIC USD PRICES</small></h3>
+        <div class="rungs">
+          <div class="rung a" style="--i:3">Free trial<small>15 days · no card</small></div>
+          <div class="rung a" style="--i:4">Falcon Go<small>$59.99 / device / yr</small></div>
+          <div class="rung a" style="--i:5">Falcon Pro<small>$99.99</small></div>
+          <div class="rung a" style="--i:6">Falcon Enterprise<small>$184.99 · adds EDR</small></div>
+          <div class="rung top a" style="--i:7">Falcon Complete<small>MDR + breach warranty</small></div>
+          <div class="rung top a" style="--i:8">Flex credits<small>SIEM · identity · cloud · AI</small></div>
+        </div>
+      </div>
+      <div class="lad card a hide1" style="--i:3;--line:var(--ok)">
+        <h3>Trend Micro<small>WORRY-FREE → VISION ONE · PARTNER-LED</small></h3>
+        <div class="rungs">
+          <div class="rung a" style="--i:4">Worry-Free Services<small>30-day trial</small></div>
+          <div class="rung a" style="--i:5">WF Advanced<small>+ email</small></div>
+          <div class="rung a" style="--i:6">Worry-Free XDR<small>adds EDR</small></div>
+          <div class="rung top a" style="--i:7">Managed XDR<small>24/7 experts</small></div>
+          <div class="rung top a" style="--i:8">Co-Managed<small>via MSP</small></div>
+          <div class="rung top a" style="--i:9">Vision One<small>+ credits</small></div>
+        </div>
+      </div>
+      <div class="lad card a" style="--i:4;flex:1.6;border:2px solid var(--red)">
+        <h3 style="color:var(--red)">Seqrite (us)<small>TWO PARALLEL LADDERS · "ENQUIRE" ON EVERY TIER</small></h3>
+        <div class="tracks">
+          <div style="flex:1;display:flex;flex-direction:column"><div class="tlab">On-prem</div>
+            <div class="rungs" style="--line:var(--red)">
+              <div class="rung a" style="--i:5">EPP: 5 tiers<small>SME → Ent Suite</small></div>
+              <div class="rung brk a" style="--i:6">"EDR" tier<small>same name as product</small></div>
+              <div class="rung brk a" style="--i:7">On-prem EDR<small>2 servers: 64-core · 128 GB · 16 TB</small></div>
+            </div></div>
+          <div style="flex:1;display:flex;flex-direction:column"><div class="tlab">Cloud</div>
+            <div class="rungs">
+              <div class="rung a" style="--i:5">Universal Agent<small>one agent ✓</small></div>
+              <div class="rung a" style="--i:6">EPP Cloud: 3 tiers<small>licence switch ✓</small></div>
+              <div class="rung a" style="--i:7">EDR Cloud<small>licence switch ✓</small></div>
+              <div class="rung brk a" style="--i:8">XDR 3.0<small>unlock rules unpublished</small></div>
+              <div class="rung brk a" style="--i:9">MDR<small>"Contact our expert"</small></div>
+            </div></div>
+        </div>
+      </div>
+      <div class="st st1 ov" style="position:absolute;left:90px;top:180px;width:600px;z-index:5">
+        <div class="bf"><div class="bar"><i></i><i></i><i></i><span>seqrite.com/endpoint-protection</span></div><img src="assets/proof/p_seq_tiers.png" style="height:520px;object-position:50% 0" alt="Seqrite tier table"><div class="proof" style="background:var(--red)">5 TIERS · 5 × "ENQUIRE"</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Sources: crowdstrike.com/en-us/pricing (list prices; a 50%-off promotion was live on 27 Nov 2026); Trend SMB platform pages; seqrite.com/endpoint-protection and /endpoint-protection-cloud tier tables; Seqrite EDR datasheet (on-prem server spec as listed; estate size not stated); Seqrite docs (Universal Agent, XDR Connector).</div>
+</section>
+
+<!-- ============ 5 · POSITIONING ============ -->
+<section class="slide light" data-ch="Direction" data-tab="Direction" data-sec="50" data-note="Where is each one heading? Up means a more mature platform with more proof; right means a better fit for an Indian firm of fifty to a thousand seats. The positions are my judgement. CrowdStrike is moving up and away: this week it announced an agreed deal to buy Zscaler, on top of SIEM, identity and AI agents, all priced in dollars. Trend is moving up into AI security and exposure management, through partners, and its India pages still serve UK content. We sit lower right: strong India fit, thin proof. And our own leadership says we target small and mid-sized firms, not Gartner-driven large enterprises. So the top-right corner is open: India's managed, compliance-ready security for the fifty-to-thousand-seat firm, and it is closest to us.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">04 · Strategic direction</div>
+    <h1 class="a" style="--i:1">Both competitors are moving up. <em>India's mid-market is left open.</em></h1>
+    <div class="row">
+      <div class="quad a" style="--i:2;flex:1.2">
+        <svg viewBox="0 0 820 560" class="chart">
+          <rect x="420" y="20" width="380" height="250" rx="16" fill="#DA343A" class="ws"/>
+          <text x="610" y="52" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="15" fill="#DA343A" letter-spacing="1.5">WHITE SPACE</text>
+          <text x="610" y="74" text-anchor="middle" font-family="Poppins" font-size="12.5" fill="#5A5A5A">managed · compliance-ready · INR</text>
+          <line x1="60" y1="510" x2="800" y2="510" stroke="#CCC" stroke-width="1.5"/><line x1="60" y1="20" x2="60" y2="510" stroke="#CCC" stroke-width="1.5"/>
+          <line x1="430" y1="20" x2="430" y2="510" stroke="#EEE" stroke-dasharray="4 6"/><line x1="60" y1="270" x2="800" y2="270" stroke="#EEE" stroke-dasharray="4 6"/>
+          <text x="430" y="545" text-anchor="middle" font-family="Poppins" font-size="13" fill="#6D6E70">Fit for an Indian 50–1,000-seat firm (INR, India hosting, local support) →</text>
+          <text x="22" y="265" text-anchor="middle" font-family="Poppins" font-size="13" fill="#6D6E70" transform="rotate(-90 22 265)">Platform maturity and proof →</text>
+          <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#231F20"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DA343A"/></marker></defs>
+          <path class="ln" d="M170 120 Q150 70 120 40" stroke="#231F20" stroke-width="2.5" fill="none" marker-end="url(#ah)" style="transition:stroke-dashoffset 1.2s ease 1s"/>
+          <path class="ln" d="M330 170 Q330 110 315 70" stroke="#231F20" stroke-width="2.5" fill="none" marker-end="url(#ah)" style="transition:stroke-dashoffset 1.2s ease 1.2s"/>
+          <path class="ln" d="M590 360 Q640 280 630 200" stroke="#DA343A" stroke-width="3" stroke-dasharray="0" fill="none" marker-end="url(#ahr)" style="transition:stroke-dashoffset 1.2s ease 1.5s"/>
+          <g class="pop" style="--i:1"><circle cx="170" cy="130" r="13" fill="#231F20"/><text x="192" y="135" font-family="Poppins" font-weight="600" font-size="15" fill="#231F20">CrowdStrike</text><text x="192" y="153" font-family="Poppins" font-size="11.5" fill="#6D6E70">→ Zscaler, SIEM, AI agents</text></g>
+          <g class="pop" style="--i:2"><circle cx="330" cy="180" r="13" fill="#5A5A5A"/><text x="352" y="185" font-family="Poppins" font-weight="600" font-size="15" fill="#231F20">Trend Micro</text><text x="352" y="203" font-family="Poppins" font-size="11.5" fill="#6D6E70">→ AI security, exposure mgmt, MSPs</text></g>
+          <g class="pop" style="--i:3"><circle cx="590" cy="370" r="14" fill="#DA343A"/><text x="612" y="376" font-family="Poppins" font-weight="700" font-size="15" fill="#DA343A">Seqrite today</text><text x="612" y="394" font-family="Poppins" font-size="11.5" fill="#6D6E70">strong India fit, thin proof</text></g>
+          <g class="pop" style="--i:5"><circle cx="630" cy="190" r="14" fill="none" stroke="#DA343A" stroke-width="3" stroke-dasharray="4 4"/><text x="652" y="196" font-family="Poppins" font-weight="600" font-size="14" fill="#DA343A">Seqrite target</text></g>
+          <text x="790" y="500" text-anchor="end" font-family="Poppins" font-size="11" fill="#9A9A9A">Positions: our judgement from the evidence</text>
+        </svg>
+      </div>
+      <div class="col" style="flex:1">
+        <div class="bf a" style="--i:4;height:200px"><div class="bar"><i></i><i></i><i></i><span>crowdstrike.com</span></div><img src="assets/proof/p_cs_home.png" alt="CrowdStrike to acquire Zscaler"><div class="proof">HOMEPAGE · 27 NOV 2026</div></div>
+        <div class="bf a" style="--i:5;height:180px"><div class="bar"><i></i><i></i><i></i><span>trendmicro.com/en_in/small-business → English (U.K.)</span></div><img src="assets/proof/p_tm_smb.png" alt="Trend SMB page in UK English"><div class="proof">INDIA URL · UK CONTENT</div></div>
+        <div class="card panel a" style="--i:6;padding:14px 18px"><div class="q">"Very large enterprises are not our customers… the market segment is driven by MNCs where <b>Gartner and all these things play a major role in selection</b>. That is something that we are trying to avoid."</div><div class="mini" style="margin-top:4px">Sanjay Katkar, Joint MD, Q2 FY27 call</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Sources: crowdstrike.com homepage (27 Nov 2026); CrowdStrike–Zscaler agreed all-stock deal, SEC Form 425 (23 Nov 2026, pending close); CrowdStrike Fal.Con 2026 releases; TrendAI rebrand (24 Mar 2026) and Q3 2026 results (420+ MSPs); trendmicro.com/en_in pages; Quick Heal Q2 FY27 call transcript.</div>
+</section>
+
+<!-- ============ 6 · AUDIT ============ -->
+<section class="slide light" data-ch="Audit" data-tab="Audit" data-steps="1" data-sec="60" data-note="Next, I audited what we promise against what we deliver, on our own 'What sets us apart' section. Watch the stamps. Flexible cloud and on-prem: partly; it is two separate stacks. Patented AI: built, but no measured outcome. The malware lab: real, our best India asset, barely used in the product story. On-ground support: no SLA published. Unified platform: no name, and eight separate trial forms. Thirty years: true, but nobody buys on it. And one thousand plus experts: our annual report says nine hundred and fifty-six staff in total, consumer included. We should fix that one first. [click] What is missing matters more. Evidence an auditor accepts, and a public rupee price: neither CrowdStrike nor Trend offers these to an Indian buyer. On India hosting, Trend is already in Mumbai, and we don't say where our data lives. These are our best openings, and they are not on the list.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">05 · Gap audit: what we promise vs what we deliver</div>
+    <h1 class="a" style="--i:1">Our "What sets us apart", <em>tested</em></h1>
+    <div class="row">
+      <div style="flex:1.75;position:relative;--i:2" class="a">
+        <div class="apart">
+          <img src="assets/proof/p_seq_apart.png" alt="Seqrite What Sets Us Apart section">
+          <div class="stamp" style="left:22%;top:31%;--i:0;--sc:var(--part);--rot:-5deg"><b>🟡 Partly</b><span>two separate stacks, not one</span></div>
+          <div class="stamp" style="left:45%;top:31%;--i:1;--sc:var(--part);--rot:3deg"><b>🟡 Partly</b><span>built, no measured outcome</span></div>
+          <div class="stamp" style="left:68%;top:31%;--i:2;--sc:var(--part);--rot:-3deg"><b>🟡 Under-used</b><span>real India asset, hidden</span></div>
+          <div class="stamp" style="left:88%;top:31%;--i:3;--sc:var(--unk);--rot:4deg"><b>❔ Unproven</b><span>no support SLA published</span></div>
+          <div class="stamp" style="left:31%;top:64%;--i:4;--sc:var(--part);--rot:-4deg"><b>🟡 Partly</b><span>no name · 8 trial forms</span></div>
+          <div class="stamp" style="left:53%;top:64%;--i:5;--sc:var(--ok);--rot:3deg"><b>✅ True</b><span>but not a buying reason</span></div>
+          <div class="stamp" style="left:76%;top:64%;--i:6;--sc:var(--red);--rot:-6deg"><b>⚠ Overstated</b><span>956 total staff (AR FY26)</span></div>
+        </div>
+        <div class="mini" style="margin-top:8px">seqrite.com homepage, captured 27 Nov 2026. Stamps: our reading of the public page.</div>
+        <div class="a" style="--i:6;display:flex;gap:10px;margin-top:18px;align-items:center"><span class="ch" style="margin:0">Scorecard</span><span class="pill p-part" style="font-size:15px;padding:8px 14px">4 × partly</span><span class="pill p-unk" style="font-size:15px;padding:8px 14px">1 × unproven</span><span class="pill p-ok" style="font-size:15px;padding:8px 14px">1 × true</span><span class="pill p-gap" style="font-size:15px;padding:8px 14px">1 × overstated</span><span class="pill p-red" style="font-size:15px;padding:8px 14px">0 × India-specific</span></div>
+      </div>
+      <div class="col st st1" style="flex:1">
+        <div class="ch" style="margin:0">Missing: <b>our best openings in India</b></div>
+        <div class="miss"><b>India-hosted data</b><span>Trend: Vision One hosted in Mumbai (AWS). CrowdStrike: India cloud announced Jan 2026, not confirmed live. Ours: not stated publicly.</span></div>
+        <div class="miss"><b>Evidence an auditor accepts</b><span>CERT-In 6-hour report, DPDP safeguards, 1-year logs: no vendor outputs this today.</span></div>
+        <div class="miss"><b>A public rupee price</b><span>CrowdStrike: USD only. Trend: quote + credits. Us: "Enquire".</span></div>
+        <div class="take" style="margin-top:auto;font-size:19px">Our best openings aren't on the list. One claim on it is overstated.</div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Sources: seqrite.com; Quick Heal Annual Report FY2025-26 (956 total / 884 permanent staff; marketing line "900+"); Seqrite datasheets and docs; CrowdStrike regional cloud release (20 Jan 2026).</div>
+</section>
+
+<!-- ============ 7 · SYMMETRY ============ -->
+<section class="slide light" data-ch="The test" data-tab="Gap" data-steps="1" data-sec="60" data-note="Before calling anything a gap, I tested it against both competitors, from an Indian buyer's seat. Can I see what to buy? Try it? Get a managed option? See a rupee price? Prove it to my auditor? Read the grid row by row. On seeing, trying and managed service, both are ahead of us. Our MDR exists, but with no tier, SLA or warranty. India hosting: Trend is in Mumbai, CrowdStrike isn't confirmed live, and we don't say. So those four are catch-up. Now the open ground. A public rupee price: CrowdStrike is dollars only, Trend has no price. An auditor-ready report: nobody. [click] And to be fair on trials: CrowdStrike and we both use a form. The difference is the promise. Theirs says fifteen days, no card, access in twenty-four hours. Ours promises nothing, and says you will be contacted by Seqrite and its partners.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">06 · The symmetry test: Indian buyer's view</div>
+    <h1 class="a" style="--i:1">Where we're behind, and where <em>no one has shown up yet</em></h1>
+    <div class="row">
+      <div class="grid" style="flex:1.55">
+        <div class="h"></div><div class="h">CrowdStrike</div><div class="h">Trend Micro</div><div class="h" style="color:var(--red)">Seqrite</div><div class="h">What it is for us</div>
+        <div class="t" style="--r:0">See<small>a clear platform + ladder</small></div>
+        <div class="cell c-ok" style="--r:0;--c:1"><b>✓</b><span>one sensor, named ladder</span></div>
+        <div class="cell c-part" style="--r:0;--c:2"><b>~</b><span>India URL serves UK site</span></div>
+        <div class="cell c-gap" style="--r:0;--c:3"><b>✗</b><span>17 acronyms, no name</span></div>
+        <div class="v-behind cell" style="--r:0;--c:4">Behind both</div>
+        <div class="t" style="--r:1">Try<small>start without sales</small></div>
+        <div class="cell c-part" style="--r:1;--c:1"><b>~</b><span>15 days, no card; no India site</span></div>
+        <div class="cell c-part" style="--r:1;--c:2"><b>~</b><span>30-day trial + free scan</span></div>
+        <div class="cell c-gap" style="--r:1;--c:3"><b>✗</b><span>8 forms, no length stated</span></div>
+        <div class="v-behind cell" style="--r:1;--c:4">Behind both</div>
+        <div class="t" style="--r:2">Managed<small>for firms without a SOC</small></div>
+        <div class="cell c-ok" style="--r:2;--c:1"><b>✓</b><span>Complete + warranty</span></div>
+        <div class="cell c-ok" style="--r:2;--c:2"><b>✓</b><span>Managed / Co-Managed XDR</span></div>
+        <div class="cell c-part" style="--r:2;--c:3"><b>~</b><span>MDR exists: no tier, SLA or warranty</span></div>
+        <div class="v-behind cell" style="--r:2;--c:4">Behind both</div>
+        <div class="t" style="--r:3">Price<small>public, in rupees</small></div>
+        <div class="cell c-part" style="--r:3;--c:1"><b>~</b><span>public, USD only (≈₹5k–16k)</span></div>
+        <div class="cell c-gap" style="--r:3;--c:2"><b>✗</b><span>quote + credits</span></div>
+        <div class="cell c-gap" style="--r:3;--c:3"><b>✗</b><span>"Enquire" ($24.99 on AWS)</span></div>
+        <div class="v-open cell" style="--r:3;--c:4">Open ground</div>
+        <div class="t" style="--r:4">Prove: hosting<small>data kept in India</small></div>
+        <div class="cell c-gap" style="--r:4;--c:1"><b>✗</b><span>India cloud unconfirmed</span></div>
+        <div class="cell c-ok" style="--r:4;--c:2"><b>✓</b><span>Vision One in Mumbai</span></div>
+        <div class="cell c-unk" style="--r:4;--c:3"><b>?</b><span>not stated publicly</span></div>
+        <div class="v-behind cell" style="--r:4;--c:4">Behind Trend</div>
+        <div class="t" style="--r:5">Prove: evidence<small>CERT-In / DPDP output</small></div>
+        <div class="cell c-gap" style="--r:5;--c:1"><b>✗</b><span>none</span></div>
+        <div class="cell c-gap" style="--r:5;--c:2"><b>✗</b><span>none</span></div>
+        <div class="cell c-gap" style="--r:5;--c:3"><b>✗</b><span>controls exist, no report</span></div>
+        <div class="v-open cell" style="--r:5;--c:4">Open ground</div>
+      </div>
+      <div class="col st st1" style="flex:1">
+        <div style="display:flex;gap:12px;flex:1;min-height:0">
+          <div class="bf" style="flex:1"><div class="bar"><i></i><i></i><i></i><span>crowdstrike.com/…/try-falcon</span></div><img src="assets/proof/p_cs_trial.png" alt="CrowdStrike trial form"></div>
+          <div class="bf" style="flex:1;border:2px solid var(--red)"><div class="bar"><i></i><i></i><i></i><span>seqrite.com/epp-cloud-trial</span></div><img src="assets/proof/p_seq_trial.png" alt="Seqrite trial form"></div>
+        </div>
+        <div style="display:flex;gap:12px">
+          <div class="mini" style="flex:1"><b style="color:var(--ink)">Promise:</b> 15 days · no card · access in 24 h · what's included</div>
+          <div class="mini" style="flex:1"><b style="color:var(--red)">Promise:</b> none · "contacted by Seqrite and its partners"</div>
+        </div>
+        <div class="take" style="font-size:18px;margin-top:auto">Both are forms. The difference is the promise.</div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Screenshots: crowdstrike.com/en-us/products/trials/try-falcon, seqrite.com/epp-cloud-trial (27 Nov 2026). Sources: CrowdStrike pricing and trial FAQ; Trend SMB pages; AWS Marketplace Seqrite EPP Cloud listing; CrowdStrike regional cloud release; Trend regional data centres and KB KA-0015959 (Mumbai).</div>
+</section>
+
+<!-- ============ 8 · PROBLEM ============ -->
+<section class="slide dark" data-ch="The problem" data-tab="Gap" data-enter="reveal" data-sec="35" data-note="So here is the problem worth solving. CrowdStrike and Trend win the first look: easy to see, easy to try, a packaged managed tier. But neither gives an Indian firm of fifty to a thousand seats a public rupee price, or an auditor-ready report for CERT-In and DPDP. We are behind on the first. We have not claimed the second, and we are the vendor best placed to own it. So: how might we make Seqrite the endpoint platform an Indian firm can see, try, price and prove, in its first week?">
+  <div class="prob">
+    <div class="eyebrow a" style="--i:0">The problem worth solving</div>
+    <p class="a" style="--i:1;margin-top:26px">CrowdStrike and Trend Micro <b>win the first look</b>: easy to see, easy to try, a packaged managed tier.</p>
+    <p class="a" style="--i:3">But neither gives an Indian 50–1,000-seat firm <em>a public rupee price</em>, or <em>an auditor-ready report</em> (CERT-In 6-hour, DPDP safeguards).</p>
+    <p class="a" style="--i:5">We're <b>behind on the first</b>. We <b>haven't claimed the second</b>, and we're the vendor best placed to own it.</p>
+    <div class="hmw a" style="--i:8"><small>HOW MIGHT WE</small>…make Seqrite the endpoint platform an Indian firm can <span style="color:#FF6A70">see, try, price and prove</span> in its first week?</div>
+  </div>
+  <div class="src">Caveats: CrowdStrike trial and store availability in India not confirmed (not blocked; no India site). Trend already hosts Vision One in Mumbai; Seqrite hosting and retention are not stated publicly.</div>
+</section>
+
+<!-- ============ 9 · FIX ============ -->
+<section class="slide light" data-ch="Recommendation" data-tab="Fix" data-steps="1" data-sec="75" data-note="My recommendation for product and packaging. One named platform, four rungs: Protect, Detect, Respond, Managed. Every step is a licence switch on what we already built: the Universal Agent and the central console. On-prem customers don't have to migrate: the XDR Connector becomes the official hybrid rung. Below, the work splits in two. Catch up, where competitors are ahead: a platform name, a visible ladder, one thirty-day trial with no card, a priced Seqrite Managed tier, and publishing where our data lives. And lead, where nobody is: rupee from-prices, and a Compliance Evidence Pack in every Detect tier and above. [click] Here is what that could look like in our own XDR console. This panel is a concept: a CERT-In incident report drafted for the six-hour window, India-held logs for one hundred and eighty days or a year, and a DPDP safeguards map. Most of this is packaging what we built. The Evidence Pack is the main new build, plus India hosting if we're not there yet.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">07 · Recommendation: product and packaging</div>
+    <h1 class="a" style="--i:1">One named platform. Four rungs. <em>Every step a licence switch.</em></h1>
+    <div class="row">
+      <div class="col" style="flex:1.5">
+        <div class="agentbar a" style="--i:2"><span class="pill p-ink">ALREADY BUILT</span> Universal Agent · Centralized Security Management · MSSP portal<i class="dot"></i></div>
+        <div class="ladder4">
+          <div class="r4 a" style="--i:3;background:#3A3536"><div class="n">① PROTECT</div><div class="t">EPP</div><div class="d">INR from-price, published. Self-serve up to 100 devices.</div></div>
+          <div class="r4 a" style="--i:4;background:#7A1F23"><div class="n">② DETECT</div><div class="t">EDR</div><div class="d">+ Compliance Evidence Pack. "EDR" stops being an EPP tier.</div></div>
+          <div class="r4 a" style="--i:5;background:var(--deep)"><div class="n">③ RESPOND</div><div class="t">XDR</div><div class="d">+ SIA analyst. Published unlock rules.</div></div>
+          <div class="r4 a" style="--i:6;background:var(--red)"><div class="n">④ MANAGED</div><div class="t">MDR</div><div class="d">Seqrite Managed: per endpoint per month, published SLA, delivered by partners.</div></div>
+        </div>
+        <div class="card panel a" style="--i:7;padding:10px 16px;display:flex;align-items:center;gap:12px"><span class="pill p-red">HYBRID RUNG</span><span style="font:500 14px var(--f)">On-prem customer keeps the EPP server → <b>XDR Connector</b> adds cloud Detect/Respond. No new servers.</span></div>
+        <div style="display:flex;gap:14px;flex:1;min-height:0">
+          <div class="cu a" style="--i:8;background:var(--panel)"><h4 style="color:var(--ink)">Catch up · where they're ahead</h4><ul><li>Name the platform; retire legacy names</li><li>One visible 4-rung ladder</li><li>One 30-day no-card trial, value in 24 h</li><li>Seqrite Managed as a priced tier</li><li>Publish India hosting + retention</li></ul></div>
+          <div class="cu a" style="--i:9;background:var(--redbg)"><h4 style="color:var(--red)">Lead · where no one is</h4><ul><li>Public INR from-prices (Protect, Detect)</li><li>Compliance Evidence Pack in Detect+</li><li>Rewrite "What sets us apart"</li></ul></div>
+        </div>
+      </div>
+      <div class="col" style="flex:1;position:relative">
+        <div class="monitor a hide1" style="--i:4"><img src="assets/product/dashboard-xdr.svg" alt="Seqrite XDR console"></div>
+        <div class="evp st st1">
+          <div class="eh"><span>Compliance Evidence Pack</span><span class="concept">CONCEPT</span></div>
+          <div class="er"><span>CERT-In incident report</span><b style="color:var(--red)">Draft ready · 6-h clock 04:12 left</b></div>
+          <div class="er"><span>Telemetry location</span><b>India region</b></div>
+          <div class="er"><span>Log retention</span><b>180 days (CERT-In) · 1 yr (DPDP)</b></div>
+          <div class="er"><span>DPDP safeguards map</span><b>encryption · access · logging · backup</b></div>
+          <div class="er"><span>Export for auditor</span><b style="color:var(--red)">PDF · one click</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Console image: Seqrite XDR dashboard (seqrite.com product assets). Evidence Pack panel is a concept mock, not a shipped feature. Regulatory basis: CERT-In Directions 28 Apr 2022 (6 h, 180 days in India); DPDP Rules 2025 (safeguards, 1-year logs, up to ₹250 Cr).</div>
+</section>
+
+<!-- ============ 10 · GTM ============ -->
+<section class="slide light" data-ch="Go-to-market" data-tab="GTM" data-sec="70" data-note="How we take it to market. Follow the red line. Find: a fifty-to-thousand-seat firm with no security team, in a regulated sector. We find them where the deadline is: DPDP from May 2027, CERT-In audits, their auditors, and our own India Cyber Threat Report. Land: a rupee from-price and a thirty-day no-card trial, with value inside twenty-four hours: the first India-specific detection and a compliance score. Expand: sales acts on triggers, not calendars. A first detection, an audit date, an incident or a renewal moves them up a rung. Manage: MSSP-ready partners from our network deliver Seqrite Managed through the MSSP portal we already built, billed monthly. Renew: we track the share of customers on two or more rungs, our attach metric, the way CrowdStrike tracks six-plus modules.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">08 · Go-to-market: audience, onboarding, sales, retention</div>
+    <h1 class="a" style="--i:1">Find them at the audit, <em>land in a day, expand on a trigger</em></h1>
+    <div class="journey" style="flex:1">
+      <div class="jline"><i></i></div>
+      <div class="jn a" style="--i:2"><div class="k"><i>1</i><div><small>Marketing</small><b>FIND</b></div></div>
+        <ul><li><b>Who:</b> 50–1,000 seats, no SOC, regulated</li><li>NBFCs & co-op banks · healthcare · manufacturing exporters · IT services</li><li><b>Where:</b> the DPDP deadline (13 May 2027), CERT-In audits, CA / audit firms, India Cyber Threat Report, SMB Partner Connect</li></ul>
+        <img src="assets/product/india-cyber-threat-report-2026.png" style="width:100%;border-radius:10px;margin-top:auto" alt="India Cyber Threat Report 2026"></div>
+      <div class="jn a" style="--i:3"><div class="k"><i>2</i><div><small>Onboarding</small><b>LAND</b></div></div>
+        <ul><li>INR from-price on the page</li><li>One 30-day trial, no card, every rung</li><li><b>Value in 24 h:</b> first India-specific detection + a compliance score</li><li>Self-serve up to 100 devices; partner hand-off above</li></ul><div class="chip">Value in &lt; 24 h<small>first India-specific detection + compliance score</small></div></div>
+      <div class="jn a" style="--i:4"><div class="k"><i>3</i><div><small>Sales</small><b>EXPAND</b></div></div>
+        <ul><li>Act on <b>triggers</b>, not calendars:</li><li>first detection · audit due · incident · renewal</li><li>Protect → Detect → Respond is a licence switch</li><li>Evidence Pack as the reason to step up</li></ul><div class="chip">Trigger → licence switch<small>no new servers, no new project</small></div></div>
+      <div class="jn a" style="--i:5"><div class="k"><i>4</i><div><small>Channel</small><b>MANAGE</b></div></div>
+        <ul><li>MSSP-ready partners from our 35,000+ network deliver <b>Seqrite Managed</b></li><li>Through the MSSP portal we already built</li><li>Monthly billing, attach incentives</li><li>Trend: 420+ MSPs, MSP ARR +155%</li></ul><div class="chip">Billed monthly<small>per endpoint, through partners</small></div></div>
+      <div class="jn a" style="--i:6"><div class="k"><i>5</i><div><small>Retention</small><b>RENEW</b></div></div>
+        <ul><li>North-star: <b>% of customers on 2+ rungs</b></li><li>Track GRR / NRR by segment</li><li>Benchmark: CrowdStrike 97% GRR (FY26), 52% on 6+ modules</li><li>Renew on outcomes, not discount</li></ul><div class="chip">North-star: 2+ rungs<small>like CrowdStrike's 6+ modules KPI</small></div></div>
+    </div>
+    <div class="take a" style="--i:8">Every step uses something we already own: the partner network, the MSSP portal, the threat lab, the India story.</div>
+  </div>
+  <div class="src">Sources: DPDP Rules 2025 (PIB); CERT-In Directions 2022; Quick Heal AR FY25/FY26 (35,000+ partners, MSSP portal); Trend Micro Q3 2026 results; CrowdStrike Q3 FY27 8-K; Seqrite India Cyber Threat Report 2026.</div>
+</section>
+
+<!-- ============ 11 · PLAN ============ -->
+<section class="slide light" data-ch="Plan" data-tab="Plan" data-sec="55" data-note="Finally, how we would know it works. A ninety-day plan in three steps. First thirty days: validate. These are the questions I could not answer from outside: where our cloud data lives and for how long, our real attach rate, whether XDR can already export a CERT-In report, and whether a public price is allowed. Days thirty to sixty: package. Name the platform, publish the ladder and the rupee prices, one trial. Days sixty to ninety: launch the Evidence Pack beta with ten customers and Seqrite Managed with five partners. On the right, five numbers to watch, led by the share of customers on two or more rungs. And on the button, I built the recommended page as a working concept, so you can see the flow, the ladder and the copy for real.">
+  <div class="body">
+    <div class="eyebrow a" style="--i:0">09 · How we'd know it works</div>
+    <h1 class="a" style="--i:1">90 days to prove it, <em>five numbers to watch</em></h1>
+    <div class="row">
+      <div class="card col a" style="--i:2;flex:1.45;gap:14px;justify-content:space-evenly">
+        <div class="phase"><div class="top"><b>Validate</b><small>DAYS 0–30</small></div><div class="track"><div class="hbar" style="--w:100%;--k:0;background:#3A3536"></div></div>
+          <ul><li>Where is our cloud data hosted, and for how long? (CERT-In: 180 days in India)</li><li>EPP → EDR/XDR/MDR attach rate and renewal discount depth</li><li>Can XDR / MDR already export a CERT-In-format report?</li><li>Is a public INR from-price approved? ($24.99 already on AWS)</li></ul></div>
+        <div class="phase"><div class="top"><b>Package</b><small>DAYS 31–60</small></div><div class="track"><div class="hbar" style="--w:100%;--k:4;background:var(--deep)"></div></div>
+          <ul><li>Name the platform · publish the 4-rung ladder and INR from-prices</li><li>One 30-day no-card trial · rewrite "What sets us apart"</li></ul></div>
+        <div class="phase"><div class="top"><b>Launch</b><small>DAYS 61–90</small></div><div class="track"><div class="hbar" style="--w:100%;--k:8;background:var(--red)"></div></div>
+          <ul><li>Evidence Pack beta with 10 BFSI / manufacturing customers</li><li>Seqrite Managed with 5 partners via the MSSP portal</li></ul></div>
+      </div>
+      <div class="col" style="flex:1">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div class="kpi a" style="--i:3;grid-column:span 2"><div class="n">% customers on 2+ rungs</div><div class="l">North-star attach metric</div><div class="m">Baseline: validate in days 0–30</div></div>
+          <div class="kpi a" style="--i:4"><div class="n">&lt; 24 h</div><div class="l">Time to first value</div><div class="m">Target for the trial</div></div>
+          <div class="kpi a" style="--i:5"><div class="n">Trial → paid</div><div class="l">Conversion rate</div><div class="m">Baseline: not measured publicly</div></div>
+          <div class="kpi a" style="--i:6"><div class="n">Attach at renewal</div><div class="l">EDR / XDR / MDR</div><div class="m">Versus renewal discount</div></div>
+          <div class="kpi a" style="--i:7"><div class="n" data-count="150" data-suf="+">150+</div><div class="l">Peer reviews (Peer Insights, G2)</div><div class="m">From about 13 today, in 12 months (target)</div></div>
+        </div>
+        <a class="cta" href="../../concept/index.html" target="_blank">See it built: concept landing page →</a>
+        <div class="mini">Concept redesign for this case study. Not an official Seqrite page.</div>
+      </div>
+    </div>
+  </div>
+  <div class="src">Targets are proposals for discussion, not company figures.</div>
+</section>
+
+<!-- ============ 12 · CLOSE ============ -->
+<section class="slide dark close" data-ch="Close" data-tab="Close" data-enter="reveal" data-sec="25" data-note="So, to close. CrowdStrike and Trend win the first look today. We can catch up on that with packaging we mostly already own. And we can lead on the one thing neither of them gives an Indian buyer: a rupee price and proof the auditor accepts. Catch up on the first look. Lead on the proof. Thank you.">
+  <svg class="lines" viewBox="0 0 1600 420" preserveAspectRatio="none">
+    <path class="ln" d="M-20 400 C 400 380, 700 200, 1620 60" stroke="#DA343A" stroke-width="6" fill="none" style="transition:stroke-dashoffset 1.6s ease .3s"/>
+    <path class="ln" d="M-20 420 C 450 400, 760 260, 1620 140" stroke="rgba(255,255,255,.55)" stroke-width="2" fill="none" style="transition:stroke-dashoffset 1.6s ease .5s"/>
+    <path class="ln" d="M-20 440 C 500 420, 820 320, 1620 220" stroke="rgba(218,52,58,.45)" stroke-width="18" fill="none" style="transition:stroke-dashoffset 1.6s ease .7s"/>
+  </svg>
+  <div class="ttl">
+    <div class="eyebrow a" style="--i:0">In one line</div>
+    <h1 class="a" style="--i:1;margin-top:20px">Catch up on the first look.<br><em>Lead on the proof.</em></h1>
+    <p class="a" style="--i:3">We already built the stack. Now let's make it something an Indian firm can see, try, price and prove, in its first week.</p>
+    <p class="a" style="--i:4;font-size:18px;color:rgba(255,255,255,.5)">Thank you · Questions welcome</p>
+  </div>
+</section>
+
+<!-- ============ 13 · SOURCES ============ -->
+<section class="slide light" data-ch="Sources" data-tab="" data-sec="0" data-note="Back-up: sources. Every number on these slides traces to a public source listed here. The full report has 250+ links.">
+  <div class="body">
+    <div class="eyebrow">Back-up · Sources</div>
+    <h1 style="font-size:34px">Every number traces to a public source</h1>
+    <div class="srcs">
+      <div><h5>Quick Heal / Seqrite</h5>Q2 FY27 call transcript, 28 Oct 2026 (quickheal.co.in investor relations) · Q4 FY26 transcript, 22 May 2026 · Q2 FY26 earnings deck · Annual Reports FY2024-25 and FY2025-26</div>
+      <div><h5>Seqrite product</h5>seqrite.com homepage, /endpoint-protection, /endpoint-protection-cloud, /endpoint-detection-response-edr, /extended-detection-and-response-xdr, /managed-detection-and-response-mdr, /epp-cloud-trial · EDR Cloud and XDR datasheets · docs.seqrite.com (Universal Agent, CSM, MSSP, XDR 3.0 release notes 17 Apr 2026) · AWS Marketplace listing prodview-7nesywndkqr7o</div>
+      <div><h5>Proof &amp; reviews</h5>AV-TEST Feb 2026 business test (18/18) · Gartner Peer Insights Seqrite EPP (~12 ratings) · PeerSpot Seqrite reviews</div>
+      <div><h5>CrowdStrike</h5>SEC 8-K Q3 FY27 (23 Nov 2026) · Q2 FY27 call · crowdstrike.com/en-us/pricing · /products/trials/try-falcon · regional clouds release 20 Jan 2026 · homepage 27 Nov 2026</div>
+      <div><h5>Trend Micro (TrendAI)</h5>Q4 2025, Q2 2026, Q3 2026 results (newsroom.trendmicro.com, PR Newswire) · trendaisecurity.com · trendmicro.com/en_in/small-business/platform · TrendAI rebrand 24 Mar 2026</div>
+      <div><h5>Market &amp; regulation</h5>CERT-In Directions 28 Apr 2022 · DPDP Rules 2025 (PIB, 14 Nov 2025) · SEBI CSCRF circular 20 Aug 2024 · Gartner India security spending 2026</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HUD ============ -->
+<div id="hud">
+  <div class="gnav">
+    <img class="logo lk" src="assets/product/logo-black.svg" alt="Seqrite"><img class="logo lw" src="assets/product/logo.svg" alt="Seqrite">
+    <div class="app">Endpoint case study</div>
+    <div class="tabs" id="tabs"></div>
+    <div class="rt"><span class="btn-o" id="live" title="Timer: T to start/pause, R to reset">0:00</span><span class="btn-s" id="pos">01 / 13</span></div>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+  <div class="nav"><button id="notesbtn" title="Speaker notes (N)">Notes</button><button id="prev">←</button><button id="next" class="brand">→</button></div>
+</div>
+<div id="notes"><div class="nh">What to say<span class="slot" id="slot"></span></div><div id="notetext"></div></div>
+</div>
+
+<script>
+const stage=document.getElementById('stage'),slides=[...document.querySelectorAll('.slide')],N=slides.length,hud=document.getElementById('hud');
+const live=document.getElementById('live'),pos=document.getElementById('pos'),slot=document.getElementById('slot'),prog=document.getElementById('prog');
+const notes=document.getElementById('notes'),notetext=document.getElementById('notetext'),tabsEl=document.getElementById('tabs');
+const STILL=location.search.includes('still'),REDUCE=matchMedia('(prefers-reduced-motion: reduce)').matches,FAST=STILL||REDUCE;
+const mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const ends=[];slides.reduce((a,s)=>{const e=a+(+s.dataset.sec||0);ends.push(e);return e},0);
+function fit(){const k=Math.min(innerWidth/1600,innerHeight/900);stage.style.transform=`scale(${k}) translate(-50%,-50%)`}
+addEventListener('resize',fit);fit();
+slides.forEach(s=>{const d=document.createElement('i');d.className='dim';s.appendChild(d)});
+const TABS=[...new Set(slides.map(s=>s.dataset.tab).filter(Boolean))];
+TABS.forEach(t=>{const sp=document.createElement('span');sp.textContent=t;sp.onclick=()=>go(slides.findIndex(s=>s.dataset.tab===t));tabsEl.appendChild(sp)});
+function prepLines(s){s.querySelectorAll('svg .ln').forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=FAST?0:L;if(!FAST){void p.getBoundingClientRect();requestAnimationFrame(()=>requestAnimationFrame(()=>p.style.strokeDashoffset=0))}})}
+function countUp(s){s.querySelectorAll('[data-count]').forEach(el=>{const to=+el.dataset.count,pre=el.dataset.pre||'',suf=el.dataset.suf||'';
+  if(FAST){el.textContent=pre+to+suf;return}const D=1100;el.textContent=pre+'0'+suf;
+  setTimeout(()=>{const t1=performance.now();(function f(t){const k=Math.min((t-t1)/D,1),e=1-Math.pow(1-k,3);el.textContent=pre+Math.round(to*e)+suf;if(k<1)requestAnimationFrame(f)})(t1)},700)})}
+/* cover: the buyer's question types itself */
+const Q='We have no security team and a DPDP audit coming. Which endpoint platform do we buy, and can I prove it to the auditor?';
+function typeQ(){const el=document.getElementById('typed');if(FAST){el.textContent=Q;return}let i=0;el.innerHTML='<span class="caret"></span>';
+  clearTimeout(window._tq);(function t(){el.innerHTML=Q.slice(0,i)+'<span class="caret"></span>';if(i++<Q.length)window._tq=setTimeout(t,28)})()}
+
+let cur=-1,busy=false;
+function arrive(n){const s=slides[n];cur=n;
+  hud.classList.toggle('off',s.classList.contains('nohud'));hud.classList.toggle('ondark',s.classList.contains('dark'));
+  pos.textContent=String(n+1).padStart(2,'0')+' / '+String(N).padStart(2,'0');prog.style.width=(n/(N-1)*100)+'%';
+  [...tabsEl.children].forEach(t=>t.classList.toggle('on',t.textContent===s.dataset.tab));
+  slot.textContent=mmss(ends[n]-s.dataset.sec)+'–'+mmss(ends[n])+' · '+mmss(+s.dataset.sec);notetext.textContent=s.dataset.note||'';
+  history.replaceState(null,'',location.pathname+location.search+'#'+(n+1));paint()}
+function prime(n){const s=slides[n];setStep(s,STILL?stepsOf(s):0);s.classList.remove('on');void s.offsetWidth;s.classList.add('vis','on');countUp(s);prepLines(s);if(n===0)setTimeout(typeQ,FAST?0:1300)}
+function go(n,opt={}){if(busy||n===cur||n<0||n>=N)return;
+  const a=slides[cur];
+  if(FAST||cur<0){if(a)a.classList.remove('vis','on');prime(n);arrive(n);return}
+  busy=true;const OUT=240,IN=420;
+  const fa=a.animate([{opacity:1},{opacity:0}],{duration:OUT,easing:'ease-in',fill:'forwards'});
+  setTimeout(()=>{a.classList.remove('vis','on');fa.cancel();prime(n);
+    slides[n].animate([{opacity:0},{opacity:1}],{duration:IN,easing:'ease-out'});arrive(n);
+    setTimeout(()=>{busy=false},IN)},OUT)}
+function stepsOf(s){return +(s.dataset.steps||0)}
+function setStep(s,k){s.dataset.step=k;for(let i=1;i<=3;i++)s.classList.toggle('s'+i,k>=i)}
+function next(){const s=slides[cur];if(!busy&&+(s.dataset.step||0)<stepsOf(s))return setStep(s,+(s.dataset.step||0)+1);go(cur+1)}
+function prev(){const s=slides[cur];if(!busy&&+(s.dataset.step||0)>0)return setStep(s,+s.dataset.step-1);go(cur-1)}
+slides[0].addEventListener('click',()=>{if(cur===0)go(1,{reveal:[1340,560]})});
+let t0=null,elapsed=0,tick=null;
+function paint(){const sec=elapsed+(t0?(performance.now()-t0)/1000:0);live.textContent=mmss(sec);live.classList.toggle('over',cur>=0&&sec>ends[cur])}
+function toggleTimer(){if(t0){elapsed+=(performance.now()-t0)/1000;t0=null;clearInterval(tick)}else{t0=performance.now();tick=setInterval(paint,250)}paint()}
+live.onclick=toggleTimer;
+document.getElementById('prev').onclick=prev;document.getElementById('next').onclick=next;document.getElementById('notesbtn').onclick=()=>notes.classList.toggle('on');
+addEventListener('keydown',e=>{
+  if(['ArrowRight','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next()}
+  if(['ArrowLeft','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+  if(e.key==='Home')go(0);if(e.key==='End')go(N-1);
+  const k=e.key.toLowerCase();if(k==='n')notes.classList.toggle('on');if(k==='t')toggleTimer();
+  if(k==='r'){elapsed=0;t0=t0?performance.now():null;paint()}
+  if(k==='f'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}});
+let wheelLock=0,acc=0;addEventListener('wheel',e=>{e.preventDefault();const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
+  const now=performance.now();if(now<wheelLock){acc=0;return}acc+=d;if(Math.abs(acc)>60){acc>0?next():prev();acc=0;wheelLock=now+1000}},{passive:false});
+let tx=null;addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)d<0?next():prev();tx=null});
+if(STILL)document.body.classList.add('still');if(location.search.includes('notes'))notes.classList.add('on');
+go(Math.max(0,Math.min(N-1,(parseInt(location.hash.slice(1))||1)-1)));
+</script>
+</body>
+</html>

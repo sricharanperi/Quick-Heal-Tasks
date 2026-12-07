@@ -1,0 +1,543 @@
+Group        Product        Model        Part Name                Description                                                                                                                        USD List Price
+Subscription Cortex-XDR     Cortex-XDR   PAN-UNIT42-XMDR         Palo Alto Networks eXtended Managed Detection and Response service for XDR Pro EP, Cloud and for XDR Pro GB. Customers              1.00
+                                                                 purchasing the service will also receive the XDR eXtended Threat Hunting (XTH) module.
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-1TB-RTN         Cortex XDR Data Lake with 1TB of storage for retention with standard success                                                        1200.00
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-ADV-1TB         Cortex XDR Pro for 1 TB, includes 1TB of Cortex Data Lake and standard success                                                      11000.00
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-ADV-EP          Cortex XDR Pro for 1 endpoint, includes 30 days of data retention and standard success                                              70.00
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-ADV-EP-CLOUD    Cloud host protection for Cortex XDR (for a single host), includes 30 days of data retention                                        195.00
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-ADV-EP-COLD-RTN An additional 30 days of cold storage for XDR ProEP/Cloud of the Endpoints ingested data beyond the 30 days in the base license.    2.00
+                                                                 Price per Endpoint & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-ADV-EP-FRWRD    Allows forwarding of endpoint data from a single XDR endpoint for a period of 1 year.                                               10.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-ADV-EP-HOT-RTN An additional 30 days of hot storage for XDR ProEP/Cloud of the Endpoints ingested data beyond the 30 days in the base license.      7.50
+                                                                 Price per Endpoint & per month.
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-ADV-NOCDL-1TB   Cortex XDR Pro for 1TB without Cortex Data Lake and standard success                                                                9000.00
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-COMP-UNT        A single Compute Unit add-on for Cortex XDR Pro / Cloud                                                                             150.00
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-DATASET-RTN     Cortex XDR Retention per Dataset (storage-based). Price per GB                                                                      1.20
+Subscription   Cortex-XDR   Cortex-XDR   PAN-XDR-EP-COLD-RTN     An additional 30 days of cold storage for XDR ProEP/Cloud of the Endpoints ingested data (including Extended Threat Hunting module 4.00
+                                                                 collected events) beyond the 30 days in the base license. Price per Endpoint & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-EP-FRWRD        Allows forwarding of endpoint data (including Extended Threat Hunting module collected events) from a single XDR endpoint for a     20.00
+                                                                 period of 1 year.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-EP-HOT-RTN      An additional 30 days of hot storage for XDR ProEP/Cloud of the Endpoints ingested data (including Extended Threat Hunting module 15.00
+                                                                 collected events) beyond the 30 days in the base license. Price per Endpoint & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-FRNS            Annual Forensics add-on for 1 Cortex XDR endpoint, includes 30 days of data retention                                               50.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-FRNS-MNT        Monthly Forensics add-on for 1 Cortex XDR endpoint, includes 30 days of data retention ($10 per month)                              120.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-GB-COLD-RTN     An additional 30days of cold storage for XDR ProTB of the entire ingested data (excluding endpoints) beyond the 30days in the based 8.00
+                                                                 license. Price per daily ingested GB & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-GB-FRWRD        Allows forwarding of 1GB of data each day, for a period of 1 year.                                                                  40.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-GB-HOT-RTN      An additional 30days of hot storage for XDR ProTB of the entire ingested data (excluding endpoints) beyond the 30days in the based 30.00
+                                                                 license. Price per daily ingested GB & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-HOST-INST       Host Insights add-on for Cortex XDR                                                                                                 10.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-INCDT-EP-RTN    An additional 30 days of storage for XDR ProEP/Cloud of Alerts & Incidents data beyond the 180 days in the base license. Price per  0.50
+                                                                 Endpoint & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-INCDT-GB-RTN    An additional 30 days of storage for XDR ProTB of Alerts & Incidents data beyond the 180 days in the base license. Price per daily  1.00
+                                                                 ingested GB & per month.
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-ITDR            Identity Threat Detection and Response Module for Cortex XDR                                                                        40.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-MSSP            Activation of MSSP parent capabilities on a tenant                                                                                  PER PANW
+                                                                                                                                                                                                     QUOTE
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-MTH             Cortex XDR Managed Threat Hunting service                                                                                           PER PANW
+                                                                                                                                                                                                     QUOTE
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-PRO-GB          Cortex XDR Pro for daily ingested GB. Includes 30 days of ingested data retention, 180 days of alerts and incidents retention and   400.00
+                                                                 standard success
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-PRVT            Cortex XDR Prevent, includes 30 days of alerts retention and standard success                                                       40.00
+Subscription Cortex-XDR     Cortex-XDR   PAN-XDR-XTH             Extended Threat Hunting (enhanced visibility) add-on for Cortex XDR ProEP/Cloud (price per Endpoint). Includes 30 days of data      20.00
+                                                                 retention.
+Support        Partner      Cortex-XDR   PAN-XDR-BKLN            Cortex XDR Partner enabled Premium Support                                                                                          PER PANW
+               Enabled                                                                                                                                                                               QUOTE
+               Premium
+               Support
+Support        Premium      Cortex-XDR   PAN-XDR-PREM-SUCCESS          Cortex XDR Premium Success                                                                                                   PER PANW
+               Support                                                                                                                                                                              QUOTE
+Group        Product   Model   Part Name                     Description                                                                                                                 USD List Price
+Subscription XSIAM     XSIAM   PAN-XSIAM-ADV-EP              Endpoint protection for Cortex XSIAM (for a single endpoint), includes 30 days of data retention and standard success       70.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-ADV-EP-CLOUD        Cloud host protection for Cortex XSIAM (for a single host), includes 30 days of data retention                              195.00
+
+Subscription XSIAM     XSIAM   PAN-XSIAM-ASM           Attack Surface Management add-on for Cortex XSIAM                                                                                 25.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-BASE-ENT      XSIAM Enterprise is priced per Employee tier, includes 3 EPs for each                                                             100.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-BASE-ENT-PLUS XSIAM Enterprise Plus is priced per Employee tier, includes 3 EPs + 2 Cloud EPs for each                                          140.00
+
+Subscription   XSIAM   XSIAM   PAN-XSIAM-BASE-GB      XSIAM Base daily ingestion in GB                                                                                                       400.00
+Subscription   XSIAM   XSIAM   PAN-XSIAM-COMP-UNT     A single Compute Unit add-on for Cortex XSIAM                                                                                          150.00
+Subscription   XSIAM   XSIAM   PAN-XSIAM-DATASET-RTN  Cortex XSIAM Retention per Dataset (storage-based). Price per GB                                                                       1.20
+Subscription   XSIAM   XSIAM   PAN-XSIAM-EP-COLD-RTN  An additional 30days of cold storage for XSIAM of the Endpoints ingested data beyond the 30days in the based license. Price per        4.00
+                                                      Endpoint & per month.
+Subscription XSIAM     XSIAM   PAN-XSIAM-EP-FRWRD     Allows forwarding of endpoint data from a single XSIAM endpoint for a period of 1 year.                                                20.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-EP-HOT-RTN   An additional 30days of hot storage for XSIAM of the Endpoints ingested data beyond the 30days in the based license. Price per         15.00
+                                                      Endpoint & per month.
+Subscription XSIAM     XSIAM   PAN-XSIAM-FRNS         Annual Forensics add-on for 1 Cortex XDR endpoint on XSIAM, includes 30 days of data retention                                         50.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-FRNS-MNT     Monthly Forensics add-on for 1 Cortex XDR endpoint on XSIAM, includes 30 days of data retention ($10 per month)                        120.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-GB-COLD-RTN  An additional 30days of cold storage for XSIAM of the entire ingested data (excluding endpoints) beyond the 30days in the based        8.00
+                                                      license. Price per daily ingested GB & per month.
+Subscription XSIAM     XSIAM   PAN-XSIAM-GB-FRWRD     Allows forwarding of 1GB of data each day, for a period of 1 year.                                                                     40.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-GB-HOT-RTN   An additional 30days of hot storage for XSIAM of the entire ingested data (excluding endpoints) beyond the 30days in the based         30.00
+                                                      license. Price per daily ingested GB & per month.
+Subscription XSIAM     XSIAM   PAN-XSIAM-HOST-INST    Host Insights add-on for Cortex XSIAM                                                                                                  10.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-INCDT-EP-RTN An additional 30 days of storage for XSIAM of the Endpoints Alerts & Incidents data beyond the 180 days in the base license. Price per 0.50
+                                                      Endpoint & per month.
+Subscription XSIAM     XSIAM   PAN-XSIAM-INCDT-GB-RTN An additional 30 days of storage for XSIAM of Alerts & Incidents data (excluding endpoints) beyond the 180 days in the base license. 1.00
+                                                      Price per daily ingested GB & per month.
+Subscription XSIAM     XSIAM   PAN-XSIAM-ITDR         Identity Threat Detection and Response Module for Cortex XSIAM                                                                         40.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-MSSP         Activation of MSSP parent capabilities on XSIAM tenant                                                                                 PER PANW
+                                                                                                                                                                                             QUOTE
+Subscription XSIAM     XSIAM   PAN-XSIAM-MTH          Cortex XSIAM Managed Threat Hunting service                                                                                            PER PANW
+                                                                                                                                                                                             QUOTE
+Support        XSIAM   XSIAM   PAN-XSIAM-PREM-SUCCESS Premium Success for Cortex XSIAM                                                                                                       PER PANW
+                                                                                                                                                                                             QUOTE
+Subscription XSIAM     XSIAM   PAN-XSIAM-TIM          Threat Intelligence Management add-on for Cortex XSIAM                                                                                 20.00
+Subscription XSIAM     XSIAM   PAN-XSIAM-USG-CDS      Access to PANW FedRAMP Moderate Cloud for Cortex XSIAM subscriptions                                                                   PER PANW
+                                                                                                                                                                                             QUOTE
+Subscription XSIAM     XSIAM   PAN-XSIAM-XTH          Extended Threat Hunting (enhanced visibility) add-on for Cortex XSIAM ProEP/Cloud (price per Endpoint). Includes 30 days of data       20.00
+                                                      retention.
+Group        Product   Model   Part Name                   Description                                                                                                                         USD List Price
+Subscription Demisto   XSOAR   PAN-CORTEXXSOAR-            Full XSOAR platform (XSOAR + TIM, 4 named users) for Enterprise.                                                                    250000.00
+                               ENTERPRISE
+Subscription Demisto   XSOAR   PAN-CORTEXXSOAR-MSSP        Full XSOAR offering (XSOAR + TIM, 4 named users) for MSSP.                                                                          250000.00
+
+Subscription Demisto   XSOAR   PAN-CORTEXXSOAR-MSSP-       XSOAR full platform child tenant (co-managed and fully managed) for MSSP                                                            40000.00
+                               TEN
+Subscription Demisto   XSOAR   PAN-CORTEXXSOAR-TIM-        XSOAR Threat Intelligence Management (TIM only, 2 named users) for Enterprise.                                                      125000.00
+                               ENTERPRISE
+Subscription Demisto   XSOAR   PAN-CORTEXXSOAR-TIM-        XSOAR Threat Intelligence Management (TIM only, 2 named users) for MSSP.                                                            125000.00
+                               MSSP
+Subscription Demisto   XSOAR   PAN-CORTEXXSOAR-TIM-        XSOAR TIM child tenant (co-managed and fully managed) for MSSP. Includes 1 audit user for co-managed child tenants                  25000.00
+                               MSSP-TEN
+Subscription Demisto   XSOAR   PAN-DEMISTO-AUDIT-USER-     Cortex XSOAR Audit User that can be sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter                                             6000.00
+                               ENT
+Subscription Demisto   XSOAR   PAN-DEMISTO-AUDIT-USER-     Cortex XSOAR Audit User MSSP - MSSP Audit User that can be sold with XSOAR MSSP, XSOAR TIM MSSP, XSOAR Starter                      5000.00
+                               MSSP                        MSSP
+Subscription Demisto   XSOAR   PAN-DEMISTO-AUDIT-USER-     Cortex XSOAR Audit User Perpetual License - Audit User Perpetual - that can be sold with XSOAR Perpetual, XSOAR TIM                 12500.00
+                               PERP                        Perpetual, XSOAR Starter Perpetual
+Subscription Demisto   XSOAR   PAN-DEMISTO-ENTERPRISE      XSOAR starter (XSOAR only without TIM, 2 named users) for Enterprise.                                                               125000.00
+
+Subscription Demisto   XSOAR   PAN-DEMISTO-FULL-USER-      Cortex XSOAR Enterprise Full User - Full User that can be sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter                       20000.00
+                               ENT
+Subscription Demisto   XSOAR   PAN-DEMISTO-FULL-USER-      Cortex XSOAR Full User MSSP - Full User that can be sold with XSOAR MSSP, XSOAR TIM MSSP, XSOAR Starter MSSP                        16600.00
+                               MSSP
+Subscription Demisto   XSOAR   PAN-DEMISTO-FULL-USER-      Cortex XSOAR Full User Perpetual License : Full User that can be sold with XSOAR Perpetual, XSOAR TIM Perpetual, XSOAR              50000.00
+                               PERP                        Starter Perpetual
+Subscription Demisto   XSOAR   PAN-DEMISTO-MSSP            XSOAR starter (XSOAR only without TIM, 2 named users) for MSSP.                                                                     125000.00
+
+Subscription Demisto   XSOAR   PAN-DEMISTO-MSSP-TEN        XSOAR starter child tenant (co-managed and fully managed) for MSSP                                                                  25000.00
+
+Support     Demisto    XSOAR   PAN-DEMISTO-PREMIUM-        Cortex XSOAR Premium Success - sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter and XSOAR MSSP, XSOAR-TIM                        PER PANW
+                               SUCCESS                     MSSP and XSOAR-Starter MSSP                                                                                                         QUOTE
+Support     Demisto    XSOAR   PAN-DEMISTO-PREMIUM-        Cortex XSOAR Premium Support for Perpetual - sold with Cortex XSOAR Perpetual, XSOAR-TIM Perpetual and XSOAR-Starter                PER PANW
+                               SUPPORT                     Perpetual                                                                                                                           QUOTE
+Subscription Demisto   XSOAR   PAN-XSOAR-AUDIT-USER        XSOAR Audit User - Named user that can be sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter (Enterprise, Enterprise MT            6000.00
+                                                           and MSSP)
+Subscription Demisto   XSOAR   PAN-XSOAR-ENTERPRISE-       XSOAR Enterprise Dev tenant                                                                                                         20000.00
+                               DEV
+Subscription Demisto   XSOAR   PAN-XSOAR-ENTERPRISE-       An additional 30 days of hot storage for XSOAR Enterprise incidents beyond the 180 days in the base license. Price per tenant and   2500.00
+                               RTN                         per month
+Subscription Demisto   XSOAR   PAN-XSOAR-ENT-MT            Full XSOAR offering (XSOAR + TIM, 4 users) for Enterprise Multi-tenant.                                                             250000.00
+
+Subscription Demisto   XSOAR   PAN-XSOAR-ENT-MT-TEN        XSOAR child tenant for Enterprise multi-tenant (MT)                                                                                 25000.00
+
+Subscription Demisto   XSOAR   PAN-XSOAR-FULL-USER         XSOAR Full User - Named user that can be sold with Cortex XSOAR, XSOAR-TIM and XSOAR-Starter (Enterprise, Enterprise MT             20000.00
+                                                           and MSSP)
+Subscription Demisto   XSOAR   PAN-XSOAR-MSSP-DEV          XSOAR MSSP Dev tenant                                                                                                               20000.00
+
+Subscription Demisto   XSOAR   PAN-XSOAR-MSSP-RTN          An additional 30 days of hot storage for XSOAR MSSP incidents beyond the 180 days in the base license. Price per tenant and per     2500.00
+                                                           month
+Subscription Demisto   XSOAR   PAN-XSOAR-SOAR-ENT-MT       Cortex XSOAR SOAR Multitenant for Enterprises. Sold with 2 users                                                                    125000.00
+
+Subscription Demisto   XSOAR   PAN-XSOAR-TENANT-AUDIT- Cortex XSOAR Tenant Audit User for MSSP                                                                                                 6000.00
+                               USER-MSSP
+Subscription Demisto   XSOAR   PAN-XSOAR-TENANT-USER- Cortex XSOAR Tenant USER for MSSP Enterprise Customers                                                                                   16600.00
+                               MSSP
+Subscription Demisto   XSOAR   PAN-XSOAR-TIM-ENT-MT    Cortex XSOAR TIM Multitenant for Enterprises. Sold with 2 users                                                                         125000.00
+Group        Product     Model    Part Name              Description                                                                                                                               USD List Price
+Subscription Expanse     Xpanse   PAN-EXP-BHV            Behavior Module Add-on for Expander. This item is priced annually.                                                                        PER PANW
+                                                                                                                                                                                                   QUOTE
+Subscription Expanse     Xpanse   PAN-EXP-EXPNDR         Expander web-based subscription platform, includes basic Customer Success. This item is priced annually.                                  60000.00
+Subscription Expanse     Xpanse   PAN-EXP-EXPNDR-AFR     Active Response module (Automation First Remediation). This will be a flat percentage (20%) of the Expander List Price (Platform +        1.00
+                                                         AUM). Will require that the PAN-EXP-EXPNDR and PAN-EXP-EXPNDR- AUM SKUs are present. This item is priced annually.
+
+Subscription Expanse     Xpanse   PAN-EXP-EXPNDR-AUM     Assets Under Management (AUM). Assets to be monitored by the Expander platform. This item is priced annually.                             7.00
+Subscription Expanse     Xpanse   PAN-EXP-EXPNDR-MSSP    Expander web-based subscription platform license for Managed Security Service Providers. This SKU is a prerequisite for partners to       60000.00
+                                                         purchase PAN-EXP-TP-ASSESS and PAN-EXP-EXPNDR-AUM for end customers. This item is priced annually.
+Subscription   Expanse   Xpanse   PAN-EXP-ILI-SAAS       Internet Landscape Intelligence web-based subscription platform. This item is priced annually.                                            200000.00
+Subscription   Expanse   Xpanse   PAN-EXP-ILI-USER       Cortex Xpanse Internet Landscape Intelligence user seat.                                                                                  30000.00
+Subscription   Expanse   Xpanse   PAN-EXP-ILI-XPLORE     Cortex Xpanse Internet Landscape Intelligence XPLORE data add-on.                                                                         1.00
+Subscription   Expanse   Xpanse   PAN-EXP-LINK-DL        Expander Link Platform Credits. This item is priced per credit.                                                                           10000.00
+Subscription   Expanse   Xpanse   PAN-EXP-MS-IAE         Internet Asset Enumeration. Custom Cyber Research services, related to analytical findings for gov’t peculiar offerings and other         PER PANW
+                                                         services on demand.                                                                                                                       QUOTE
+Subscription Expanse     Xpanse   PAN-EXP-MS-ILI         Internet Landscape Intelligence. Expanse-delivered analytic insights about assets on the public Internet, including those outside of an   PER PANW
+                                                         organization’s IP space, leveraging Expanse data and machine learning-enabled attribution engine.                                         QUOTE
+Subscription   Expanse   Xpanse   PAN-EXP-TP-ASSESS      Add-on SKU that provides static 7-day visibility into a Third parties’ attack surface activity delivered via Expander.                    6000.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T1     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 1 customers: 0-1,000 employees                             25500.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T2     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 2 customers: 1,001-2,500 employees                         35700.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T3     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 3 customers: 2,501-5,000 employees                         45900.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T4     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 4 customers: 5,001-10,000 employees                        56100.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T5     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 5 customers: 10,001-25,000 employees                       66300.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T6     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 6 customers: 25,001-50,000 employees                       76500.00
+Subscription   Expanse   Xpanse   PAN-EXP-U42-ASA-T7     Palo Alto Networks Unit 42 Attack Surface Assessment briefing service for Tier 7 customers: 50,000+ employees                             86700.00
+Support        Premium   Xpanse   PAN-EXP-PREM-SUCCESS   Expander Premium Success                                                                                                                  PER PANW
+               Support                                                                                                                                                                             QUOTE
+Group          Product      Model        Part Name               Description                                                                                                                        USD List Price
+Support        Prisma Cloud Prisma Cloud PAN-PRISMA-CHINA-      Premium Customer Success and Customer Support (L2) for Prisma Cloud China Edition. Priced at 20% of total product unit price after PER PANW
+                                         PRSUCCESS-PUBCLOUD     volume discounts and before taxes                                                                                                   QUOTE
+Subscription   Prisma Cloud Prisma Cloud PAN-PRISMA-CHINA-      Prisma Cloud China Edition includes basic CSPM capabilities for Visibility, Compliance & Governance of public cloud environments in 180.00
+                                         PUBCLOUD-ENT           China
+Subscription   Prisma Cloud Prisma Cloud PAN-PRISMA-PUBCLOUD-   Prisma Cloud Business Edition includes basic CSPM capabilities such as Visibility, Compliance & Compliance and Prisma Cloud         90.00
+                                         BUS                    Standard Success. It does not include Threat Detection.
+Subscription   Prisma Cloud Prisma Cloud PAN-PRISMA-PUBCLOUD-   Prisma Cloud Business Edition includes basic CSPM capabilities such as Visibility, Compliance & Compliance and Prisma Cloud         9000.00
+                                         BUS-ACT                Standard Success. It does not include Threat Detection.
+Subscription   Prisma Cloud Prisma Cloud PAN-PRISMA-PUBCLOUD-   Prisma Cloud Enterprise Edition includes the complete Cloud Native Application Protection Platform (CNAPP) solution including Cloud 180.00
+                                         ENT                    Code Security, CSPM, CWPP, CNS, CIEM, Data Security & Web App/API Security. It also includes Prisma Cloud Standard Success.
+
+Subscription Prisma Cloud Prisma Cloud PAN-PRISMA-PUBCLOUD-     Prisma Cloud Enterprise Edition includes the complete Cloud Native Application Protection Platform (CNAPP) solution including Cloud 18000.00
+                                       ENT-ACT                  Code Security, CSPM, CWPP, CNS, CIEM, Data Security & Web App/API Security. It also includes Prisma Cloud Standard Success.
+
+Support      Prisma Cloud Prisma Cloud PAN-PRISMA-PUBCLOUD-     Prisma Cloud Premium Success Add-On price is 20% of the total product unit price after volume discount and before taxes.                PER PANW
+                                       PREM-SUCCESS                                                                                                                                                     QUOTE
+Subscription Prisma Cloud Prisma Cloud PAN-PRISMA-TWISTLOCK     Twistlock software (to protect hosts, containers, serverless) in a customer operated environment (including private datacenters) with   180.00
+                                                                full customer custody of data
+Subscription Prisma Cloud Prisma Cloud PAN-PRISMA-TWISTLOCK-    Twistlock software (to protect hosts, containers, serverless) in a customer operated environment (including private datacenters) with   1500.00
+                                       HOST                     full customer custody of data
+Support      Prisma Cloud Prisma Cloud PAN-PRISMA-TWSTLOCK-     Premium Success, priced at 20% of List Price of TwistLock                                                                               PER PANW
+                                       PREM-SUCCESS                                                                                                                                                     QUOTE
+Group        Product        Model           Part Name               Description                                                                                                                                      USD List Price
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-ADEM- Prisma Access AI-powered Autonomous Digital Experience Management add-on , includes DEM for user/branch site to application                      100.00
+             Access         Access          AIOPS                   monitoring, predictive analytics & Access Analyzer powered by AI/ML/Formal and standard customer success per unit per year.
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-APP- The App Acceleration add-on for MU and RN delivers best in class performance through Prisma Access. App Acceleration speeds up                    75.00
+             Access         Access          ACCL                   each user's experience individually based on network condition and user interaction.
+Support      Prisma         Prisma          PAN-PRISMA-ACCESS-BKLN Prisma Access Partner enabled Premium Support                                                                                                     PER PANW
+             Access         Access                                                                                                                                                                                   QUOTE
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-      Prisma Access Business Edition includes outbound internet security for mobile users and network, worldwide service locations, and                90.00
+             Access         Access          BUSINESS                standard success per unit per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-      Prisma Access Business Premium Edition includes outbound internet security for mobile users and network, premium security                        150.00
+             Access         Access          BUSINESS-PRM            subscription, worldwide service locations, and standard success per unit per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-CASB  Prisma Access NG-CASB add-on, includes SaaS Security Inline, DLP Inline, SaaS Security API, DLP API, and SSPM, Standard                          140.00
+             Access         Access                                  Success plan per unit per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-COLO- Prisma Access Colo-Connect add-on includes the number of Colo-Connect links that can be used with the service connections as a                   125000.00
+             Access         Access          CONNECT-10G             new transport.
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-DEM Prisma Access Digital Experience Monitoring (DEM) add-on, includes a pack of 10 synthetic application tests for mobile user and                    70.00
+             Access         Access                                  remote site to application monitoring and standard customer success per unit per year (1 unit - 1 Mobile user/Mbps of network)
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-DLP           Prisma Access DLP, includes Data Loss Prevention for Prisma Access, Standard Success Plan per user per year                              35.00
+             Access         Access
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-              Prisma Access Enterprise Edition includes private app access and outbound internet security for mobile users and network, premium        200.00
+             Access         Access          ENTERPRISE                      security subscription, worldwide service locations, 5 service connections, and standard success per unit per year
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-IOT           Prisma Access IoT add-on, includes IoT security for network, and standard success per unit per year                                      45.00
+             Access         Access
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-LCL-          Prisma Access Local Business Edition includes outbound internet security for mobile users and network, 5 service locations, and          70.00
+             Access         Access          BUSINESS                        standard success per unit per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-LCL-          Prisma Access Local Business Premium Edition includes outbound internet security for mobile users and network, premium security          120.00
+             Access         Access          BUSINESS-PRM                    subscription, 5 service locations, and standard success per unit per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-LCL-          Prisma Access Local Enterprise Edition includes private app access and outbound internet security for mobile users and network,          160.00
+             Access         Access          ENTERPRISE                      premium security subscription, 5 service locations, 2 service connections, and standard success per unit per year
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-              Prisma Access location add -on provides 1 additional location on the local edition SKU                                                   10000.00
+             Access         Access          LOCATION-ADDON
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access AI-powered Autonomous Digital Experience Management add-on , includes DEM for mobile user to application                   75.00
+             Access         Access          ADEM-AIOPS                      monitoring, predictive analytics & Access Analyzer powered by AI/ML/Formal and standard customer success per unit per year.
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           The App Acceleration add-on for MU delivers best in class performance through Prisma Access. App Acceleration speeds up each             75.00
+             Access         Access          APP-ACCL                        user's experience individually based on network condition and user interaction.
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Business Edition includes outbound internet security for mobile users, worldwide service locations, and        70.00
+             Access         Access          BUSINESS                        standard success per mobile user per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Business Premium Edition includes outbound internet security for mobile users, premium security                110.00
+             Access         Access          BUSINESS-PRM                    subscription, worldwide service locations, and standard success per mobile user per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Digital Experience Monitoring (DEM) add-on, includes a pack of 10 synthetic application tests per mobile       50.00
+             Access         Access          DEM                             user for user to application monitoring and standard customer success per unit per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Enterprise Edition includes private app access and outbound internet security for mobile users, premium        150.00
+             Access         Access          ENTERPRISE                      security subscription, worldwide service locations, 5 service connections, and standard success per mobile user per year
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Local Business Edition includes outbound internet security for mobile users, 5 service locations, and          55.00
+             Access         Access          LCL-BUSINESS                    standard success per mobile user per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Local Business Premium Edition includes outbound internet security for mobile users, premium security          90.00
+             Access         Access          LCL-BUSNES-PRM                  subscription, 5 service locations, and standard success per mobile user per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Local Enterprise Edition includes private app access and outbound internet security for mobile users,          120.00
+             Access         Access          LCL-ENTERPRISE                  premium security subscription, 5 service locations, 2 service connections, and standard success per mobile user per year
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User Local ZTNA Edition includes private app access & outbound internet security for mobile users with Threat       95.00
+             Access         Access          LCL-ZTNA-SIG                    Prevention & URL Filtering, 5 service locations, 2 service connections, and standard success per mobile user per year
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access MU SaaS Inline add-on, includes SaaS Inline Security for Prisma Access Mobile Users, Standard Success Plan per unit 20.00
+             Access         Access          SAAS-INLINE                     per year
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-MU-           Prisma Access Mobile User ZTNA Edition includes private app access & outbound internet security for mobile users with Threat      120.00
+             Access         Access          ZTNA-SIG                        Prevention & URL Filtering, worldwide service locations, 5 service connections, and standard success per mobile user per year
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-NET-          Prisma Access AI-powered Autonomous Digital Experience Management add-on , includes DEM for branch site to application                   75.00
+             Access         Access          ADEM-AIOPS                      monitoring, predictive analytics & Access Analyzer powered by AI/ML/Formal and standard customer success per unit per year.
+
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-NET-          The App Acceleration add-on for RN delivers best in class performance through Prisma Access. App Acceleration speeds up each          75.00
+             Access         Access          APP-ACCL                        user's experience individually based on network condition and user interaction.
+Subscription Prisma         Prisma          PAN-PRISMA-ACCESS-NET-          Prisma Access Net Business Edition includes outbound internet security for network, worldwide service locations, and standard success 70.00
+             Access         Access          BUSINESS                        per Mbps per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-     Prisma Access Net Business Premium Edition includes outbound internet security for network, premium security subscription, worldwide service 110
+               Access        Access         BUSINESS-PRM               locations, and standard success per Mbps per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-     Prisma Access Remote Site Digital Experience Monitoring (DEM) add-on, includes a pack of 10 synthetic application tests for remote sites to       50
+               Access        Access         DEM                        application monitoring and standard customer success per unit per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-     Prisma Access Net Enterprise Edition includes private app access and outbound internet security for network, premium security subscription,       150
+               Access        Access         ENTERPRISE                 worldwide service locations, 5 service connections, and standard success per Mbps per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-     Prisma Access Net Interconnect add-on includes secure remote network to remote network and mobile users to remote network connectivity, and 35
+               Access        Access         INTERCONCT                 standard success per unit per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-LCL- Prisma Access Net Business Edition includes outbound internet security for network, 5 service locations, and standard success per Mbps per year 70
+               Access        Access         BUSINESS
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-LCL- Prisma Access Net Business Premium Edition includes outbound internet security for network, premium security subscription, 5 service locations, 110
+               Access        Access         BUS-PRM                    and standard success per Mbps per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-LCL- Prisma Access Net Enterprise Edition includes private app access and outbound internet security for network, premium security subscription, 5     150
+               Access        Access         ENTPRISE                   service locations, 2 service connections, and standard success per Mbps per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-     Prisma Access NET SaaS Inline add-on, includes SaaS Inline Security for Prisma Access Network, Standard Success Plan per unit per year            20
+               Access        Access         SAAS-INLINE
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-SD- Prisma Access NET SD-WAN Branch Subscription (includes ZBFW,DVR,WCR) add-on per Mbps per year                                                      50
+               Access        Access         WAN-BR
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-NET-SD- Prisma Access NET SD-WAN Data Center Subscription add on per unit per year                                                                         8500
+               Access        Access         WAN-DC-QTY
+Support        Prisma        Prisma         PAN-PRISMA-ACCESS-PREM-    Prisma Access Premium Success                                                                                                                     PER PANW
+               Access        Access         SUCCESS                                                                                                                                                                      QUOTE
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-PRIV-    Prisma Access Private App Access add-on includes access to private apps via service connection, and standard success per unit per year            35
+               Access        Access         APPS-SC
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-PRIV-    Prisma Access Private App Access Service Connection Quantity add-on includes the number of additional service connections and standard            100000
+               Access        Access         APPS-SC-QTY                success per unit per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-SAAS-    Prisma Access SaaS Inline add-on, includes SaaS Inline Security for Prisma Access Mobile Users and Network, Standard Success Plan per unit 26
+               Access        Access         INLINE                     per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-TRAFFIC- Prisma Access Traffic Replication add-on provides a copy of the traffic that is traversing Prisma Access including standard customer success, per 100
+               Access        Access         REPLICA                    user per year
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-XCES-    Prisma Access Excess Data Transfer add-on includes 1TB of aggregate data transfer, and standard success per unit per year                         250
+               Access        Access         DATA-TRANSFR
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-         Prisma Access ZTNA Connector add-on allows for 300 apps                                                                                           80
+               Access        Access         ZTNACONN-AD
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-         Prisma Access ZTNA Connector add-on allows for 100 apps                                                                                           15
+               Access        Access         ZTNACONN-ES
+Subscription   Prisma        Prisma         PAN-PRISMA-ACCESS-         Prisma Access ZTNA Connector add-on allows for unlimited apps                                                                                     130
+               Access        Access         ZTNACONN-PR
+Subscription   Miscellaneous Prisma         PAN-PRISMA-ACCESS-CHINA- Prisma Access China base functionality, licensed and operated by Digital China Cloud. Can only work with Panorama . Includes only standard          PER PANW
+                             Access China   LEVEL1                     services: URL,TP, DNS.                                                                                                                            QUOTE
+Subscription   Miscellaneous Prisma         PAN-PRISMA-ACCESS-CHINA- Access to Prisma Access China add-ons, licensed and operated by Palo Alto Networks, including AWF, AURL, ATP; includes base functionality           PER PANW
+                             Access China   LEVEL2                     licensed and operated by Digital China Cloud.                                                                                                     QUOTE
+Group        Product        Model          Part Name                       Description                                                                                                                      USD List Price
+Subscription DLP            VM-100         PAN-VM-100-DLP-R                DLP subscription renewal, VM-100                                                                                                1080.00
+
+Subscription GlobalProtec VM-100           PAN-VM-100-GP-R                 GlobalProtect subscription, year 1, renewal                                                                                     540.00
+             t
+Subscription GlobalProtec VM-100           PAN-VM-100-GP-HA2-R             GlobalProtect subscription for device in an HA pair, renewal, VM-100                                                            380.00
+             t
+Subscription IoT          VM-100           PAN-VM-100-IOT-R                IOT subscription year 1 renewal, VM-100, Requires Data Lake                                                                     1440.00
+
+Subscription IoT            VM-100         PAN-VM-100-IOT-DRDL-R           IOT subscription year 1 renewal, VM-100, Does not Require Data Lake                                                             1800.00
+
+Support      Partner        VM-100         PAN-SVC-BKLN-VM-100-R           Partner enabled premium support year 1 renewal, VM-100                                                                          620.00
+             Enabled
+             Premium
+             Support
+Support      Premium        VM-100         PAN-SVC-PREM-VM-100-R           Premium support year 1 renewal, VM-100                                                                                          620.00
+             Support
+Subscription SD-WAN         VM-100         PAN-VM-100-SDWAN-R              SD-WAN subscription, 1 year, renewal, VM-100                                                                                    360.00
+
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BASC-           Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Partner enabled Premium Support, 1 year, Renewal        414.00
+             Bundle                        BKLN-1YR-R
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BASC-           Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Premium Support, 1 year, Renewal                        414.00
+             Bundle                        PREM-1YR-R
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BND1-           Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Partner enabled      775.00
+             Bundle                        BKLN-1YR-R                      Premium Support, 1 year, Renewal
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BND1-           Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Premium Support, 1   775.00
+             Bundle                        PREM-1YR-R                      year, Renewal
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BND2-           Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering,    1490.00
+             Bundle                        BKLN-1YR-R                      Global Protect and WildFire subscriptions, and Partner enabled Premium Support, 1 year, Renewal
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BND2-           Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering,    1550.00
+             Bundle                        PLAT-1YR-R                      Global Protect and WildFire subscriptions, and Platinum Support, 1 year, Renewal
+Subscription Subscription   VM-100         PAN-VM-100-PERP-BND2-           Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering,    1490.00
+             Bundle                        PREM-1YR-R                      Global Protect and WildFire subscriptions, and Premium Support, 1 year, Renewal
+Subscription Threat         VM-100         PAN-VM-100-TP-R                 Threat prevention subscription, year 1, renewal, VM-100                                                                         540.00
+             Prevention
+Subscription Threat         VM-100         PAN-VM-100-TP-HA2-R             Threat prevention subscription for device in an HA pair, year 1, renewal, VM-100                                                380.00
+             Prevention
+Subscription WildFire       VM-100         PAN-VM-100-WF-R                 WildFire subscription renewal, VM-100                                                                                           540.00
+
+Subscription WildFire       VM-100         PAN-VM-100-WF-HA2-R             WildFire subscription for device in an HA pair renewal, VM-100                                                                  380.00
+
+Subscription GlobalProtec VM-1000-HV PAN-VM-1000-HV-GP-R      GlobalProtect subscription, year 1, renewal, VM-1000-HV                                                                                      1350.00
+             t
+Subscription GlobalProtec VM-1000-HV PAN-VM-1000-HV-GP-HA2-R GlobalProtect subscription for device in an HA pair, renewal, VM-1000-HV                                                                      950.00
+             t
+Subscription NSX          VM-1000-HV PAN-VM-1000-HV-PERP-BND- Palo Alto Networks Perpetual Bundle for VMware NSX includes Threat Prevention subscription, and Premium Support, Renewal                     1800.00
+                                     NSX-R
+Subscription NSX          VM-1000-HV PAN-VM-1000-HV-PERP-BND- Palo Alto Networks Perpetual Bundle for VMware NSX includes threat prevention, DNS Security, PANDB URL filtering and WildFire                3600.00
+                                     NSX2-R                   subscriptions, and Premium Support, Renewal
+Support      Partner      VM-1000-HV PAN-SVC-BKLN-VM-1000-HV- Partner enabled premium support year 1 renewal, VM-1000-HV                                                                                   1550.00
+             Enabled                 R
+             Premium
+             Support
+Support      Premium      VM-1000-HV PAN-SVC-PREM-VM-1000-HV- Premium support year 1 renewal, VM-1000-HV                                                                                                   1550.00
+             Support                 R
+Subscription Threat       VM-1000-HV PAN-VM-1000-HV-TP-R      Threat prevention subscription, year 1, renewal, VM-1000-HV                                                                                  1350.00
+             Prevention
+Subscription Threat       VM-1000-HV PAN-VM-1000-HV-TP-HA2-R Threat prevention subscription for device in an HA pair, year 1, renewal, VM-1000-HV                                                          950.00
+             Prevention
+Subscription WildFire     VM-1000-HV PAN-VM-1000-HV-WF-R      WildFire subscription renewal, VM-1000-HV                                                                                                    1350.00
+
+Subscription WildFire       VM-1000-HV PAN-VM-1000-HV-WF-HA2-R WildFire subscription for device in an HA pair renewal, VM-1000-HV                                                                          950.00
+
+Subscription GlobalProtec VM-1000-HV- PAN-VM-1000-HV-ENT-GP-R              GlobalProtect subscription, year 1, renewal, VM-1000-HV-ENT                                                                     22500.00
+             t            ENT
+Subscription   GlobalProtect VM-1000-HV-   PAN-VM-1000-HV-ENT-GP-HA2- GlobalProtect subscription for device in an HA pair, renewal, VM-1000-HV-ENT                                                         15750
+                             ENT           R
+Support        Partner       VM-1000-HV-   PAN-SVC-BKLN-VM-1000-HV-   Partner enabled premium support year 1 renewal, VM-1000-HV-ENT                                                                       25900
+               Enabled       ENT           ENT-R
+               Premium
+               Support
+Support        Premium       VM-1000-HV-   PAN-SVC-PREM-VM-1000-HV-        Premium support year 1 renewal, VM-1000-HV-ENT                                                                                  25900
+               Support       ENT           ENT-R
+Subscription   Threat        VM-1000-HV-   PAN-VM-1000-HV-ENT-TP-R         Threat prevention subscription, year 1, renewal, VM-1000-HV-ENT                                                                 22500
+               Prevention    ENT
+Subscription   Threat        VM-1000-HV-   PAN-VM-1000-HV-ENT-TP-HA2- Threat prevention subscription for device in an HA pair, year 1, renewal, VM-1000-HV-ENT                                             15750
+               Prevention    ENT           R
+Subscription   WildFire      VM-1000-HV-   PAN-VM-1000-HV-ENT-WF-R    WildFire subscription renewal, VM-1000-HV-ENT                                                                                        22500
+                             ENT
+Subscription   WildFire      VM-1000-HV-   PAN-VM-1000-HV-ENT-WF-HA2- WildFire subscription for device in an HA pair renewal, VM-1000-HV-ENT                                                               15750
+                             ENT           R
+Subscription   GlobalProtect VM-100-ENT    PAN-VM-100-ENT-GP-R        GlobalProtect subscription, year 1, renewal VM-100 Enterprise                                                                        9000
+Subscription   GlobalProtect VM-100-ENT    PAN-VM-100-ENT-GP-HA2-R    GlobalProtect subscription for device in an HA pair, renewal, VM-100 Enterprise                                                      6300
+Support        Partner       VM-100-ENT    PAN-SVC-BKLN-VM-100-ENT-R Partner enabled premium support year 1 renewal, VM-100-ENT                                                                            10400
+               Enabled
+               Premium
+               Support
+Support        Premium       VM-100-ENT    PAN-SVC-PREM-VM-100-ENT-R Premium support year 1 renewal, VM-100-ENT                                                                                            10400
+               Support
+Subscription   Threat        VM-100-ENT    PAN-VM-100-ENT-TP-R             Threat prevention subscription, year 1, renewal, VM-100 Enterprise                                                              9000
+               Prevention
+Subscription   Threat        VM-100-ENT    PAN-VM-100-ENT-TP-HA2-R         Threat prevention subscription for device in an HA pair, year 1, renewal, VM-100 Enterprise                                     6300
+               Prevention
+Subscription   WildFire      VM-100-ENT    PAN-VM-100-ENT-WF-R             WildFire subscription renewal, VM-100 Enterprise                                                                                9000
+Subscription   WildFire      VM-100-ENT    PAN-VM-100-ENT-WF-HA2-R         WildFire subscription for device in an HA pair renewal, VM-100 Enterprise                                                       6300
+Subscription   GlobalProtect VM-200        PAN-VM-200-GP-R                 GlobalProtect subscription, year 1, renewal, VM-200                                                                             810
+Subscription   GlobalProtect VM-200        PAN-VM-200-GP-HA2-R             GlobalProtect subscription for device in an HA pair, renewal, VM-200                                                            570
+Support        Partner         VM-200       PAN-SVC-BKLN-VM-200-R           Partner enabled premium support year 1 renewal, VM-200                                                                                   930
+               Enabled
+               Premium
+               Support
+Support        Premium         VM-200       PAN-SVC-PREM-VM-200-R           Premium support year 1 renewal, VM-200                                                                                                   930
+               Support
+Subscription   Threat          VM-200       PAN-VM-200-TP-R                 Threat prevention subscription, year 1, renewal, VM-200                                                                                  810
+               Prevention
+Subscription   Threat          VM-200       PAN-VM-200-TP-HA2-R             Threat prevention subscription for device in an HA pair, year 1, renewal, VM-200                                                         570
+               Prevention
+Subscription   WildFire        VM-200       PAN-VM-200-WF-R                 WildFire subscription renewal, VM-200                                                                                                    810
+Subscription   WildFire        VM-200       PAN-VM-200-WF-HA2-R             WildFire subscription for device in an HA pair renewal, VM-200                                                                           570
+Subscription   GlobalProtect   VM-200-ENT   PAN-VM-200-ENT-GP-R             GlobalProtect subscription, year 1, renewal, VM-200                                                                                      13500
+Subscription   GlobalProtect   VM-200-ENT   PAN-VM-200-ENT-GP-HA2-R         GlobalProtect subscription for device in an HA pair, renewal, VM-200                                                                     9450
+Support        Partner         VM-200-ENT   PAN-SVC-BKLN-VM-200-ENT-R       Partner enabled premium support year 1 renewal, VM-200-ENT                                                                               15500
+               Enabled
+               Premium
+               Support
+Support        Premium         VM-200-ENT   PAN-SVC-PREM-VM-200-ENT-R Premium support year 1 renewal, VM-200-ENT                                                                                                     15500
+               Support
+Subscription   Threat          VM-200-ENT   PAN-VM-200-ENT-TP-R             Threat prevention subscription, year 1, renewal, VM-200                                                                                  13500
+               Prevention
+Subscription   Threat          VM-200-ENT   PAN-VM-200-ENT-TP-HA2-R         Threat prevention subscription for device in an HA pair, year 1, renewal, VM-200                                                         9450
+               Prevention
+Subscription   WildFire        VM-200-ENT   PAN-VM-200-ENT-WF-R             WildFire subscription renewal, VM-200                                                                                                    13500
+Subscription   WildFire        VM-200-ENT   PAN-VM-200-ENT-WF-HA2-R         WildFire subscription for device in an HA pair renewal, VM-200                                                                           9450
+Subscription   DLP             VM-300       PAN-VM-300-DLP-R                DLP subscription renewal, VM-300                                                                                                         2160
+Subscription   GlobalProtect   VM-300       PAN-VM-300-GP-R                 GlobalProtect subscription, year 1, renewal, VM-300                                                                                      1080
+Subscription   GlobalProtect   VM-300       PAN-VM-300-GP-HA2-R             GlobalProtect subscription for device in an HA pair, renewal, VM-300                                                                     760
+Subscription   IoT             VM-300       PAN-VM-300-IOT-R                IOT subscription year 1 renewal, VM-300, Requires Data Lake                                                                              2880
+Subscription   IoT             VM-300       PAN-VM-300-IOT-DRDL-R           IOT subscription year 1 renewal, VM-300, Does not Require Data Lake                                                                      3600
+Support        Partner         VM-300       PAN-SVC-BKLN-VM-300-R           Partner enabled premium support year 1 renewal, VM-300                                                                                   1240
+               Enabled
+               Premium
+               Support
+Support        Premium         VM-300       PAN-SVC-PREM-VM-300-R           Premium support year 1 renewal, VM-300                                                                                                   1240
+               Support
+Subscription   SD-WAN          VM-300       PAN-VM-300-SDWAN-R         SD-WAN subscription, 1 year, renewal, VM-300                                                                                                  720
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BASC-BKLN- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Partner enabled Premium Support, 1 year, Renewal                      830
+               Bundle                       1YR-R
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BASC-PREM- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Premium Support, 1 year, Renewal                                      830
+               Bundle                       1YR-R
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BND1-BKLN- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Partner enabled Premium Support,   1550
+               Bundle                       1YR-R                      1 year, Renewal
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BND1-PREM- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Premium Support, 1 year, Renewal   1550
+               Bundle                       1YR-R
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BND2-BKLN- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect   2990
+               Bundle                       1YR-R                      and WildFire subscriptions, and Partner enabled Premium Support, 1 year, Renewal
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BND2-PLAT- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect   3100
+               Bundle                       1YR-R                      and WildFire subscriptions, and Platinum Support, 1 year, Renewal
+Subscription   Subscription    VM-300       PAN-VM-300-PERP-BND2-PREM- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect   2990
+               Bundle                       1YR-R                      and WildFire subscriptions, and Premium Support, 1 year, Renewal
+Subscription   Threat          VM-300       PAN-VM-300-TP-R            Threat prevention subscription, year 1, renewal, VM-300                                                                                       1080
+               Prevention
+Subscription   Threat          VM-300       PAN-VM-300-TP-HA2-R             Threat prevention subscription for device in an HA pair, year 1, renewal, VM-300                                                         760
+               Prevention
+Subscription   WildFire        VM-300       PAN-VM-300-WF-R                 WildFire subscription renewal, VM-300                                                                                                    1080
+Subscription   WildFire        VM-300       PAN-VM-300-WF-HA2-R             WildFire subscription for device in an HA pair renewal, VM-300                                                                           760
+Subscription   GlobalProtect   VM-300-ENT   PAN-VM-300-ENT-GP-R             GlobalProtect subscription, year 1, renewal, VM-300                                                                                      18000
+Subscription   GlobalProtect   VM-300-ENT   PAN-VM-300-ENT-GP-HA2-R         GlobalProtect subscription for device in an HA pair, renewal, VM-300                                                                     12600
+Support        Partner         VM-300-ENT   PAN-SVC-BKLN-VM-300-ENT-R       Partner enabled premium support year 1 renewal, VM-300-ENT                                                                               20700
+               Enabled
+               Premium
+               Support
+Support        Premium         VM-300-ENT   PAN-SVC-PREM-VM-300-ENT-R Premium support year 1 renewal, VM-300-ENT                                                                                                     20700
+               Support
+Subscription   Threat          VM-300-ENT   PAN-VM-300-ENT-TP-R             Threat prevention subscription, year 1, renewal, VM-300                                                                                  18000
+               Prevention
+Subscription   Threat          VM-300-ENT   PAN-VM-300-ENT-TP-HA2-R         Threat prevention subscription for device in an HA pair, year 1, renewal, VM-300                                                         12600
+               Prevention
+Subscription   WildFire        VM-300-ENT   PAN-VM-300-ENT-WF-R        WildFire subscription renewal, VM-300                                                                                                         18000
+Subscription   WildFire        VM-300-ENT   PAN-VM-300-ENT-WF-HA2-R    WildFire subscription for device in an HA pair renewal, VM-300                                                                                12600
+Subscription   DLP             VM-50        PAN-VM-50-DLP-R            DLP subscription renewal, VM-50                                                                                                               440
+Subscription   SD-WAN          VM-50        PAN-VM-50-SDWAN-R          SD-WAN subscription, 1 year, renewal, VM-50                                                                                                   140
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BASC-BKLN- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Partner enabled Premium Support, 1 year, Renewal                       161
+               Bundle                       1YR-R
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BASC-PREM- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Premium Support, 1 year, Renewal                                       161
+               Bundle                       1YR-R
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BND1-BKLN- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Partner enabled Premium Support,    301
+               Bundle                       1YR-R                      1 year, Renewal
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BND1-PREM- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Premium Support, 1 year, Renewal    301
+               Bundle                       1YR-R
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BND2-BKLN- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect    580
+               Bundle                       1YR-R                      and WildFire subscriptions, and Partner enabled Premium Support, 1 year, Renewal
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BND2-PLAT- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect    600
+               Bundle                       1YR-R                      and WildFire subscriptions, and Platinum Support, 1 year, Renewal
+Subscription   Subscription    VM-50        PAN-VM-50-PERP-BND2-PREM- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect    580
+               Bundle                       1YR-R                      and WildFire subscriptions, and Premium Support, 1 year, Renewal
+Subscription   DLP             VM-500       PAN-VM-500-DLP-R           DLP subscription renewal, VM-500                                                                                                              6500
+Subscription   IoT             VM-500       PAN-VM-500-IOT-R           IOT subscription year 1 renewal, VM-500, Requires Data Lake                                                                                   8150
+Subscription   IoT             VM-500       PAN-VM-500-IOT-DRDL-R      IOT subscription year 1 renewal, VM-500, Does not Require Data Lake                                                                           10200
+Subscription   SD-WAN          VM-500       PAN-VM-500-SDWAN-R         SD-WAN subscription, 1 year, renewal, VM-500                                                                                                  2040
+Subscription   Subscription    VM-500       PAN-VM-500-PERP-BASC-BKLN- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Partner enabled Premium Support, 1 year, Renewal                      2350
+               Bundle                       1YR-R
+Subscription   Subscription    VM-500       PAN-VM-500-PERP-BASC-PREM- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Premium Support, 1 year, Renewal                                      2350
+               Bundle                       1YR-R
+Subscription   Subscription    VM-500       PAN-VM-500-PERP-BND1-BKLN- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Partner enabled Premium Support,   4390
+               Bundle                       1YR-R                      1 year, Renewal
+Subscription   Subscription    VM-500       PAN-VM-500-PERP-BND1-PREM- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Premium Support, 1 year, Renewal   4390
+               Bundle                       1YR-R
+Subscription   Subscription    VM-500       PAN-VM-500-PERP-BND2-BKLN- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect   8450
+               Bundle                       1YR-R                      and WildFire subscriptions, and Partner enabled Premium Support, 1 year, Renewal
+Subscription   Subscription    VM-500       PAN-VM-500-PERP-BND2-PLAT- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect   8750
+               Bundle                       1YR-R                      and WildFire subscriptions, and Platinum Support, 1 year, Renewal
+Subscription   Subscription   VM-500     PAN-VM-500-PERP-BND2-PREM- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect     8450
+               Bundle                    1YR-R                      and WildFire subscriptions, and Premium Support, 1 year, Renewal
+Subscription   DLP            VM-700     PAN-VM-700-DLP-R           DLP subscription renewal, VM-700                                                                                                                13940
+Subscription   IoT            VM-700     PAN-VM-700-IOT-R           IOT subscription year 1 renewal, VM-700, Requires Data Lake                                                                                     17400
+Subscription   IoT            VM-700     PAN-VM-700-IOT-DRDL-R      IOT subscription year 1 renewal, VM-700, Does not Require Data Lake                                                                             21800
+Subscription   SD-WAN         VM-700     PAN-VM-700-SDWAN-R         SD-WAN subscription, 1 year, renewal, VM-700                                                                                                    4360
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BASC-BKLN- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Partner enabled Premium Support, 1 year, Renewal                        5000
+               Bundle                    1YR-R
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BASC-PREM- Palo Alto Networks Perpetual Bundle (Basic) for VM-Series that includes Premium Support, 1 year, Renewal                                        5000
+               Bundle                    1YR-R
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BND1-BKLN- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Partner enabled Premium Support,     9350
+               Bundle                    1YR-R                      1 year, Renewal
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BND1-PREM- Palo Alto Networks Perpetual Bundle (BND1) for VM-Series that includes Threat Prevention subscription, and Premium Support, 1 year, Renewal     9350
+               Bundle                    1YR-R
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BND2-BKLN- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect     18100
+               Bundle                    1YR-R                      and WildFire subscriptions, and Partner enabled Premium Support, 1 year, Renewal
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BND2-PLAT- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect     18700
+               Bundle                    1YR-R                      and WildFire subscriptions, and Platinum Support, 1 year, Renewal
+Subscription   Subscription   VM-700     PAN-VM-700-PERP-BND2-PREM- Palo Alto Networks Perpetual Bundle (BND2) for VM-Series that includes threat prevention, DNS Security, PANDB URL filtering, Global Protect     18100
+               Bundle                    1YR-R                      and WildFire subscriptions, and Premium Support, 1 year, Renewal
+Subscription   Subscription   Cloud NGFW PAN-CLOUD-NGFW-CR          Cloud NGFW Credits to deploy Cloud NGFW for Azure                                                                                               94.61
+               Credits
+Subscription   Subscription   Cloud NGFW - PAN-CLOUD-NGFW-AWS-              Cloud NGFW for AWS Credits (AWS SaaS Contract; 1 unit equals 100 credits); Credits can be used towards deploying Cloud NGFW resources   9461
+               Credits        AWS          CONTRACT                         AWS, Cloud delivered security services add-ons & premium support
+Subscription   Subscription   Cloud NGFW - PAN-CLOUD-NGFW-AZURE-            Cloud NGFW for Azure - Contract usage (Azure SaaS Contract)                                                                             PER PANW
+               Credits        Azure        CONTRACT                                                                                                                                                                 QUOTE
+Subscription   Subscription   Software     PAN-SOFTWARE-NGFW-CR            Software NGFW Credits to deploy VM-Series, CN-Series, Subscription Services, and Virtual Panorama to manage Software Firewalls.          193.5
+               Credits        NGFW
+Subscription   Subscription   Software     PAN-SOFTWARE-NGFW-SUB-           Software NGFW Credits only to deploy cloud-delivered security services on existing VM-Series fixed-size models                          193.5
+               Credits        NGFW         CR
+
